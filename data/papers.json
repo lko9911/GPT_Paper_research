@@ -32310,7 +32310,7 @@
     "first_added": "2026-09-15",
     "last_updated": "2026-11-29",
     "is_weekly_new": false,
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "last_seen_in_crossref_run": "2026-11-29",
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
@@ -48476,9 +48476,28 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Chenrui Li",
+        "openalex_author_id": "https://openalex.org/A5104348550",
+        "orcid": null,
+        "position": "first",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Jilin University",
+            "ror": "https://ror.org/00js3aw79",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "School of Mechanical and Aerospace Engineering, Jilin University, Changchun, China"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Computers and Artificial Intelligence",
     "doi": "10.70267/cai.v3n7.0105",
@@ -48497,8 +48516,8 @@
     "issn_l": "",
     "publisher": "Zeus Press",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7240560784",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S4404662459",
     "venue_metrics": {
@@ -55065,9 +55084,47 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Zachariah A. Page",
+        "openalex_author_id": "https://openalex.org/A5015417245",
+        "orcid": "https://orcid.org/0000-0002-1013-5422",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "The University of Texas at Austin",
+            "ror": "https://ror.org/00hj54h04",
+            "country_code": "US",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Chemistry The University of Texas at Austin  Austin Texas United States of America",
+          "McKetta Department of Chemical Engineering The University of Texas at Austin  Austin Texas United States of America"
+        ]
+      },
+      {
+        "name": "Brett P. Fors",
+        "openalex_author_id": "https://openalex.org/A5070735171",
+        "orcid": "https://orcid.org/0000-0002-2222-3825",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Cornell University",
+            "ror": "https://ror.org/05bnh6r87",
+            "country_code": "US",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Chemistry and Chemical Biology Cornell University  Ithaca New York United States of America"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Advanced Functional Materials",
     "doi": "10.1002/adfm.79695",
@@ -55087,8 +55144,8 @@
     "issn_l": "",
     "publisher": "Wiley",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7240540234",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S135204980",
     "venue_metrics": {
@@ -103002,9 +103059,9 @@
     ],
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Rapid Prototyping Journal",
-    "crossref_target_issn": "1355-2546",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
     "issn": [
       "1355-2546",
       "1758-7670"
@@ -129450,10 +129507,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-07-06",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "is_weekly_new": false,
-    "not_seen_in_latest_crossref_run": true,
-    "last_seen_in_crossref_run": "2026-11-28",
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-11-29",
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 4.5789508110936685,
@@ -138938,9 +138995,28 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Yuvraj Kumar Madhukar",
+        "openalex_author_id": "https://openalex.org/A5073054136",
+        "orcid": "https://orcid.org/0000-0003-4809-8337",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Indian Institute of Technology Indore",
+            "ror": "https://ror.org/01hhf7w52",
+            "country_code": "IN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Mechanical Engineering, Indian Institute of Technology Indore, Indore, 453552, India"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Journal of Manufacturing Processes",
     "doi": "10.1016/j.jmapro.2026.11.073",
@@ -138959,7 +139035,7 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W7240242289",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S120037611",
@@ -229664,10 +229740,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-24",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-11-28",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-11-29",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.7044257112750265,
