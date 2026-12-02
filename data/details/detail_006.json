@@ -1,4 +1,528 @@
 {
+  "10.1016/j.mtcomm.2023.107889": {
+    "author_details": [
+      {
+        "name": "Karim Asami",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "José M. Crego Lozares",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Abid Ullah",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Bastian Bossen",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Leighton Clague",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Claus Emmelmann",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "2352-4928"
+    ],
+    "issn_l": "",
+    "publisher": "Elsevier BV",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4389978307",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S2765035490",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S2765035490",
+      "issn_l": "2352-4928",
+      "issn": [
+        "2352-4928"
+      ],
+      "type": "journal",
+      "host_organization_name": "Elsevier BV",
+      "works_count": 15641,
+      "cited_by_count": 165809,
+      "two_year_mean_citedness": 4.165016931492576,
+      "h_index": 92,
+      "i10_index": 5292,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 4.165016931492576,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 2",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "ai_summary_en": "1. Topic - The article focuses on the Material Extrusion of Metals (MEX/M) technology for creating multi-material components.\n2. Problem - It addresses the challenge of producing multi-material alloys efficiently without significant modifications to existing manufacturing equipment.\n3. Method - The authors successfully manufactured multi-alloy steel cubes using commercially available equipment and analyzed various parameters such as shrinkage and microstructure.\n4. Key Result - The produced multi-material parts exhibited consistent shrinkage behavior and minimal deformation, suggesting they can be functional without extensive post-processing.\n5. Takeaway - Further exploration of the mechanical and magnetic properties of these materials could enhance their applicability in industries like automotive and aerospace.",
+    "relevance_note_en": "The summary captures the essence of the study's focus on multi-material additive manufacturing and its implications.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-11-21",
+    "not_seen_in_latest_crossref_run": true,
+    "id": "10.1016/j.mtcomm.2023.107889"
+  },
+  "10.1002/adma.202310743": {
+    "author_details": [
+      {
+        "name": "Arda Kotikian",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+          },
+          {
+            "name": "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA",
+          "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+        ]
+      },
+      {
+        "name": "Audrey A. Watkins",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+        ]
+      },
+      {
+        "name": "Giovanni Bordiga",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+        ]
+      },
+      {
+        "name": "Andrew Spielberg",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+          },
+          {
+            "name": "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA",
+          "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+        ]
+      },
+      {
+        "name": "Zoey S. Davidson",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+          },
+          {
+            "name": "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA",
+          "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+        ]
+      },
+      {
+        "name": "Katia Bertoldi",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+        ]
+      },
+      {
+        "name": "Jennifer A. Lewis",
+        "orcid": "https://orcid.org/0000-0002-0280-2774",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA"
+          },
+          {
+            "name": "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "John A. Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA 02138 USA",
+          "Wyss Institute for Biologically Inspired Engineering Harvard University Cambridge MA 02138 USA"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "0935-9648",
+      "1521-4095"
+    ],
+    "issn_l": "",
+    "publisher": "Wiley",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4390663420",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S99352657",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S99352657",
+      "issn_l": "0935-9648",
+      "issn": [
+        "0935-9648",
+        "1521-4095"
+      ],
+      "type": "journal",
+      "host_organization_name": null,
+      "works_count": 44789,
+      "cited_by_count": 4803689,
+      "two_year_mean_citedness": 21.19633376740459,
+      "h_index": 743,
+      "i10_index": 31001,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "High-impact general journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 21.19633376740459,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "ai_summary_en": "1. Topic - The study focuses on the fabrication of liquid crystal elastomer lattices using multi-material 3D printing.\n2. Problem - The challenge addressed is the ability to create lattices with programmable deformation properties based on their composition and structure.\n3. Method - An integrated approach combining design, modeling, and multi-material 3D printing techniques is employed to produce these lattices.\n4. Key Result - The research demonstrates that the experimental deformation responses of the lattices align well with model predictions, confirming the effectiveness of the design.\n5. Takeaway - This work paves the way for innovative applications of architected LCE lattices in various fields, including soft robotics and energy-dissipating structures.",
+    "relevance_note_en": "The summary captures the essence of the research, highlighting the innovative approach and potential applications.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-02",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1002/adma.202310743"
+  },
+  "10.1002/advs.202306424": {
+    "author_details": [
+      {
+        "name": "Antonio Dominguez‐Alfaro",
+        "orcid": "https://orcid.org/0000-0002-3215-9732",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+          },
+          {
+            "name": "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK",
+          "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+        ]
+      },
+      {
+        "name": "Eleni Mitoudi‐Vagourdi",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+        ]
+      },
+      {
+        "name": "Ivan Dimov",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+        ]
+      },
+      {
+        "name": "Matias L. Picchio",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+        ]
+      },
+      {
+        "name": "Naroa Lopez‐Larrea",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+        ]
+      },
+      {
+        "name": "Jon Lopez de Lacalle",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+        ]
+      },
+      {
+        "name": "Xudong Tao",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+        ]
+      },
+      {
+        "name": "Ruben Ruiz‐Mateos Serrano",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+        ]
+      },
+      {
+        "name": "Antonela Gallastegui",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+        ]
+      },
+      {
+        "name": "Nikolaos Vassardanis",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "VASSARDANIS L.P.  Acharnon 17 Kifisia 14561 Greece"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "VASSARDANIS L.P.  Acharnon 17 Kifisia 14561 Greece"
+        ]
+      },
+      {
+        "name": "David Mecerreyes",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain"
+          },
+          {
+            "name": "IKERBASQUE Basque Foundation for Science  Bilbao 48009 Spain"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "POLYMAT University of the Basque Country UPV/EHU  Avenida Tolosa 72 Donostia‐San Sebastián Gipuzkoa 20018 Spain",
+          "IKERBASQUE Basque Foundation for Science  Bilbao 48009 Spain"
+        ]
+      },
+      {
+        "name": "George G. Malliaras",
+        "orcid": "https://orcid.org/0000-0002-4582-8501",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Electrical Engineering Division Department of Engineering University of Cambridge  9 JJ Thomson Ave Cambridge CB3 0FA UK"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Advanced Science",
+    "crossref_target_issn": "2198-3844",
+    "issn": [
+      "2198-3844",
+      "2198-3844"
+    ],
+    "issn_l": "",
+    "publisher": "Wiley",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4391088621",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S2737737698",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S2737737698",
+      "issn_l": "2198-3844",
+      "issn": [
+        "2198-3844"
+      ],
+      "type": "journal",
+      "host_organization_name": "Wiley",
+      "works_count": 20558,
+      "cited_by_count": 647035,
+      "two_year_mean_citedness": 8.402641353693769,
+      "h_index": 276,
+      "i10_index": 9993,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "High-impact general journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 8.402641353693769,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "ai_summary_en": "1. Topic - The study focuses on a novel method for multi-material 3D printing of bio-shaped electrodes for bioelectronics.\n2. Problem - Existing techniques face challenges in mechanical stability and material compatibility for creating complex electrode structures.\n3. Method - A commercially available 3D printer is utilized to print micro-patterns of PEDOT:PSS with various materials in a single process.\n4. Key Result - The printed electrodes demonstrated low skin impedance and maintained performance for up to 90 days, indicating their effectiveness for electromyography.\n5. Takeaway - This innovative printing technique enhances the fabrication of conducting materials, paving the way for advancements in bioelectronics and wearable technologies.",
+    "relevance_note_en": "The summary captures the core findings and significance of the research while avoiding direct language from the abstract.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-02",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1002/advs.202306424"
+  },
   "10.3390/e27010020": {
     "author_details": [
       {
@@ -70,7 +594,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.3390/e27010020"
   },
@@ -148,7 +672,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.polymertesting.2024.108366"
   },
@@ -251,7 +775,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.3390/polym16233249"
   },
@@ -390,7 +914,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2021.0313"
   },
@@ -485,7 +1009,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s40964-024-00570-8"
   },
@@ -636,7 +1160,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-14308-x"
   },
@@ -746,7 +1270,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmapro.2024.08.011"
   },
@@ -864,7 +1388,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104497"
   },
@@ -989,7 +1513,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-47360-y"
   },
@@ -1136,7 +1660,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202404165"
   },
@@ -1262,7 +1786,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104117"
   },
@@ -1348,7 +1872,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matdes.2024.112710"
   },
@@ -1442,7 +1966,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matlet.2023.135395"
   },
@@ -1559,7 +2083,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.mtcomm.2024.109274"
   },
@@ -1660,7 +2184,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.36922/msam.5022"
   },
@@ -1797,7 +2321,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202470180"
   },
@@ -1934,7 +2458,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202314635"
   },
@@ -2057,7 +2581,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/srin.202400100"
   },
@@ -2176,7 +2700,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-13608-6"
   },
@@ -2318,7 +2842,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.103985"
   },
@@ -2577,7 +3101,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202408475"
   },
@@ -2738,7 +3262,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/soro.2023.0134"
   },
@@ -2936,7 +3460,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmapro.2024.06.017"
   },
@@ -3013,7 +3537,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jajp.2023.100174"
   },
@@ -3114,7 +3638,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.prostr.2024.01.037"
   },
@@ -3205,7 +3729,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0196"
   },
@@ -3292,7 +3816,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00158-024-03852-5"
   },
@@ -3441,7 +3965,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202470151"
   },
@@ -3590,7 +4114,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202314854"
   },
@@ -3684,7 +4208,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.msea.2024.146298"
   },
@@ -3831,7 +4355,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.4028/p-zs9z6i"
   },
@@ -4137,7 +4661,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202470270"
   },
@@ -4254,7 +4778,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202410908"
   },
@@ -4387,7 +4911,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-45039-y"
   },
@@ -4492,7 +5016,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0197"
   },
@@ -4578,7 +5102,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104394"
   },
@@ -4681,7 +5205,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-13162-1"
   },
@@ -4784,7 +5308,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-04-2023-0133"
   },
@@ -4949,7 +5473,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsami.4c14792"
   },
@@ -5039,7 +5563,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.24425/amm.2024.150902"
   },
@@ -5148,7 +5672,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-49469-6"
   },
@@ -5435,7 +5959,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmrt.2024.08.188"
   },
@@ -5553,7 +6077,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104336"
   },
@@ -5658,7 +6182,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/srin.202300881"
   },
@@ -5775,7 +6299,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-51086-2"
   },
@@ -5877,7 +6401,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matdes.2024.112915"
   },
@@ -5978,7 +6502,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-45345-5"
   },
@@ -6119,7 +6643,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.procir.2024.10.136"
   },
@@ -6252,7 +6776,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/mame.202300428"
   },
@@ -6337,7 +6861,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.47134/jme.v1i1.2191"
   },
@@ -6523,7 +7047,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-10-2023-0357"
   },
@@ -6674,7 +7198,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/science.adn6925"
   },
@@ -6768,7 +7292,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmrt.2024.07.191"
   },
@@ -6846,7 +7370,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2023.103945"
   },
@@ -6965,7 +7489,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/ls.1716"
   },
@@ -7067,7 +7591,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.apacoust.2023.109796"
   },
@@ -7146,7 +7670,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s40964-024-00582-4"
   },
@@ -7248,7 +7772,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmrt.2023.12.268"
   },
@@ -7407,7 +7931,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202402301"
   },
@@ -7580,7 +8104,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2023.0125"
   },
@@ -7787,7 +8311,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202312135"
   },
@@ -7897,7 +8421,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.mseb.2024.117525"
   },
@@ -8086,7 +8610,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-46337-1"
   },
@@ -8179,7 +8703,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1364/oe.521322"
   },
@@ -8359,7 +8883,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202309932"
   },
@@ -8461,7 +8985,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104094"
   },
@@ -8570,7 +9094,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/smll.202402356"
   },
@@ -8730,7 +9254,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202402385"
   },
@@ -8825,7 +9349,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202402217"
   },
@@ -9022,7 +9546,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202311917"
   },
@@ -9109,7 +9633,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s40430-024-04957-0"
   },
@@ -9242,7 +9766,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2391480"
   },
@@ -9328,7 +9852,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104372"
   },
@@ -9470,7 +9994,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104443"
   },
@@ -9641,7 +10165,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addlet.2024.100193"
   },
@@ -9839,7 +10363,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104071"
   },
@@ -9989,7 +10513,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104239"
   },
@@ -10136,7 +10660,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsami.4c15168"
   },
@@ -10317,7 +10841,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/scirobotics.adn4542"
   },
@@ -10425,7 +10949,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202305113"
   },
@@ -10596,7 +11120,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2339368"
   },
@@ -10714,7 +11238,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104119"
   },
@@ -10945,7 +11469,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202402563"
   },
@@ -11062,7 +11586,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1364/oe.525826"
   },
@@ -11309,7 +11833,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1039/d4sc03527e"
   },
@@ -11455,7 +11979,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsphotonics.4c01007"
   },
@@ -11610,7 +12134,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2372620"
   },
@@ -11727,7 +12251,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addlet.2024.100209"
   },
@@ -11836,7 +12360,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.procir.2024.10.054"
   },
@@ -11985,7 +12509,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2303717"
   },
@@ -12079,7 +12603,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104447"
   },
@@ -12299,7 +12823,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0103"
   },
@@ -12458,7 +12982,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0289"
   },
@@ -12543,7 +13067,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.mtcomm.2024.108879"
   },
@@ -12818,7 +13342,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202406098"
   },
@@ -12915,7 +13439,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1364/prj.519652"
   },
@@ -13026,7 +13550,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-13130-9"
   },
@@ -13144,7 +13668,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.rcim.2023.102636"
   },
@@ -13275,7 +13799,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/scirobotics.adn6844"
   },
@@ -13385,7 +13909,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.advengsoft.2023.103544"
   },
@@ -13582,7 +14106,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1073/pnas.2407929121"
   },
@@ -13676,7 +14200,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.molliq.2024.125553"
   },
@@ -13786,7 +14310,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmapro.2023.12.011"
   },
@@ -13881,7 +14405,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-08-2023-0304"
   },
@@ -14054,7 +14578,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202404469"
   },
@@ -14187,7 +14711,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202408374"
   },
@@ -14348,7 +14872,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202403694"
   },
@@ -14485,7 +15009,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0242"
   },
@@ -14631,7 +15155,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202306129"
   },
@@ -14833,7 +15357,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1109/lra.2024.3416795"
   },
@@ -14941,7 +15465,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/rorep.2023.0019"
   },
@@ -15058,7 +15582,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.3390/aerospace11020134"
   },
@@ -15149,7 +15673,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0269"
   },
@@ -15283,7 +15807,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104240"
   },
@@ -15394,8 +15918,8 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-11-30",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-02",
+    "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-13398-x"
   },
   "10.1021/acsami.4c16614": {
@@ -15659,7 +16183,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsami.4c16614"
   },
@@ -15792,7 +16316,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2023.0127"
   },
@@ -15894,7 +16418,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104189"
   },
@@ -16073,7 +16597,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2378937"
   },
@@ -16220,7 +16744,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.3390/act13070249"
   },
@@ -16329,7 +16853,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202470051"
   },
@@ -16624,7 +17148,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/sciadv.adl4387"
   },
@@ -16691,7 +17215,7 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "not_seen_in_latest_crossref_run": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "id": "10.68159/e225827767"
   },
   "10.1089/3dp.2021.0279": {
@@ -16865,7 +17389,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2021.0279"
   },
@@ -16978,7 +17502,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0278"
   },
@@ -17087,7 +17611,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-46498-z"
   },
@@ -17365,7 +17889,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.3390/polym16172434"
   },
@@ -17572,7 +18096,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/sciadv.adp4814"
   },
@@ -17682,7 +18206,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104204"
   },
@@ -17829,7 +18353,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1073/pnas.2322330121"
   },
@@ -18036,7 +18560,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202313745"
   },
@@ -18141,7 +18665,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202409326"
   },
@@ -18288,7 +18812,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0132"
   },
@@ -18390,7 +18914,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202470149"
   },
@@ -18530,7 +19054,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202308561"
   },
@@ -18863,7 +19387,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202401431"
   },
@@ -18965,7 +19489,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.advengsoft.2024.103754"
   },
@@ -19110,7 +19634,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.3390/modelling5040105"
   },
@@ -19292,7 +19816,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-02-2024-0083"
   },
@@ -19386,7 +19910,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104257"
   },
@@ -19491,7 +20015,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0235"
   },
@@ -19626,7 +20150,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-11-2023-0415"
   },
@@ -19731,7 +20255,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202404977"
   },
@@ -19825,7 +20349,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104538"
   },
@@ -19930,7 +20454,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2407473"
   },
@@ -20048,7 +20572,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104552"
   },
@@ -20143,7 +20667,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-01-2024-0020"
   },
@@ -20237,7 +20761,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmapro.2024.03.031"
   },
@@ -20584,7 +21108,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1073/pnas.2313464121"
   },
@@ -20721,7 +21245,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202470061"
   },
@@ -20858,7 +21382,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202405505"
   },
@@ -21185,7 +21709,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202401294"
   },
@@ -21270,7 +21794,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.21494/iste.op.2024.1227"
   },
@@ -21407,7 +21931,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2433588"
   },
@@ -21653,7 +22177,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202401110"
   },
@@ -21754,7 +22278,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1186/s41205-024-00219-w"
   },
@@ -21993,7 +22517,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/sciadv.adk3854"
   },
@@ -22095,7 +22619,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matdes.2024.112889"
   },
@@ -22170,7 +22694,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.15748/jasse.11.222"
   },
@@ -22287,7 +22811,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1109/access.2024.3369493"
   },
@@ -22542,7 +23066,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/sciadv.adl1549"
   },
@@ -22665,7 +23189,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2023.0198"
   },
@@ -22924,7 +23448,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202407232"
   },
@@ -23079,7 +23603,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202401920"
   },
@@ -23189,7 +23713,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matdes.2024.112659"
   },
@@ -23336,7 +23860,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2023.2299691"
   },
@@ -23447,7 +23971,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s40964-024-00598-w"
   },
@@ -23534,7 +24058,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-12-2023-0429"
   },
@@ -23667,7 +24191,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1145/3687924"
   },
@@ -23770,7 +24294,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1364/oe.544010"
   },
@@ -23872,7 +24396,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104324"
   },
@@ -23967,7 +24491,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-13470-6"
   },
@@ -24053,7 +24577,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104001"
   },
@@ -24144,7 +24668,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0193"
   },
@@ -24324,7 +24848,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202307830"
   },
@@ -24458,7 +24982,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.rcim.2023.102633"
   },
@@ -24581,7 +25105,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adem.202301917"
   },
@@ -24768,7 +25292,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/29963176.2024.2431816"
   },
@@ -24886,7 +25410,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104351"
   },
@@ -24988,7 +25512,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2023.103929"
   },
@@ -25149,7 +25673,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202402517"
   },
@@ -25282,7 +25806,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsami.4c12021"
   },
@@ -25400,7 +25924,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202470270"
   },
@@ -25560,7 +26084,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202408062"
   },
@@ -25781,7 +26305,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202406916"
   },
@@ -25984,7 +26508,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202307632"
   },
@@ -26102,7 +26626,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202405487"
   },
@@ -26291,7 +26815,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202404794"
   },
@@ -26586,7 +27110,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matdes.2024.112978"
   },
@@ -26691,7 +27215,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsami.4c04586"
   },
@@ -26808,7 +27332,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202410661"
   },
@@ -26954,7 +27478,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsabm.4c00223"
   },
@@ -27041,7 +27565,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-13430-0"
   },
@@ -27151,7 +27675,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmatprotec.2024.118364"
   },
@@ -27261,7 +27785,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104350"
   },
@@ -27362,7 +27886,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s41467-024-46591-3"
   },
@@ -27456,7 +27980,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104028"
   },
@@ -27574,7 +28098,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104221"
   },
@@ -27684,7 +28208,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104456"
   },
@@ -27775,7 +28299,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-04-2024-0166"
   },
@@ -27906,7 +28430,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1115/1.4064142"
   },
@@ -28000,7 +28524,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2023.103930"
   },
@@ -28133,7 +28657,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adem.202301699"
   },
@@ -28250,7 +28774,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addlet.2024.100250"
   },
@@ -28344,7 +28868,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1557/s43579-024-00631-7"
   },
@@ -28489,7 +29013,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202406132"
   },
@@ -28597,7 +29121,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1021/acsomega.4c01171"
   },
@@ -28752,7 +29276,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adfm.202314101"
   },
@@ -28935,7 +29459,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202414209"
   },
@@ -29116,7 +29640,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202401561"
   },
@@ -29273,7 +29797,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202470260"
   },
@@ -29430,7 +29954,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202403304"
   },
@@ -29523,7 +30047,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.oceram.2024.100705"
   },
@@ -29608,7 +30132,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.amf.2024.200158"
   },
@@ -29693,7 +30217,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1088/2631-8695/ad8ff6"
   },
@@ -29770,7 +30294,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.procir.2024.05.099"
   },
@@ -29872,7 +30396,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matdes.2024.113268"
   },
@@ -30005,7 +30529,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2023.0076"
   },
@@ -30107,7 +30631,7 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "last_seen_in_crossref_run": "2026-12-01",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "id": "10.1016/j.oceram.2024.100615"
   },
   "10.55041/ijsrem32147": {
@@ -30183,7 +30707,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.55041/ijsrem32147"
   },
@@ -30269,7 +30793,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104120"
   },
@@ -30411,7 +30935,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.mattod.2024.06.015"
   },
@@ -30636,7 +31160,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/scirobotics.adk4533"
   },
@@ -30707,7 +31231,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s42791-024-00090-0"
   },
@@ -30817,7 +31341,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104314"
   },
@@ -31022,7 +31546,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1126/sciadv.adn6129"
   },
@@ -31099,7 +31623,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1038/s43588-024-00669-6"
   },
@@ -31310,7 +31834,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/adma.202310040"
   },
@@ -31516,7 +32040,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s00170-024-14216-0"
   },
@@ -31621,7 +32145,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2023.0165"
   },
@@ -31712,7 +32236,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1089/3dp.2022.0153"
   },
@@ -31831,7 +32355,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/19475411.2024.2332645"
   },
@@ -31934,7 +32458,7 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.46519/ij3dptdi.1349314"
   },
@@ -32036,7 +32560,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.jmapro.2024.02.050"
   },
@@ -32186,7 +32710,7 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2024.104358"
   },
@@ -32313,416 +32837,8 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
+    "last_seen_in_crossref_run": "2026-12-02",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1080/17452759.2024.2349677"
-  },
-  "10.1016/j.addma.2024.104593": {
-    "author_details": [
-      {
-        "name": "Bo Yu",
-        "orcid": "",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Tong Yang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Huiqi Jiang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Xinyu Li",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Tiansheng Cui",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Ke Liu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Cheng Gong",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Weiwei Liu",
-        "orcid": "https://orcid.org/0000-0001-6036-9641",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Additive Manufacturing",
-    "crossref_target_issn": "2214-8604",
-    "issn": [
-      "2214-8604"
-    ],
-    "issn_l": "",
-    "publisher": "Elsevier BV",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4405105871",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S2764842179",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S2764842179",
-      "issn_l": "2214-7810",
-      "issn": [
-        "2214-7810",
-        "2214-8604"
-      ],
-      "type": "journal",
-      "host_organization_name": "Elsevier BV",
-      "works_count": 5106,
-      "cited_by_count": 246110,
-      "two_year_mean_citedness": 7.721680420105026,
-      "h_index": 193,
-      "i10_index": 3661,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "Core manufacturing journal",
-      "basis": "manual_core_venue",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 7.721680420105026,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 1",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "core",
-    "venue_scope": "core",
-    "core_source": "manual_core_venue",
-    "ai_summary_en": "1. Topic - The paper discusses bio-inspired terahertz metamaterials created through hybrid additive manufacturing techniques.\n2. Problem - There is a need for advanced materials that can effectively manipulate terahertz waves for various applications.\n3. Method - The authors employ a hybrid additive manufacturing approach to design and fabricate these metamaterials.\n4. Key Result - The resulting metamaterials demonstrate enhanced performance in terahertz wave manipulation compared to traditional methods.\n5. Takeaway - This research highlights the potential of combining bio-inspiration with advanced manufacturing techniques to create innovative materials for terahertz applications.",
-    "relevance_note_en": "The summary captures the essence of the research focus and findings related to terahertz metamaterials and manufacturing methods.",
-    "abstract_used_for_summary": false,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1016/j.addma.2024.104593"
-  },
-  "10.1002/adfm.202407592": {
-    "author_details": [
-      {
-        "name": "Qifan Wang",
-        "orcid": "",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-        ]
-      },
-      {
-        "name": "Yonggang Zhang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-        ]
-      },
-      {
-        "name": "Fei Shao",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-        ]
-      },
-      {
-        "name": "Xueying Yang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-        ]
-      },
-      {
-        "name": "Shuya Wang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-        ]
-      },
-      {
-        "name": "Yi Shen",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-        ]
-      },
-      {
-        "name": "Huanan Wang",
-        "orcid": "https://orcid.org/0000-0002-3737-1548",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China"
-          },
-          {
-            "name": "State Key Laboratory of Fine Chemicals Frontiers Science Center for Smart Materials Oriented Chemical Engineering School of Bioengineering Dalian University of Technology  Dalian 116024 P. R. China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "MOE Key Laboratory of Bio‐Intelligent Manufacturing Dalian Key Laboratory of Artificial Organ and Regenerative Medicine School of Bioengineering Dalian University of Technology  Dalian Liaoning 116085 P. R. China",
-          "State Key Laboratory of Fine Chemicals Frontiers Science Center for Smart Materials Oriented Chemical Engineering School of Bioengineering Dalian University of Technology  Dalian 116024 P. R. China"
-        ]
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Advanced Functional Materials",
-    "crossref_target_issn": "1616-301X",
-    "issn": [
-      "1616-301X",
-      "1616-3028"
-    ],
-    "issn_l": "",
-    "publisher": "Wiley",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4402181742",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S135204980",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S135204980",
-      "issn_l": "1616-301X",
-      "issn": [
-        "1616-301X",
-        "1616-3028"
-      ],
-      "type": "journal",
-      "host_organization_name": "Wiley",
-      "works_count": 42483,
-      "cited_by_count": 2508008,
-      "two_year_mean_citedness": 14.256403502995983,
-      "h_index": 476,
-      "i10_index": 26898,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "High-impact general journal",
-      "basis": "manual_core_venue",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 14.256403502995983,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 1",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "core",
-    "venue_scope": "core",
-    "core_source": "manual_core_venue",
-    "ai_summary_en": "1. Topic - The study focuses on designing 4D-printed scaffolds inspired by natural leaf curling for vascular reconstruction.\n2. Problem - Existing scaffolds lack the ability to undergo programmable transformations that mimic natural tissue behavior.\n3. Method - The authors developed Janus-structured scaffolds that transition from 2D to 3D shapes using a combination of polycaprolactone and hydrogel materials.\n4. Key Result - The scaffolds successfully demonstrated multi-step transformations and supported endothelial cell behavior, indicating potential for tissue-engineered blood vessels.\n5. Takeaway - This research introduces a novel approach to creating adaptive biomaterials that can respond to physiological conditions, enhancing regenerative medicine applications.",
-    "relevance_note_en": "The paper presents a significant advancement in the design of programmable biomaterials for medical applications.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1002/adfm.202407592"
-  },
-  "10.3390/app14093607": {
-    "author_details": [
-      {
-        "name": "Moises Batista",
-        "orcid": "https://orcid.org/0000-0001-8385-966X",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Mechanical Engineering and Industrial Design Department, School of Engineering, University of Cadiz, Avda. de la Universidad de Cadiz, 10, E11519 Puerto Real, Spain"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Mechanical Engineering and Industrial Design Department, School of Engineering, University of Cadiz, Avda. de la Universidad de Cadiz, 10, E11519 Puerto Real, Spain"
-        ]
-      },
-      {
-        "name": "Jairo Mora-Jimenez",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Mechanical Engineering and Industrial Design Department, School of Engineering, University of Cadiz, Avda. de la Universidad de Cadiz, 10, E11519 Puerto Real, Spain"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Mechanical Engineering and Industrial Design Department, School of Engineering, University of Cadiz, Avda. de la Universidad de Cadiz, 10, E11519 Puerto Real, Spain"
-        ]
-      },
-      {
-        "name": "Jorge Salguero",
-        "orcid": "https://orcid.org/0000-0002-9944-9144",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Mechanical Engineering and Industrial Design Department, School of Engineering, University of Cadiz, Avda. de la Universidad de Cadiz, 10, E11519 Puerto Real, Spain"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Mechanical Engineering and Industrial Design Department, School of Engineering, University of Cadiz, Avda. de la Universidad de Cadiz, 10, E11519 Puerto Real, Spain"
-        ]
-      },
-      {
-        "name": "Juan Manuel Vazquez-Martinez",
-        "orcid": "https://orcid.org/0000-0002-1227-7344",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Industrial Engineering and Civil Engineering Department, Polytechnic School of Engineering of Algeciras, Avda. Ramón Puyol, s/n, E11202 Algeciras, Spain"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Industrial Engineering and Civil Engineering Department, Polytechnic School of Engineering of Algeciras, Avda. Ramón Puyol, s/n, E11202 Algeciras, Spain"
-        ]
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
-    "issn": [
-      "2076-3417"
-    ],
-    "issn_l": "",
-    "publisher": "MDPI AG",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4395453382",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S4210205812",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S4210205812",
-      "issn_l": "2076-3417",
-      "issn": [
-        "2076-3417"
-      ],
-      "type": "journal",
-      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
-      "works_count": 90221,
-      "cited_by_count": 1102660,
-      "two_year_mean_citedness": 3.4639217413185706,
-      "h_index": 222,
-      "i10_index": 30588,
-      "is_core": true,
-      "is_oa": true,
-      "is_in_doaj": true
-    },
-    "journal_quality": {
-      "label": "Not classified",
-      "basis": "insufficient_open_metric",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 3.4639217413185706,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 2",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "non-core",
-    "venue_scope": "non-core",
-    "core_source": "schema_placeholder_crossref_rebuild",
-    "ai_summary_en": "1. Topic - This paper examines the performance of additive manufacturing technologies, specifically DLP and LCD methods.\n2. Problem - The study addresses the need for improved precision in non-metallic additive manufacturing processes for complex geometries.\n3. Method - A comparative analysis was conducted on DLP and LCD processes, focusing on the effects of various operating parameters and discretization on part accuracy.\n4. Key Result - DLP technology demonstrated superior precision, achieving feature sizes down to 200 µm, while LCD technology reached a minimum of 500 µm.\n5. Takeaway - The findings highlight the advantages of DLP over LCD in producing highly accurate parts, which is crucial for applications in industries like aeronautics and medicine.",
-    "relevance_note_en": "The summary captures the core findings and implications of the study on additive manufacturing technologies.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-01",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.3390/app14093607"
   }
 }
