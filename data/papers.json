@@ -32709,8 +32709,17 @@
         "orcid": "https://orcid.org/0009-0004-6141-0545",
         "position": "first",
         "is_corresponding": true,
-        "institutions": [],
-        "raw_affiliation_strings": []
+        "institutions": [
+          {
+            "name": "Indian Institute of Technology Palakkad",
+            "ror": "https://ror.org/0264cg909",
+            "country_code": "IN",
+            "type": "facility"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Indian Institute of Technology Palakkad"
+        ]
       }
     ],
     "corresponding_author_available": true,
@@ -32789,10 +32798,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-09-15",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-04",
     "is_weekly_new": false,
-    "not_seen_in_latest_crossref_run": true,
-    "last_seen_in_crossref_run": "2026-11-29",
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-04",
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
     "openalex_venue_rank_score": 1.2485207100591715,
@@ -69463,8 +69472,8 @@
             "type": "government"
           },
           {
-            "name": "Université de Bordeaux",
-            "ror": "https://ror.org/057qpr032",
+            "name": "Arts et Métiers",
+            "ror": "https://ror.org/018pp1107",
             "country_code": "FR",
             "type": "education"
           },
@@ -79511,10 +79520,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-12",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-03",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-04",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.464337003350886,
@@ -101925,6 +101934,298 @@
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 1.7860262008733625,
     "openalex_venue_rank_percentile": 0.277,
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+  },
+  {
+    "id": "10.1038/s41563-026-02809-x",
+    "title": "Photopolymerization-based in vivo printing of organic bioelectronics",
+    "authors": [
+      "Zhixing Ge",
+      "Chung Yin Tsang",
+      "Songyang Lv",
+      "Quanduo Liang",
+      "Yunxia Jin",
+      "Zixiong Wu",
+      "Shicheng Fan",
+      "Zhibei Wang",
+      "Zhijie Li",
+      "Shuhan Pan",
+      "Jizhong Wu",
+      "Chengzhi Zhang"
+    ],
+    "author_details": [
+      {
+        "name": "Zhixing Ge",
+        "orcid": "https://orcid.org/0000-0001-7459-2115",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Chung Yin Tsang",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Songyang Lv",
+        "orcid": "https://orcid.org/0009-0001-6491-9505",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Quanduo Liang",
+        "orcid": "https://orcid.org/0000-0001-7634-5417",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Yunxia Jin",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Zixiong Wu",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Shicheng Fan",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Zhibei Wang",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Zhijie Li",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Shuhan Pan",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Jizhong Wu",
+        "orcid": "https://orcid.org/0000-0003-4421-5970",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Chengzhi Zhang",
+        "orcid": "https://orcid.org/0000-0002-3268-1141",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Yuxin Liu",
+        "orcid": "https://orcid.org/0000-0003-0623-9402",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Junhua Zhao",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Bingbing Gao",
+        "orcid": "https://orcid.org/0000-0001-6999-1576",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Yong Zhang",
+        "orcid": "https://orcid.org/0000-0002-1303-0458",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Haibo Yu",
+        "orcid": "https://orcid.org/0000-0003-2990-8234",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Lianqing Liu",
+        "orcid": "https://orcid.org/0000-0002-2271-5870",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Zhenning Wang",
+        "orcid": "https://orcid.org/0000-0003-0557-3097",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Chwee Teck Lim",
+        "orcid": "https://orcid.org/0000-0003-4019-9782",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_authors": [
+      {
+        "name": "Lianqing Liu",
+        "orcid": "https://orcid.org/0000-0002-2271-5870",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Zhenning Wang",
+        "orcid": "https://orcid.org/0000-0003-0557-3097",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Chwee Teck Lim",
+        "orcid": "https://orcid.org/0000-0003-4019-9782",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "crossref",
+    "year": 2026,
+    "venue": "Nature Materials",
+    "doi": "10.1038/s41563-026-02809-x",
+    "url": "https://doi.org/10.1038/s41563-026-02809-x",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Nature Materials",
+    "crossref_target_issn": "1476-1122",
+    "issn": [
+      "1476-1122",
+      "1476-4660"
+    ],
+    "issn_l": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "openalex_checked": false,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S103895331",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S103895331",
+      "issn_l": "1476-1122",
+      "issn": [
+        "1476-1122",
+        "1476-4660"
+      ],
+      "type": "journal",
+      "host_organization_name": "Nature Portfolio",
+      "works_count": 6988,
+      "cited_by_count": 1683953,
+      "two_year_mean_citedness": 21.632967032967034,
+      "h_index": 649,
+      "i10_index": 4575,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "High-impact general journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 21.632967032967034,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": true,
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "categories": [
+      "Multi-material AM"
+    ],
+    "tags": [
+      "Additive manufacturing"
+    ],
+    "relevance_score": 5,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Photopolymerization-based in vivo printing of organic bioelectronics is a 2026 paper from Nature Materials about Additive manufacturing.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Additive manufacturing.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Additive manufacturing; current relevance score is 5/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Additive manufacturing; score: 5/10.",
+    "abstract_used_for_summary": false,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-04",
+    "last_updated": "2026-12-04",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-04",
+    "openalex_venue_rank": "Rank 1",
+    "openalex_venue_rank_number": 1,
+    "openalex_venue_rank_score": 21.632967032967034,
+    "openalex_venue_rank_percentile": 0.9953,
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
   },
   {
@@ -232828,10 +233129,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-24",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-04",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-01",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-04",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.7044257112750265,
@@ -326857,10 +327158,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-19",
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-03",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-04",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
     "openalex_venue_rank_score": 0.1440677966101695,
@@ -343422,7 +343723,7 @@
     "last_updated": "2026-12-04",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-04",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 3.1695652173913045,
