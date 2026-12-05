@@ -22577,7 +22577,7 @@
     "last_updated": "2026-12-05",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-05",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 1.7471264367816093,
@@ -32800,7 +32800,7 @@
     "first_added": "2026-09-15",
     "last_updated": "2026-12-05",
     "is_weekly_new": false,
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "last_seen_in_crossref_run": "2026-12-05",
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
@@ -41927,7 +41927,11 @@
         "position": "first",
         "is_corresponding": true,
         "institutions": [],
-        "raw_affiliation_strings": []
+        "raw_affiliation_strings": [
+          "Equinox Group, Kalkara KKR 1184, Malta",
+          "Institute for Research and Improvement in Social Sciences, Kalkara KKR 1184, Malta",
+          "Mediterranean Institute for Innovation, Communications and Technology, Kalkara KKR 1184, Malta"
+        ]
       }
     ],
     "corresponding_author_available": true,
@@ -49541,9 +49545,29 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Yimo Luo",
+        "openalex_author_id": "https://openalex.org/A5080895969",
+        "orcid": "https://orcid.org/0009-0008-5464-908X",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Hunan University",
+            "ror": "https://ror.org/05htk5m33",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "College of Civil Engineering, Hunan University, Changsha, 410082, Hunan, China",
+          "Key Laboratory of Building Safety and Energy Efficiency of the Ministry of Education, Hunan University, Changsha, 410082, China"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Energy",
     "doi": "10.1016/j.energy.2026.143293",
@@ -49562,8 +49586,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7242638690",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2497375143",
     "venue_metrics": {
@@ -52454,9 +52478,28 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Henrique Timm Vieira",
+        "openalex_author_id": "https://openalex.org/A5082895223",
+        "orcid": "https://orcid.org/0000-0002-0616-6007",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Universidade Federal de Pelotas",
+            "ror": "https://ror.org/05msy9z54",
+            "country_code": "BR",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Federal University of Pelotas Department of Semiology and Clinics, School of Dentistry, , Pelotas, Rio Grande do Sul 96015-560, Brazil"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Dentomaxillofacial Radiology",
     "doi": "10.1093/dmfr/twag081",
@@ -52476,8 +52519,8 @@
     "issn_l": "",
     "publisher": "Oxford University Press (OUP)",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7242650394",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S32481061",
     "venue_metrics": {
@@ -61500,7 +61543,7 @@
     "publisher": "IOP Publishing",
     "openalex_checked": true,
     "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7242577699",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S4210231351",
     "venue_metrics": {
@@ -97834,9 +97877,28 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Daryl W. Yee",
+        "openalex_author_id": "https://openalex.org/A5010727660",
+        "orcid": "https://orcid.org/0000-0002-4114-6167",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "https://ror.org/02s376052",
+            "country_code": "CH",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Institute of Electrical and Micro Engineering EPFL  Neuchâtel Switzerland"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Advanced Materials",
     "doi": "10.1002/adma.75789",
@@ -97856,8 +97918,8 @@
     "issn_l": "",
     "publisher": "Wiley",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7171634543",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S99352657",
     "venue_metrics": {
@@ -102527,9 +102589,29 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Qiang Yang",
+        "openalex_author_id": "https://openalex.org/A5152562908",
+        "orcid": null,
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Xi'an Jiaotong University",
+            "ror": "https://ror.org/017zhmm22",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "School of Mechanical Engineering, Xi’an Jiaotong University, Xi’an, 710049, China",
+          "State Key Laboratory for Manufacturing System Engineering, Xi’an Jiaotong University, Xi’an, 710049, China"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Additive Manufacturing Frontiers",
     "doi": "10.1016/j.amf.2026.200405",
@@ -102548,7 +102630,7 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W7214079858",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S5407037061",
@@ -104827,9 +104909,28 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Jorge Guillermo Díaz-Rodríguez",
+        "openalex_author_id": "https://openalex.org/A5013217847",
+        "orcid": "https://orcid.org/0000-0002-0479-4827",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Tecnológico de Monterrey",
+            "ror": "https://ror.org/03ayjn504",
+            "country_code": "MX",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Escuela de Ingenieria y Ciencias, Tecnologico de Monterrey, Guadalajara 45138, Jalisco, Mexico"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Processes",
     "doi": "10.3390/pr14111689",
@@ -104848,7 +104949,7 @@
     "issn_l": "",
     "publisher": "MDPI AG",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W7162245602",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S4210201879",
@@ -208239,7 +208340,7 @@
     "last_updated": "2026-12-05",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-05",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
     "openalex_venue_rank_score": 0.6416666666666667,
@@ -281559,12 +281660,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Tunis University",
-            "ror": "https://ror.org/02q1spa57",
-            "country_code": "TN",
-            "type": "education"
-          },
-          {
             "name": "National Engineering School of Tunis",
             "ror": "https://ror.org/03b1zjt31",
             "country_code": "TN",
@@ -321395,9 +321490,9 @@
     ],
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "3D Printing and Additive Manufacturing",
+    "crossref_target_issn": "2329-7662",
     "issn": [
       "2329-7662",
       "2329-7670"
