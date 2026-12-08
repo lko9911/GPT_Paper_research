@@ -1,4 +1,50 @@
 {
+  "10.31224/4291": {
+    "author_details": [
+      {
+        "name": "Shinichiro Ejiri",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "posted-content",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [],
+    "issn_l": "",
+    "publisher": "Open Engineering Inc",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4406215368",
+    "openalex_work_id": "",
+    "openalex_source_id": "",
+    "venue_metrics": {},
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": null,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile."
+    },
+    "venue_trust_reason": "missing venue metadata",
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "ai_summary_en": "1. Topic - This review focuses on wire arc additive manufacturing (WAAM) for creating industrial parts.\n2. Problem - The review identifies gaps in current research, particularly the limited application of WAAM across various industries and materials.\n3. Method - A comprehensive literature review was conducted to assess existing studies on WAAM in industrial contexts.\n4. Key Result - The findings reveal that while WAAM has been explored in multiple industries, significant areas like titanium and multi-material applications remain under-researched.\n5. Takeaway - To enhance WAAM's industrial adoption, future research should address the identified gaps in material and industry coverage.",
+    "relevance_note_en": "The summary accurately reflects the main points and findings of the review article.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "id": "10.31224/4291"
+  },
   "10.1109/case58245.2025.11163898": {
     "author_details": [
       {
@@ -19685,85 +19731,5 @@
     "not_seen_in_latest_crossref_run": false,
     "last_seen_in_crossref_run": "2026-07-07",
     "id": "10.1007/s00004-023-00759-4"
-  },
-  "10.26434/chemrxiv-2024-8dkh0": {
-    "author_details": [
-      {
-        "name": "Michael Pence",
-        "orcid": "https://orcid.org/0000-0001-5880-9812",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "University of Illinois Urbana-Champaign"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "University of Illinois Urbana-Champaign"
-        ]
-      },
-      {
-        "name": "Gavin Hazen",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "University of Illinois Urbana-Champaign"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "University of Illinois Urbana-Champaign"
-        ]
-      },
-      {
-        "name": "Joaquín Rodríguez López",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "University of Illinois Urbana-Champaign"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "University of Illinois Urbana-Champaign"
-        ]
-      }
-    ],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
-    "metadata_source": "crossref",
-    "crossref_type": "posted-content",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
-    "issn": [],
-    "issn_l": "",
-    "publisher": "American Chemical Society (ACS)",
-    "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "https://openalex.org/W4405696288",
-    "openalex_work_id": "",
-    "openalex_source_id": "",
-    "venue_metrics": {},
-    "journal_quality": {
-      "label": "Not classified",
-      "basis": "insufficient_open_metric",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": null,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile."
-    },
-    "venue_trust_reason": "missing venue metadata",
-    "core_status": "non-core",
-    "venue_scope": "non-core",
-    "core_source": "schema_placeholder_crossref_rebuild",
-    "ai_summary_en": "1. Topic - Closed-Loop Navigation of a Kinetic Zone Diagram for Redox-Mediated Electrocatalysis Using Bayesian Optimization, a Digital Twin, and Automated Electrochemistry is a 2024 paper from an unknown venue about Self-driving Labs, Digital Twins, and Manufacturing automation.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Self-driving Labs, Digital Twins, and Manufacturing automation.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Self-driving Labs, Digital Twins, and Manufacturing automation; current relevance score is 7/10.",
-    "relevance_note_en": "Relevant to the tracker through Self-driving Labs, Digital Twins, and Manufacturing automation; score: 7/10.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "id": "10.26434/chemrxiv-2024-8dkh0"
   }
 }
