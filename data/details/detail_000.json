@@ -3178,8 +3178,8 @@
         ]
       }
     ],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
     "crossref_collection_route": "keyword_query",
@@ -3191,8 +3191,8 @@
     "issn_l": "",
     "publisher": "MDPI AG",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7247572007",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2737559645",
     "venue_metrics": {
@@ -4128,8 +4128,8 @@
     "abstract_used_for_summary": false,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "not_seen_in_latest_crossref_run": true,
-    "last_seen_in_crossref_run": "2026-12-07",
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-08",
     "id": "10.1016/j.jmapro.2026.09.046"
   },
   "10.3389/fmech.2026.1847187": {
@@ -14767,8 +14767,8 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-06",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-08",
+    "not_seen_in_latest_crossref_run": false,
     "id": "10.1155/joro/6401146"
   },
   "10.1007/s40964-026-01843-0": {
@@ -26541,6 +26541,121 @@
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-05-2025-0187"
   },
+  "10.3390/jmmp10120569": {
+    "author_details": [
+      {
+        "name": "Rodrigo Antunes",
+        "orcid": "https://orcid.org/0009-0002-6599-6905",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal"
+          },
+          {
+            "name": "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal",
+          "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+        ]
+      },
+      {
+        "name": "Thiago Assis Dutra",
+        "orcid": "https://orcid.org/0000-0002-3576-5703",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal"
+          },
+          {
+            "name": "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal",
+          "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+        ]
+      },
+      {
+        "name": "Pedro Dinis Gaspar",
+        "orcid": "https://orcid.org/0000-0003-1691-1709",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal"
+          },
+          {
+            "name": "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal",
+          "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+        ]
+      }
+    ],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "2504-4494"
+    ],
+    "issn_l": "",
+    "publisher": "MDPI AG",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S4210232045",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S4210232045",
+      "issn_l": "2504-4494",
+      "issn": [
+        "2504-4494"
+      ],
+      "type": "journal",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "works_count": 1816,
+      "cited_by_count": 19084,
+      "two_year_mean_citedness": 3.456932773109244,
+      "h_index": 55,
+      "i10_index": 507,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 3.456932773109244,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 2",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "ai_summary_en": "1. Topic - Additive Manufacturing of Soft Robotic Grippers for Horticultural Handling: Materials, Integrated Sensing, and Computational Design is a 2026 paper from Journal of Manufacturing and Materials Processing about Manufacturing automation.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Manufacturing automation.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Manufacturing automation; current relevance score is 7/10.",
+    "relevance_note_en": "Relevant to the tracker through Manufacturing automation; score: 7/10.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-08",
+    "id": "10.3390/jmmp10120569"
+  },
   "10.1016/j.jmsy.2026.07.016": {
     "author_details": [
       {
@@ -28581,100 +28696,5 @@
     "last_seen_in_crossref_run": "2026-12-08",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1108/rpj-12-2025-0666"
-  },
-  "10.1007/s10845-025-02652-y": {
-    "author_details": [
-      {
-        "name": "Yicheng Sun",
-        "orcid": "",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Minjun Xu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Jinsong Bao",
-        "orcid": "https://orcid.org/0000-0003-1999-1003",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Shimin Liu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Journal of Intelligent Manufacturing",
-    "crossref_target_issn": "0956-5515",
-    "issn": [
-      "0956-5515",
-      "1572-8145"
-    ],
-    "issn_l": "",
-    "publisher": "Springer Science and Business Media LLC",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4412737170",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S161464388",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S161464388",
-      "issn_l": "0956-5515",
-      "issn": [
-        "0956-5515",
-        "1572-8145"
-      ],
-      "type": "journal",
-      "host_organization_name": "Springer Science+Business Media",
-      "works_count": 3654,
-      "cited_by_count": 127309,
-      "two_year_mean_citedness": 6.610223642172524,
-      "h_index": 139,
-      "i10_index": 2475,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "Core manufacturing journal",
-      "basis": "manual_core_venue",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 6.610223642172524,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 1",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "core",
-    "venue_scope": "core",
-    "core_source": "manual_core_venue",
-    "ai_summary_en": "1. Topic - The paper discusses a digital twin framework for machining processes.\n2. Problem - It addresses the challenges of integrating perception and cognition in machining systems.\n3. Method - The authors propose a biomimetic approach to enhance responsiveness in digital twins.\n4. Key Result - The approach demonstrates improved adaptability and efficiency in machining operations.\n5. Takeaway - Implementing biomimetic principles can significantly advance the capabilities of digital twins in manufacturing.",
-    "relevance_note_en": "The summary captures the essence of the paper's focus on digital twins and biomimetic methods in machining.",
-    "abstract_used_for_summary": false,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1007/s10845-025-02652-y"
   }
 }

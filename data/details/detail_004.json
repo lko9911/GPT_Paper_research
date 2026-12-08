@@ -1,4 +1,81 @@
 {
+  "10.1016/j.heliyon.2025.e43416": {
+    "author_details": [
+      {
+        "name": "Shokouh Dezianian",
+        "orcid": "https://orcid.org/0000-0003-3729-2812",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Mohammad Azadi",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "2405-8440"
+    ],
+    "issn_l": "",
+    "publisher": "Elsevier BV",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4410609868",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S2898612692",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S2898612692",
+      "issn_l": "2405-8440",
+      "issn": [
+        "2405-8440"
+      ],
+      "type": "journal",
+      "host_organization_name": "Elsevier BV",
+      "works_count": 45505,
+      "cited_by_count": 696973,
+      "two_year_mean_citedness": 8.145675842723339,
+      "h_index": 182,
+      "i10_index": 18830,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 8.145675842723339,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "ai_summary_en": "1. Topic - This study investigates the energy absorption and compressive properties of 3D-printed bi/multi-material polymeric metamaterials.\n2. Problem - The research addresses the performance of different metamaterial cell structures under compressive loads.\n3. Method - The authors employed design of experiments (DOE) and fabricated samples using fused deposition modeling (FDM), followed by compressive testing and finite element simulation for analysis.\n4. Key Result - Findings revealed that metamaterials exhibited superior compressive properties compared to solid structures, with honeycomb, re-entrant, and cubic cells showing the highest yield stress.\n5. Takeaway - The type of cell structure significantly influences mechanical properties, while the material's impact is less pronounced.",
+    "relevance_note_en": "The summary captures the core aspects of the research, including the focus on metamaterial structures and their mechanical properties.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-08",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1016/j.heliyon.2025.e43416"
+  },
   "10.1038/s41467-024-55323-6": {
     "author_details": [
       {
@@ -9157,7 +9234,7 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "id": "10.21037/ajo-24-59"
   },
   "10.34133/cbsystems.0406": {
@@ -33858,92 +33935,5 @@
     "last_seen_in_crossref_run": "2026-12-08",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.addma.2025.104850"
-  },
-  "10.1108/rpj-07-2024-0306": {
-    "author_details": [
-      {
-        "name": "Kieran D. Beaumont",
-        "orcid": "",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Joseph R. Kubalak",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Christopher B. Williams",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Rapid Prototyping Journal",
-    "crossref_target_issn": "1355-2546",
-    "issn": [
-      "1355-2546",
-      "1758-7670"
-    ],
-    "issn_l": "",
-    "publisher": "Emerald",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4405849943",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S173500210",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S173500210",
-      "issn_l": "1355-2546",
-      "issn": [
-        "1355-2546",
-        "1758-7670"
-      ],
-      "type": "journal",
-      "host_organization_name": "Emerald Publishing Limited",
-      "works_count": 2524,
-      "cited_by_count": 98147,
-      "two_year_mean_citedness": 3.0,
-      "h_index": 139,
-      "i10_index": 1507,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "Core manufacturing journal",
-      "basis": "manual_core_venue",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 3.0,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 3",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "core",
-    "venue_scope": "core",
-    "core_source": "manual_core_venue",
-    "ai_summary_en": "1. Topic - The study focuses on the influence of build direction on overhang design constraints in multiaxis material extrusion.\n2. Problem - There is a lack of established design guidelines for support-free overhangs in multi-axis additive manufacturing.\n3. Method - The research utilized a 6-degree-of-freedom robotic arm to print test pieces with varying overhang angles and build directions to assess surface quality.\n4. Key Result - The findings indicated that the overhang threshold for traditional XY-planar printing remains applicable across different build directions without compromising surface fidelity.\n5. Takeaway - Designers can optimize tool orientation in multi-axis printing to enhance part accuracy while minimizing the need for support structures.",
-    "relevance_note_en": "The paper addresses a significant gap in additive manufacturing design guidelines, making it highly relevant for practitioners.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1108/rpj-07-2024-0306"
   }
 }

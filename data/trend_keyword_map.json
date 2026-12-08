@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:11:01+00:00",
+  "updated_at": "2026-12-08T20:43:21+00:00",
   "source": "derived from titles, tags, AI Q5 summaries, relevance notes, and public metadata; abstract text is not published",
   "recent_basis": "publication year 2026, plus records explicitly marked weekly-new",
   "node_count": 30,
@@ -11,7 +11,7 @@
       "group": "AM",
       "count": 1254,
       "recent_count": 525,
-      "trend_score": 0.9955,
+      "trend_score": 0.9953,
       "x": 310.0,
       "y": 148.0,
       "radius": 22.9
@@ -20,9 +20,9 @@
       "id": "additive-manufacturing",
       "label": "Additive Manufacturing",
       "group": "AM",
-      "count": 1273,
-      "recent_count": 493,
-      "trend_score": 0.9573,
+      "count": 1274,
+      "recent_count": 494,
+      "trend_score": 0.9587,
       "x": 369.8,
       "y": 170.5,
       "radius": 23.0
@@ -33,7 +33,7 @@
       "group": "AM",
       "count": 667,
       "recent_count": 217,
-      "trend_score": 0.4465,
+      "trend_score": 0.4464,
       "x": 359.4,
       "y": 233.5,
       "radius": 18.6
@@ -55,7 +55,7 @@
       "group": "AI",
       "count": 397,
       "recent_count": 187,
-      "trend_score": 0.3429,
+      "trend_score": 0.3428,
       "x": 684.0,
       "y": 120.0,
       "radius": 15.9
@@ -66,7 +66,7 @@
       "group": "Automation",
       "count": 321,
       "recent_count": 133,
-      "trend_score": 0.253,
+      "trend_score": 0.2529,
       "x": 525.0,
       "y": 158.0,
       "radius": 15.0
@@ -77,7 +77,7 @@
       "group": "4D",
       "count": 285,
       "recent_count": 111,
-      "trend_score": 0.2152,
+      "trend_score": 0.2151,
       "x": 285.0,
       "y": 298.0,
       "radius": 14.6
@@ -97,12 +97,12 @@
       "id": "soft-robotics",
       "label": "Soft Robotics",
       "group": "Robotics",
-      "count": 226,
-      "recent_count": 100,
-      "trend_score": 0.1866,
+      "count": 227,
+      "recent_count": 101,
+      "trend_score": 0.1881,
       "x": 540.0,
       "y": 318.0,
-      "radius": 13.7
+      "radius": 13.8
     },
     {
       "id": "metamaterials",
@@ -121,7 +121,7 @@
       "group": "AM",
       "count": 245,
       "recent_count": 88,
-      "trend_score": 0.1751,
+      "trend_score": 0.175,
       "x": 310.0,
       "y": 274.0,
       "radius": 14.0
@@ -130,9 +130,9 @@
       "id": "monitoring",
       "label": "In-situ Monitoring",
       "group": "Automation",
-      "count": 215,
-      "recent_count": 86,
-      "trend_score": 0.1653,
+      "count": 216,
+      "recent_count": 87,
+      "trend_score": 0.1669,
       "x": 589.0,
       "y": 210.0,
       "radius": 13.6
@@ -154,7 +154,7 @@
       "group": "AM",
       "count": 162,
       "recent_count": 72,
-      "trend_score": 0.1342,
+      "trend_score": 0.1341,
       "x": 260.6,
       "y": 233.5,
       "radius": 12.7
@@ -176,7 +176,7 @@
       "group": "Application",
       "count": 137,
       "recent_count": 47,
-      "trend_score": 0.095,
+      "trend_score": 0.0949,
       "x": 160.0,
       "y": 285.5,
       "radius": 12.2
@@ -231,7 +231,7 @@
       "group": "Materials",
       "count": 82,
       "recent_count": 28,
-      "trend_score": 0.0567,
+      "trend_score": 0.0566,
       "x": 121.0,
       "y": 170.0,
       "radius": 11.1
@@ -242,7 +242,7 @@
       "group": "AI",
       "count": 54,
       "recent_count": 31,
-      "trend_score": 0.0541,
+      "trend_score": 0.054,
       "x": 620.0,
       "y": 172.0,
       "radius": 10.3
@@ -253,7 +253,7 @@
       "group": "AML",
       "count": 37,
       "recent_count": 31,
-      "trend_score": 0.0501,
+      "trend_score": 0.05,
       "x": 710.0,
       "y": 248.0,
       "radius": 9.7
@@ -436,8 +436,8 @@
     {
       "source": "additive-manufacturing",
       "target": "soft-robotics",
-      "count": 170,
-      "recent_count": 62
+      "count": 171,
+      "recent_count": 63
     },
     {
       "source": "multi-material-am",
@@ -471,6 +471,12 @@
     },
     {
       "source": "additive-manufacturing",
+      "target": "monitoring",
+      "count": 142,
+      "recent_count": 52
+    },
+    {
+      "source": "additive-manufacturing",
       "target": "fdm-material-extrusion",
       "count": 137,
       "recent_count": 52
@@ -480,12 +486,6 @@
       "target": "process-optimization",
       "count": 104,
       "recent_count": 52
-    },
-    {
-      "source": "additive-manufacturing",
-      "target": "monitoring",
-      "count": 141,
-      "recent_count": 51
     },
     {
       "source": "multi-material-am",
@@ -710,16 +710,16 @@
       "recent_count": 20
     },
     {
+      "source": "monitoring",
+      "target": "soft-robotics",
+      "count": 45,
+      "recent_count": 20
+    },
+    {
       "source": "formulation-discovery",
       "target": "machine-learning",
       "count": 26,
       "recent_count": 20
-    },
-    {
-      "source": "monitoring",
-      "target": "soft-robotics",
-      "count": 44,
-      "recent_count": 19
     },
     {
       "source": "additive-manufacturing",

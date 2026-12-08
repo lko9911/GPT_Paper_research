@@ -1183,6 +1183,12 @@
       "Reviews and Surveys",
       "Multi-material AM"
     ],
+    "corresponding_authors": [
+      {
+        "name": "Zhongbao Wang",
+        "is_corresponding": true
+      }
+    ],
     "curation_priority": false,
     "doi": "10.3390/gels12121118",
     "first_added": "2026-12-08",
@@ -1607,7 +1613,7 @@
     "id": "10.1016/j.jmapro.2026.09.046",
     "is_core_venue": true,
     "is_weekly_new": false,
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "openai_summary_applied": false,
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR.",
@@ -6412,7 +6418,7 @@
     "id": "10.1155/joro/6401146",
     "is_core_venue": false,
     "is_weekly_new": false,
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-08",
     "openai_summary_applied": true,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR.",
@@ -11441,6 +11447,45 @@
     "title": "Additive manufacturing for functional design: a review of capabilities, strategies and applications",
     "url": "https://doi.org/10.1108/rpj-05-2025-0187",
     "venue": "Rapid Prototyping Journal",
+    "venue_trust": "trusted",
+    "year": 2026,
+    "status": "active"
+  },
+  {
+    "authors": [
+      "Rodrigo Antunes",
+      "Thiago Assis Dutra",
+      "Pedro Dinis Gaspar"
+    ],
+    "categories": [
+      "Reviews and Surveys",
+      "Computational Design"
+    ],
+    "curation_priority": false,
+    "doi": "10.3390/jmmp10120569",
+    "first_added": "2026-12-08",
+    "id": "10.3390/jmmp10120569",
+    "is_core_venue": false,
+    "is_weekly_new": true,
+    "last_updated": "2026-12-08",
+    "openai_summary_applied": false,
+    "openalex_venue_rank": "Rank 2",
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR.",
+    "openalex_venue_rank_number": 2,
+    "openalex_venue_rank_percentile": 0.5,
+    "openalex_venue_rank_score": 3.456932773109244,
+    "publication_type": "journal_article",
+    "relevance_score": 7,
+    "source": [
+      "Crossref"
+    ],
+    "summary_provider": "fallback",
+    "tags": [
+      "Manufacturing automation"
+    ],
+    "title": "Additive Manufacturing of Soft Robotic Grippers for Horticultural Handling: Materials, Integrated Sensing, and Computational Design",
+    "url": "https://doi.org/10.3390/jmmp10120569",
+    "venue": "Journal of Manufacturing and Materials Processing",
     "venue_trust": "trusted",
     "year": 2026,
     "status": "active"

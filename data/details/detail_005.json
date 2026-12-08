@@ -1,4 +1,91 @@
 {
+  "10.1108/rpj-07-2024-0306": {
+    "author_details": [
+      {
+        "name": "Kieran D. Beaumont",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Joseph R. Kubalak",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Christopher B. Williams",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Rapid Prototyping Journal",
+    "crossref_target_issn": "1355-2546",
+    "issn": [
+      "1355-2546",
+      "1758-7670"
+    ],
+    "issn_l": "",
+    "publisher": "Emerald",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4405849943",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S173500210",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S173500210",
+      "issn_l": "1355-2546",
+      "issn": [
+        "1355-2546",
+        "1758-7670"
+      ],
+      "type": "journal",
+      "host_organization_name": "Emerald Publishing Limited",
+      "works_count": 2524,
+      "cited_by_count": 98147,
+      "two_year_mean_citedness": 3.0,
+      "h_index": 139,
+      "i10_index": 1507,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "Core manufacturing journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 3.0,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 3",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "ai_summary_en": "1. Topic - The study focuses on the influence of build direction on overhang design constraints in multiaxis material extrusion.\n2. Problem - There is a lack of established design guidelines for support-free overhangs in multi-axis additive manufacturing.\n3. Method - The research utilized a 6-degree-of-freedom robotic arm to print test pieces with varying overhang angles and build directions to assess surface quality.\n4. Key Result - The findings indicated that the overhang threshold for traditional XY-planar printing remains applicable across different build directions without compromising surface fidelity.\n5. Takeaway - Designers can optimize tool orientation in multi-axis printing to enhance part accuracy while minimizing the need for support structures.",
+    "relevance_note_en": "The paper addresses a significant gap in additive manufacturing design guidelines, making it highly relevant for practitioners.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-08",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1108/rpj-07-2024-0306"
+  },
   "10.1007/s40964-025-01034-3": {
     "author_details": [
       {
@@ -18913,7 +19000,7 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "id": "10.1016/j.jii.2024.100563"
   },
   "10.3390/jmmp8010040": {
@@ -25615,7 +25702,14 @@
         "orcid": null,
         "position": "first",
         "is_corresponding": false,
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Safran (United Kingdom)",
+            "ror": "https://ror.org/00dymss37",
+            "country_code": "GB",
+            "type": "company"
+          }
+        ],
         "raw_affiliation_strings": [
           "Metrologist , Safran Nacelles , Burnley , United Kingdom"
         ]
@@ -30990,188 +31084,5 @@
     "last_seen_in_crossref_run": "2026-10-20",
     "not_seen_in_latest_crossref_run": true,
     "id": "10.1021/acsmaterialslett.3c01359"
-  },
-  "10.1002/smll.202401344": {
-    "author_details": [
-      {
-        "name": "Niklas Schwegler",
-        "orcid": "https://orcid.org/0000-0002-0954-7956",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-          },
-          {
-            "name": "Institute of Organic Chemistry Heidelberg University  Im Neuenheimer Feld 270 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany",
-          "Institute of Organic Chemistry Heidelberg University  Im Neuenheimer Feld 270 69120 Heidelberg Germany"
-        ]
-      },
-      {
-        "name": "Tanisha Gebert",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-        ]
-      },
-      {
-        "name": "Maria Villiou",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-        ]
-      },
-      {
-        "name": "Federico Colombo",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-        ]
-      },
-      {
-        "name": "Barbara Schamberger",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-        ]
-      },
-      {
-        "name": "Christine Selhuber‐Unkel",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-        ]
-      },
-      {
-        "name": "Franziska Thomas",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute of Organic Chemistry Heidelberg University  Im Neuenheimer Feld 270 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute of Organic Chemistry Heidelberg University  Im Neuenheimer Feld 270 69120 Heidelberg Germany"
-        ]
-      },
-      {
-        "name": "Eva Blasco",
-        "orcid": "https://orcid.org/0000-0002-0849-4223",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany"
-          },
-          {
-            "name": "Institute of Organic Chemistry Heidelberg University  Im Neuenheimer Feld 270 69120 Heidelberg Germany"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Institute for Molecular Systems Engineering and Advanced Materials Heidelberg University  Im Neuenheimer Feld 225 69120 Heidelberg Germany",
-          "Institute of Organic Chemistry Heidelberg University  Im Neuenheimer Feld 270 69120 Heidelberg Germany"
-        ]
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
-    "issn": [
-      "1613-6810",
-      "1613-6829"
-    ],
-    "issn_l": "",
-    "publisher": "Wiley",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4396676538",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S94619837",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S94619837",
-      "issn_l": "1613-6810",
-      "issn": [
-        "1613-6810",
-        "1613-6829"
-      ],
-      "type": "journal",
-      "host_organization_name": "Wiley",
-      "works_count": 33290,
-      "cited_by_count": 1273883,
-      "two_year_mean_citedness": 8.463642428285524,
-      "h_index": 348,
-      "i10_index": 18721,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "Not classified",
-      "basis": "insufficient_open_metric",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 8.463642428285524,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 1",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "non-core",
-    "venue_scope": "non-core",
-    "core_source": "schema_placeholder_crossref_rebuild",
-    "ai_summary_en": "1. Topic - The study focuses on a novel method for 3D printing hydrogels that can either attract or repel cells.\n2. Problem - Existing 3D printing techniques lack the ability to precisely control cell interactions within microstructured materials.\n3. Method - The authors utilize two-photon laser printing to create customizable cell-adhesive and cell-repellent multimaterials with a specific peptide design.\n4. Key Result - The method allows for the successful fabrication of high-resolution 3D structures that support fibroblast cell adhesion while maintaining mechanical properties.\n5. Takeaway - This innovative approach enhances the potential for creating complex cellular environments for various biological applications.",
-    "relevance_note_en": "The summary accurately captures the essence of the research and its implications in the field of 3D printing and cellular studies.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1002/smll.202401344"
   }
 }

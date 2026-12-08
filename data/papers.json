@@ -479,6 +479,12 @@
             "ror": "https://ror.org/0245cg223",
             "country_code": "DE",
             "type": "education"
+          },
+          {
+            "name": "University Medical Center Freiburg",
+            "ror": "https://ror.org/03vzbgh69",
+            "country_code": "DE",
+            "type": "healthcare"
           }
         ],
         "raw_affiliation_strings": [
@@ -4623,9 +4629,28 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Zhongbao Wang",
+        "openalex_author_id": "https://openalex.org/A5148690140",
+        "orcid": null,
+        "position": "first",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Ningbo University",
+            "ror": "https://ror.org/03et85d35",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "School of Mechanical Engineering and Intelligent Manufacturing, Ningbo University, Ningbo 315211, China"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Gels",
     "doi": "10.3390/gels12121118",
@@ -4644,8 +4669,8 @@
     "issn_l": "",
     "publisher": "MDPI AG",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7247572007",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2737559645",
     "venue_metrics": {
@@ -6176,10 +6201,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-10-01",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "is_weekly_new": false,
-    "not_seen_in_latest_crossref_run": true,
-    "last_seen_in_crossref_run": "2026-12-07",
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-08",
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 8.200902151283831,
@@ -22149,12 +22174,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Montanuniversität Leoben",
-            "ror": "https://ror.org/02fhfw393",
-            "country_code": "AT",
-            "type": "education"
-          },
-          {
             "name": "Polymer Competence Center Leoben (Austria)",
             "ror": "https://ror.org/02j8sxk20",
             "country_code": "AT",
@@ -22371,12 +22390,6 @@
             "name": "Lovely Professional University",
             "ror": "https://ror.org/00et6q107",
             "country_code": "IN",
-            "type": "education"
-          },
-          {
-            "name": "Universiti Teknologi MARA System",
-            "ror": "https://ror.org/030847t23",
-            "country_code": "MY",
             "type": "education"
           },
           {
@@ -22881,10 +22894,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-24",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-08",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-06",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-08",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 1.7471264367816093,
@@ -25347,12 +25360,6 @@
         "position": "last",
         "is_corresponding": true,
         "institutions": [
-          {
-            "name": "Johns Hopkins University",
-            "ror": "https://ror.org/00za53h95",
-            "country_code": "US",
-            "type": "education"
-          },
           {
             "name": "Johns Hopkins Hospital",
             "ror": "https://ror.org/05cb1k848",
@@ -36059,12 +36066,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Chinese Academy of Sciences",
-            "ror": "https://ror.org/034t30j35",
-            "country_code": "CN",
-            "type": "government"
-          },
-          {
             "name": "Institute of Automation",
             "ror": "https://ror.org/022c3hy66",
             "country_code": "CN",
@@ -38756,6 +38757,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "Dr. D.Y. Patil Vidyapeeth, Pune",
+            "ror": "https://ror.org/00s2qq515",
+            "country_code": "IN",
+            "type": "education"
+          },
+          {
             "name": "Dnyaan Prasad Global University",
             "ror": "https://ror.org/05tjdxm47",
             "country_code": "IN",
@@ -41029,6 +41036,157 @@
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 3.0,
     "openalex_venue_rank_percentile": 0.4366,
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+  },
+  {
+    "id": "10.3390/jmmp10120569",
+    "title": "Additive Manufacturing of Soft Robotic Grippers for Horticultural Handling: Materials, Integrated Sensing, and Computational Design",
+    "authors": [
+      "Rodrigo Antunes",
+      "Thiago Assis Dutra",
+      "Pedro Dinis Gaspar"
+    ],
+    "author_details": [
+      {
+        "name": "Rodrigo Antunes",
+        "orcid": "https://orcid.org/0009-0002-6599-6905",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal"
+          },
+          {
+            "name": "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal",
+          "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+        ]
+      },
+      {
+        "name": "Thiago Assis Dutra",
+        "orcid": "https://orcid.org/0000-0002-3576-5703",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal"
+          },
+          {
+            "name": "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal",
+          "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+        ]
+      },
+      {
+        "name": "Pedro Dinis Gaspar",
+        "orcid": "https://orcid.org/0000-0003-1691-1709",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal"
+          },
+          {
+            "name": "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Electromechanical Engineering, University of Beira Interior, Calçada Fonte do Lameiro 6, 6200-358 Covilhã, Portugal",
+          "Centre for Mechanical and Aerospace Science and Technologies (C-MAST-UBI), University of Beira Interior, R. Marquês de D’Ávila e Bolama, 6201-001 Covilhã, Portugal"
+        ]
+      }
+    ],
+    "corresponding_authors": [],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "year": 2026,
+    "venue": "Journal of Manufacturing and Materials Processing",
+    "doi": "10.3390/jmmp10120569",
+    "url": "https://doi.org/10.3390/jmmp10120569",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "2504-4494"
+    ],
+    "issn_l": "",
+    "publisher": "MDPI AG",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S4210232045",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S4210232045",
+      "issn_l": "2504-4494",
+      "issn": [
+        "2504-4494"
+      ],
+      "type": "journal",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "works_count": 1816,
+      "cited_by_count": 19084,
+      "two_year_mean_citedness": 3.456932773109244,
+      "h_index": 55,
+      "i10_index": 507,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 3.456932773109244,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 2",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": false,
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "categories": [
+      "Reviews and Surveys",
+      "Computational Design"
+    ],
+    "tags": [
+      "Manufacturing automation"
+    ],
+    "relevance_score": 7,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Additive Manufacturing of Soft Robotic Grippers for Horticultural Handling: Materials, Integrated Sensing, and Computational Design is a 2026 paper from Journal of Manufacturing and Materials Processing about Manufacturing automation.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Manufacturing automation.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Manufacturing automation; current relevance score is 7/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Manufacturing automation; score: 7/10.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-08",
+    "last_updated": "2026-12-08",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-08",
+    "openalex_venue_rank": "Rank 2",
+    "openalex_venue_rank_number": 2,
+    "openalex_venue_rank_score": 3.456932773109244,
+    "openalex_venue_rank_percentile": 0.5,
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
   },
   {
@@ -48728,6 +48886,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "Newcastle University Singapore",
+            "ror": "https://ror.org/00mbfhq81",
+            "country_code": "SG",
+            "type": "education"
+          },
+          {
             "name": "Newcastle University",
             "ror": "https://ror.org/01kj2bm70",
             "country_code": "GB",
@@ -55063,10 +55227,10 @@
             "type": "nonprofit"
           },
           {
-            "name": "Centro de Investigación Biomédica en Red",
-            "ror": "https://ror.org/02g87qh62",
+            "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine",
+            "ror": "https://ror.org/01gm5f004",
             "country_code": "ES",
-            "type": "facility"
+            "type": "other"
           },
           {
             "name": "Instituto de Nanociencia y Materiales de Aragón",
@@ -63615,7 +63779,7 @@
     "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
     "openalex_checked": true,
     "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7247614568",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S4210169774",
     "venue_metrics": {
@@ -65605,6 +65769,12 @@
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "PSG INSTITUTE OF TECHNOLOGY AND APPLIED RESEARCH",
+            "ror": "https://ror.org/01sa9ng67",
+            "country_code": "IN",
+            "type": "education"
+          },
           {
             "name": "PSG College of Technology",
             "ror": "https://ror.org/01tez1r52",
@@ -67665,6 +67835,12 @@
             "ror": "https://ror.org/01sfm2718",
             "country_code": "CN",
             "type": "education"
+          },
+          {
+            "name": "State Key Laboratory of Natural Medicine",
+            "ror": "https://ror.org/01as92r37",
+            "country_code": "CN",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -67683,6 +67859,12 @@
             "ror": "https://ror.org/01sfm2718",
             "country_code": "CN",
             "type": "education"
+          },
+          {
+            "name": "State Key Laboratory of Natural Medicine",
+            "ror": "https://ror.org/01as92r37",
+            "country_code": "CN",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -68355,12 +68537,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Florida State University",
-            "ror": "https://ror.org/05g3dte14",
-            "country_code": "US",
-            "type": "education"
-          },
-          {
             "name": "Florida A&M University - Florida State University College of Engineering",
             "ror": "https://ror.org/01v4tq883",
             "country_code": "US",
@@ -68384,12 +68560,6 @@
         "position": "last",
         "is_corresponding": true,
         "institutions": [
-          {
-            "name": "Florida State University",
-            "ror": "https://ror.org/05g3dte14",
-            "country_code": "US",
-            "type": "education"
-          },
           {
             "name": "Florida A&M University - Florida State University College of Engineering",
             "ror": "https://ror.org/01v4tq883",
@@ -76413,12 +76583,6 @@
           {
             "name": "SRM University, Andhra Pradesh",
             "ror": "https://ror.org/013vs5h31",
-            "country_code": "IN",
-            "type": "education"
-          },
-          {
-            "name": "SRM University",
-            "ror": "https://ror.org/037skf023",
             "country_code": "IN",
             "type": "education"
           }
@@ -85875,12 +86039,6 @@
           {
             "name": "Kunming University of Science and Technology",
             "ror": "https://ror.org/00xyeez13",
-            "country_code": "CN",
-            "type": "education"
-          },
-          {
-            "name": "Kunming Medical University",
-            "ror": "https://ror.org/038c3w259",
             "country_code": "CN",
             "type": "education"
           },
@@ -107839,6 +107997,12 @@
             "ror": "https://ror.org/05etnz140",
             "country_code": "CN",
             "type": "facility"
+          },
+          {
+            "name": "State Key Laboratory of High Performance Ceramics and Superfine Microstructure",
+            "ror": "https://ror.org/03yvpw311",
+            "country_code": "CN",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -109291,6 +109455,12 @@
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "Newcastle University Singapore",
+            "ror": "https://ror.org/00mbfhq81",
+            "country_code": "SG",
+            "type": "education"
+          },
           {
             "name": "Newcastle University",
             "ror": "https://ror.org/01kj2bm70",
@@ -116462,12 +116632,6 @@
             "type": "education"
           },
           {
-            "name": "Heidelberg University",
-            "ror": "https://ror.org/038t36y30",
-            "country_code": "DE",
-            "type": "education"
-          },
-          {
             "name": "Max Planck Institute for Medical Research",
             "ror": "https://ror.org/000bxzc63",
             "country_code": "DE",
@@ -118011,6 +118175,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
             "country_code": "CN",
@@ -118860,6 +119030,12 @@
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "Newcastle University Singapore",
+            "ror": "https://ror.org/00mbfhq81",
+            "country_code": "SG",
+            "type": "education"
+          },
           {
             "name": "Newcastle University",
             "ror": "https://ror.org/01kj2bm70",
@@ -126594,14 +126770,7 @@
         "orcid": null,
         "position": "middle",
         "is_corresponding": true,
-        "institutions": [
-          {
-            "name": "Inovance (China)",
-            "ror": "https://ror.org/00gw0v185",
-            "country_code": "CN",
-            "type": "company"
-          }
-        ],
+        "institutions": [],
         "raw_affiliation_strings": [
           "Inovance Automotive  Suzhou Jiang Su China"
         ]
@@ -128005,6 +128174,12 @@
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
           {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
@@ -131357,12 +131532,6 @@
             "type": "education"
           },
           {
-            "name": "Toronto General Hospital",
-            "ror": "https://ror.org/026pg9j08",
-            "country_code": "CA",
-            "type": "healthcare"
-          },
-          {
             "name": "Toronto General Hospital Research Institute",
             "ror": "https://ror.org/04cm2y595",
             "country_code": "CA",
@@ -133589,7 +133758,7 @@
     "last_updated": "2026-12-08",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 4.570135746606335,
@@ -146656,6 +146825,12 @@
             "type": "government"
           },
           {
+            "name": "Université Toulouse III - Paul Sabatier",
+            "ror": "https://ror.org/02v6kpv12",
+            "country_code": "FR",
+            "type": "education"
+          },
+          {
             "name": "Institut National Polytechnique de Toulouse",
             "ror": "https://ror.org/033p9g875",
             "country_code": "FR",
@@ -146690,6 +146865,12 @@
             "ror": "https://ror.org/02feahw73",
             "country_code": "FR",
             "type": "government"
+          },
+          {
+            "name": "Université Toulouse III - Paul Sabatier",
+            "ror": "https://ror.org/02v6kpv12",
+            "country_code": "FR",
+            "type": "education"
           },
           {
             "name": "Institut National Polytechnique de Toulouse",
@@ -147330,6 +147511,12 @@
             "ror": "https://ror.org/05qbk4x57",
             "country_code": "CN",
             "type": "education"
+          },
+          {
+            "name": "State Key Laboratory of Robotics",
+            "ror": "https://ror.org/03pcw1780",
+            "country_code": "CN",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -147628,12 +147815,6 @@
           {
             "name": "Institut Universitaire de France",
             "ror": "https://ror.org/055khg266",
-            "country_code": "FR",
-            "type": "education"
-          },
-          {
-            "name": "Sorbonne Université",
-            "ror": "https://ror.org/02en5vm52",
             "country_code": "FR",
             "type": "education"
           },
@@ -150823,12 +151004,6 @@
             "name": "City University of Hong Kong",
             "ror": "https://ror.org/03q8dnn23",
             "country_code": "HK",
-            "type": "education"
-          },
-          {
-            "name": "City University of Hong Kong, Shenzhen Research Institute",
-            "ror": "https://ror.org/00xc0ma20",
-            "country_code": "CN",
             "type": "education"
           }
         ],
@@ -163792,12 +163967,6 @@
             "ror": "https://ror.org/042tfbd02",
             "country_code": "FR",
             "type": "education"
-          },
-          {
-            "name": "Université Gustave Eiffel",
-            "ror": "https://ror.org/03x42jk29",
-            "country_code": "FR",
-            "type": "education"
           }
         ],
         "raw_affiliation_strings": [
@@ -164330,12 +164499,6 @@
         "position": "first",
         "is_corresponding": true,
         "institutions": [
-          {
-            "name": "Chinese Academy of Sciences",
-            "ror": "https://ror.org/034t30j35",
-            "country_code": "CN",
-            "type": "government"
-          },
           {
             "name": "Institute of Automation",
             "ror": "https://ror.org/022c3hy66",
@@ -171380,6 +171543,12 @@
         "position": "last",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "Siemens (United States)",
+            "ror": "https://ror.org/04axb7e79",
+            "country_code": "US",
+            "type": "company"
+          },
           {
             "name": "University of Cincinnati",
             "ror": "https://ror.org/01e3m7079",
@@ -180132,6 +180301,12 @@
             "ror": "https://ror.org/04knbh022",
             "country_code": "AT",
             "type": "facility"
+          },
+          {
+            "name": "LKR Leichtmetallkompetenzzentrum Ranshofen GmbH",
+            "ror": "https://ror.org/015x49p02",
+            "country_code": "AT",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -184261,6 +184436,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
             "country_code": "CN",
@@ -184578,6 +184759,12 @@
         "position": "first",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "Fondazione Politecnico di Milano",
+            "ror": "https://ror.org/01rnvev51",
+            "country_code": "IT",
+            "type": "facility"
+          },
           {
             "name": "Politecnico di Milano",
             "ror": "https://ror.org/01nffqt88",
@@ -185291,12 +185478,6 @@
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
-          {
-            "name": "Chinese Academy of Sciences",
-            "ror": "https://ror.org/034t30j35",
-            "country_code": "CN",
-            "type": "government"
-          },
           {
             "name": "Shenyang Institute of Computing Technology (China)",
             "ror": "https://ror.org/02xqp7x96",
@@ -196407,12 +196588,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Peking University",
-            "ror": "https://ror.org/02v51f717",
-            "country_code": "CN",
-            "type": "education"
-          },
-          {
             "name": "Peking University School and Hospital of Stomatology",
             "ror": "https://ror.org/00s2xkh70",
             "country_code": "CN",
@@ -196851,10 +197026,10 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "National Medical Products Administration",
-            "ror": "https://ror.org/002k3wk88",
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
             "country_code": "CN",
-            "type": "government"
+            "type": "facility"
           },
           {
             "name": "Xi'an Jiaotong University",
@@ -198477,10 +198652,10 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "National Medical Products Administration",
-            "ror": "https://ror.org/002k3wk88",
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
             "country_code": "CN",
-            "type": "government"
+            "type": "facility"
           },
           {
             "name": "Xi'an Jiaotong University",
@@ -201084,6 +201259,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "Beijing Laboratory of Metallic Materials and Processing for Modern Transportation",
+            "ror": "https://ror.org/01q8kb644",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
             "name": "University of Science and Technology Beijing",
             "ror": "https://ror.org/02egmk993",
             "country_code": "CN",
@@ -202982,6 +203163,12 @@
         "position": "first",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "State Key Laboratory of Mechanical Structure Mechanics and Control",
+            "ror": "https://ror.org/059nn3902",
+            "country_code": "CN",
+            "type": "facility"
+          },
           {
             "name": "Nanjing University of Aeronautics and Astronautics",
             "ror": "https://ror.org/01scyh794",
@@ -207695,6 +207882,12 @@
             "ror": "https://ror.org/03b94tp07",
             "country_code": "NZ",
             "type": "education"
+          },
+          {
+            "name": "Auckland University of Technology",
+            "ror": "https://ror.org/01zvqw119",
+            "country_code": "NZ",
+            "type": "education"
           }
         ],
         "raw_affiliation_strings": [
@@ -208975,7 +209168,7 @@
     "last_updated": "2026-12-08",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
     "openalex_venue_rank_score": 0.6416666666666667,
@@ -218030,6 +218223,12 @@
             "ror": "https://ror.org/017zqws13",
             "country_code": "US",
             "type": "education"
+          },
+          {
+            "name": "University of Minnesota System",
+            "ror": "https://ror.org/03grvy078",
+            "country_code": "US",
+            "type": "education"
           }
         ],
         "raw_affiliation_strings": [
@@ -223529,12 +223728,6 @@
             "ror": "https://ror.org/033003e23",
             "country_code": "FI",
             "type": "education"
-          },
-          {
-            "name": "University of Tampere",
-            "ror": "https://ror.org/05p6qqk79",
-            "country_code": "FI",
-            "type": "education"
           }
         ],
         "raw_affiliation_strings": [
@@ -223552,12 +223745,6 @@
           {
             "name": "Tampere University",
             "ror": "https://ror.org/033003e23",
-            "country_code": "FI",
-            "type": "education"
-          },
-          {
-            "name": "University of Tampere",
-            "ror": "https://ror.org/05p6qqk79",
             "country_code": "FI",
             "type": "education"
           }
@@ -238517,6 +238704,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "Fondazione Politecnico di Milano",
+            "ror": "https://ror.org/01rnvev51",
+            "country_code": "IT",
+            "type": "facility"
+          },
+          {
             "name": "Politecnico di Milano",
             "ror": "https://ror.org/01nffqt88",
             "country_code": "IT",
@@ -244492,12 +244685,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Hanyang University Medical Center",
-            "ror": "https://ror.org/05tn05n57",
-            "country_code": "KR",
-            "type": "healthcare"
-          },
-          {
             "name": "Hanyang University",
             "ror": "https://ror.org/046865y68",
             "country_code": "KR",
@@ -249631,12 +249818,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Agency for Science, Technology and Research",
-            "ror": "https://ror.org/036wvzt09",
-            "country_code": "SG",
-            "type": "government"
-          },
-          {
             "name": "National University of Singapore",
             "ror": "https://ror.org/01tgyzw49",
             "country_code": "SG",
@@ -252396,10 +252577,10 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "National Medical Products Administration",
-            "ror": "https://ror.org/002k3wk88",
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
             "country_code": "CN",
-            "type": "government"
+            "type": "facility"
           },
           {
             "name": "Xi'an Jiaotong University",
@@ -252422,10 +252603,10 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "National Medical Products Administration",
-            "ror": "https://ror.org/002k3wk88",
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
             "country_code": "CN",
-            "type": "government"
+            "type": "facility"
           },
           {
             "name": "Xi'an Jiaotong University",
@@ -256476,12 +256657,6 @@
             "name": "University of Nottingham Ningbo China",
             "ror": "https://ror.org/03y4dt428",
             "country_code": "CN",
-            "type": "education"
-          },
-          {
-            "name": "University of Nottingham",
-            "ror": "https://ror.org/01ee9ar58",
-            "country_code": "GB",
             "type": "education"
           },
           {
@@ -268697,12 +268872,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Chinese Academy of Sciences",
-            "ror": "https://ror.org/034t30j35",
-            "country_code": "CN",
-            "type": "government"
-          },
-          {
             "name": "Changchun Institute of Optics, Fine Mechanics and Physics",
             "ror": "https://ror.org/012rct222",
             "country_code": "CN",
@@ -276251,7 +276420,7 @@
     "last_updated": "2026-12-08",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 7.980119284294235,
@@ -285929,12 +286098,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "SINTEF",
-            "ror": "https://ror.org/01f677e56",
-            "country_code": "NO",
-            "type": "facility"
-          },
-          {
             "name": "SINTEF Industry",
             "ror": "https://ror.org/0422tvz87",
             "country_code": "NO",
@@ -286804,7 +286967,14 @@
         "orcid": null,
         "position": "first",
         "is_corresponding": false,
-        "institutions": [],
+        "institutions": [
+          {
+            "name": "Safran (United Kingdom)",
+            "ror": "https://ror.org/00dymss37",
+            "country_code": "GB",
+            "type": "company"
+          }
+        ],
         "raw_affiliation_strings": [
           "Metrologist , Safran Nacelles , Burnley , United Kingdom"
         ]
@@ -296155,12 +296325,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Tohoku University",
-            "ror": "https://ror.org/01dq60k83",
-            "country_code": "JP",
-            "type": "education"
-          },
-          {
             "name": "Institute for Materials Research, Tohoku University",
             "ror": "https://ror.org/04664mr26",
             "country_code": "JP",
@@ -296570,12 +296734,6 @@
         "position": "last",
         "is_corresponding": true,
         "institutions": [
-          {
-            "name": "University of Wisconsin System",
-            "ror": "https://ror.org/03ydkyb10",
-            "country_code": "US",
-            "type": "education"
-          },
           {
             "name": "University of Wisconsin–Madison",
             "ror": "https://ror.org/01y2jtd41",
@@ -299867,6 +300025,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
             "country_code": "CN",
@@ -299885,6 +300049,12 @@
         "position": "last",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
           {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
@@ -305464,6 +305634,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "State Key Laboratory of Mechanical Structure Strength and Vibration",
+            "ror": "https://ror.org/02bc1qd91",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
             "country_code": "CN",
@@ -306663,6 +306839,18 @@
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "National Medical Products Administration",
+            "ror": "https://ror.org/002k3wk88",
+            "country_code": "CN",
+            "type": "government"
+          },
+          {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
           {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
@@ -312239,12 +312427,6 @@
           {
             "name": "University of Minnesota",
             "ror": "https://ror.org/017zqws13",
-            "country_code": "US",
-            "type": "education"
-          },
-          {
-            "name": "University of Minnesota System",
-            "ror": "https://ror.org/03grvy078",
             "country_code": "US",
             "type": "education"
           }
@@ -331829,6 +332011,12 @@
             "type": "education"
           },
           {
+            "name": "Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo",
+            "ror": "https://ror.org/03se9eg94",
+            "country_code": "BR",
+            "type": "healthcare"
+          },
+          {
             "name": "Instituto do Coração - HCFMUSP",
             "ror": "https://ror.org/00q3jak84",
             "country_code": "BR",
@@ -332135,6 +332323,12 @@
         "is_corresponding": true,
         "institutions": [
           {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
             "country_code": "CN",
@@ -332153,6 +332347,12 @@
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
           {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
@@ -332635,12 +332835,6 @@
             "ror": "https://ror.org/02wh02235",
             "country_code": "ES",
             "type": "facility"
-          },
-          {
-            "name": "Universidad Politécnica de Madrid",
-            "ror": "https://ror.org/03n6nwv02",
-            "country_code": "ES",
-            "type": "education"
           }
         ],
         "raw_affiliation_strings": [
@@ -333764,6 +333958,12 @@
             "ror": "https://ror.org/05nqg3g04",
             "country_code": "CN",
             "type": "facility"
+          },
+          {
+            "name": "State Key Laboratory of Advanced Marine Materials",
+            "ror": "https://ror.org/00x1m8x94",
+            "country_code": "CN",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -333786,6 +333986,12 @@
           {
             "name": "Ningbo Institute of Industrial Technology",
             "ror": "https://ror.org/05nqg3g04",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
+            "name": "State Key Laboratory of Advanced Marine Materials",
+            "ror": "https://ror.org/00x1m8x94",
             "country_code": "CN",
             "type": "facility"
           }
@@ -337727,12 +337933,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "European Commission",
-            "ror": "https://ror.org/00k4n6c32",
-            "country_code": "BE",
-            "type": "government"
-          },
-          {
             "name": "Joint Research Centre",
             "ror": "https://ror.org/02ptz5951",
             "country_code": "DE",
@@ -340734,6 +340934,12 @@
             "type": "education"
           },
           {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
             "country_code": "CN",
@@ -342117,6 +342323,12 @@
             "type": "education"
           },
           {
+            "name": "Temasek Laboratories",
+            "ror": "https://ror.org/03tg9kr68",
+            "country_code": "SG",
+            "type": "facility"
+          },
+          {
             "name": "Temasek Laboratories@NTU",
             "ror": "https://ror.org/04k7mjn74",
             "country_code": "SG",
@@ -342140,6 +342352,12 @@
             "ror": "https://ror.org/02e7b5302",
             "country_code": "SG",
             "type": "education"
+          },
+          {
+            "name": "Temasek Laboratories",
+            "ror": "https://ror.org/03tg9kr68",
+            "country_code": "SG",
+            "type": "facility"
           },
           {
             "name": "Temasek Laboratories@NTU",
@@ -344891,6 +345109,12 @@
             "ror": "https://ror.org/030eybx10",
             "country_code": "ES",
             "type": "education"
+          },
+          {
+            "name": "Instituto de Investigación Sanitaria de Santiago",
+            "ror": "https://ror.org/05n7xcf53",
+            "country_code": "ES",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -346392,6 +346616,12 @@
             "ror": "https://ror.org/01zkghx44",
             "country_code": "US",
             "type": "education"
+          },
+          {
+            "name": "Renewable Bioproducts Institute",
+            "ror": "https://ror.org/04vepk242",
+            "country_code": "US",
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -349379,18 +349609,6 @@
           {
             "name": "Cracow University of Technology",
             "ror": "https://ror.org/00pdej676",
-            "country_code": "PL",
-            "type": "education"
-          },
-          {
-            "name": "Centre Français de Recherche en Sciences Sociales",
-            "ror": "https://ror.org/04j8fde02",
-            "country_code": "CZ",
-            "type": "facility"
-          },
-          {
-            "name": "Akademickie Centrum Komputerowe Cyfronet AGH",
-            "ror": "https://ror.org/0575jwx13",
             "country_code": "PL",
             "type": "education"
           }
@@ -359023,6 +359241,12 @@
             "ror": "https://ror.org/018rbtf37",
             "country_code": "CN",
             "type": "education"
+          },
+          {
+            "name": "Tianjin Economic-Technological Development Area",
+            "ror": "https://ror.org/010fbpe82",
+            "country_code": "CN",
+            "type": "government"
           }
         ],
         "raw_affiliation_strings": [
@@ -359864,6 +360088,12 @@
         "position": "last",
         "is_corresponding": true,
         "institutions": [
+          {
+            "name": "State Key Laboratory of Mechanical Manufacturing System Engineering",
+            "ror": "https://ror.org/0367eej18",
+            "country_code": "CN",
+            "type": "facility"
+          },
           {
             "name": "Xi'an Jiaotong University",
             "ror": "https://ror.org/017zhmm22",
