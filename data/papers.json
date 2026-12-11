@@ -22897,7 +22897,7 @@
     "last_updated": "2026-12-11",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-11",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 1.7471264367816093,
@@ -28106,7 +28106,7 @@
     "publisher": "American Chemical Society (ACS)",
     "openalex_checked": true,
     "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7250260172",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S41143188",
     "venue_metrics": {
@@ -38960,12 +38960,6 @@
         "is_corresponding": true,
         "institutions": [
           {
-            "name": "Dr. D.Y. Patil Vidyapeeth, Pune",
-            "ror": "https://ror.org/00s2qq515",
-            "country_code": "IN",
-            "type": "education"
-          },
-          {
             "name": "Dnyaan Prasad Global University",
             "ror": "https://ror.org/05tjdxm47",
             "country_code": "IN",
@@ -44452,9 +44446,53 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Da Zhang",
+        "openalex_author_id": "https://openalex.org/A5168044404",
+        "orcid": null,
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Qingdao University",
+            "ror": "https://ror.org/021cj6z65",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Qingdao University"
+        ]
+      },
+      {
+        "name": "Yan He",
+        "openalex_author_id": "https://openalex.org/A5101995159",
+        "orcid": "https://orcid.org/0000-0002-4745-8575",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Qingdao University",
+            "ror": "https://ror.org/021cj6z65",
+            "country_code": "CN",
+            "type": "education"
+          },
+          {
+            "name": "Qingdao University of Science and Technology",
+            "ror": "https://ror.org/041j8js14",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Qingdao University",
+          "Qingdao University of Science and Technology"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Journal of Thermoplastic Composite Materials",
     "doi": "10.1177/08927057261515174",
@@ -44474,8 +44512,8 @@
     "issn_l": "",
     "publisher": "SAGE Publications",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7250252372",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S159246406",
     "venue_metrics": {
@@ -47156,7 +47194,7 @@
     ],
     "corresponding_authors": [
       {
-        "name": "yu zheng",
+        "name": "Yu Zheng",
         "openalex_author_id": "https://openalex.org/A5122510338",
         "orcid": null,
         "position": "last",
@@ -62671,7 +62709,7 @@
     "first_added": "2026-12-09",
     "last_updated": "2026-12-11",
     "is_weekly_new": true,
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "last_seen_in_crossref_run": "2026-12-11",
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
@@ -96027,22 +96065,16 @@
             "type": "government"
           },
           {
-            "name": "Université Sorbonne Nouvelle",
-            "ror": "https://ror.org/03z6jp965",
-            "country_code": "FR",
-            "type": "education"
-          },
-          {
             "name": "Sorbonne Université",
             "ror": "https://ror.org/02en5vm52",
             "country_code": "FR",
             "type": "education"
           },
           {
-            "name": "Université Paris 1 Panthéon-Sorbonne",
-            "ror": "https://ror.org/002t25c44",
+            "name": "Institut Systèmes Intelligents et de Robotique",
+            "ror": "https://ror.org/05neq8668",
             "country_code": "FR",
-            "type": "education"
+            "type": "facility"
           }
         ],
         "raw_affiliation_strings": [
@@ -96334,7 +96366,7 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Michael  Arthur Cullinan",
+        "name": "Michael Arthur Cullinan",
         "openalex_author_id": "https://openalex.org/A5052106224",
         "orcid": "https://orcid.org/0000-0001-8256-7921",
         "position": "middle",
@@ -99913,9 +99945,76 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Chufeng Sun",
+        "openalex_author_id": "https://openalex.org/A5133908598",
+        "orcid": null,
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Northwest Minzu University",
+            "ror": "https://ror.org/04cyy9943",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "School of Chemical Engineering, Northwest Minzu University, Lanzhou 730030, China"
+        ]
+      },
+      {
+        "name": "Yuxiong Guo",
+        "openalex_author_id": "https://openalex.org/A5154248138",
+        "orcid": null,
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Lanzhou Institute of Chemical Physics",
+            "ror": "https://ror.org/007ffzr57",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
+            "name": "State Key Laboratory of Solid Lubrication",
+            "ror": "https://ror.org/00tnqka34",
+            "country_code": "CN",
+            "type": "facility"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "State Key Laboratory of Solid Lubrication, Lanzhou Institute of Chemical Physics, Lanzhou 730000, China"
+        ]
+      },
+      {
+        "name": "Tao Wu",
+        "openalex_author_id": "https://openalex.org/A5101846216",
+        "orcid": "https://orcid.org/0000-0003-0533-1725",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Lanzhou Institute of Chemical Physics",
+            "ror": "https://ror.org/007ffzr57",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
+            "name": "State Key Laboratory of Solid Lubrication",
+            "ror": "https://ror.org/00tnqka34",
+            "country_code": "CN",
+            "type": "facility"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "State Key Laboratory of Solid Lubrication, Lanzhou Institute of Chemical Physics, Lanzhou 730000, China"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Additive Manufacturing",
     "doi": "10.1016/j.addma.2026.105474",
@@ -99934,8 +100033,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7250248934",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2764842179",
     "venue_metrics": {
@@ -111213,7 +111312,7 @@
         ]
       },
       {
-        "name": "Mark  Christian Messner",
+        "name": "Mark Christian Messner",
         "openalex_author_id": "https://openalex.org/A5048339949",
         "orcid": "https://orcid.org/0000-0002-0040-4385",
         "position": "last",
@@ -112888,7 +112987,7 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Xun  Wendy Gu",
+        "name": "Xun Wendy Gu",
         "openalex_author_id": "https://openalex.org/A5075465440",
         "orcid": "https://orcid.org/0000-0001-5477-7040",
         "position": "last",
@@ -113989,9 +114088,35 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Stefano Zapperi",
+        "openalex_author_id": "https://openalex.org/A5048818780",
+        "orcid": "https://orcid.org/0000-0001-5692-5465",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "University of Milan",
+            "ror": "https://ror.org/00wjc7c48",
+            "country_code": "IT",
+            "type": "education"
+          },
+          {
+            "name": "National Research Council",
+            "ror": "https://ror.org/04zaypm56",
+            "country_code": "IT",
+            "type": "nonprofit"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "CNR ‐ Consiglio Nazionale delle Ricerche Istituto di Chimica della Materia Condensata e di Tecnologie per l'Energia Milan Italy",
+          "Department of Physics Center for Complexity and Biosystems University of Milan Milan Italy"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Advanced Functional Materials",
     "doi": "10.1002/adfm.77938",
@@ -114011,7 +114136,7 @@
     "issn_l": "",
     "publisher": "Wiley",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W7208734907",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S135204980",
@@ -115564,6 +115689,150 @@
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 8.402641353693769,
     "openalex_venue_rank_percentile": 0.8759,
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+  },
+  {
+    "id": "10.1002/adfm.79935",
+    "title": "Kinematics-Guided Design of 4D-Printed Metamaterials With Shape-Preserving Scaling",
+    "authors": [
+      "Rui Peng",
+      "Jingyi Yang",
+      "Gregory S. Chirikjian"
+    ],
+    "author_details": [
+      {
+        "name": "Rui Peng",
+        "orcid": "https://orcid.org/0009-0003-9096-4531",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "State Key Lab of Mechanical Transmission For Advanced Equipment Chongqing University  Chongqing China"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "State Key Lab of Mechanical Transmission For Advanced Equipment Chongqing University  Chongqing China"
+        ]
+      },
+      {
+        "name": "Jingyi Yang",
+        "orcid": "https://orcid.org/0000-0002-2715-5171",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "A*STAR Singapore Institute of Manufacturing Technology  Singapore Singapore"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "A*STAR Singapore Institute of Manufacturing Technology  Singapore Singapore"
+        ]
+      },
+      {
+        "name": "Gregory S. Chirikjian",
+        "orcid": "https://orcid.org/0000-0003-0542-9028",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Department of Robotics Mohamed Bin Zayed University of Artificial Intelligence  Abu Dhabi UAE"
+          },
+          {
+            "name": "Department of Mechanical Engineering University of Delaware  Newark Delaware USA"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Robotics Mohamed Bin Zayed University of Artificial Intelligence  Abu Dhabi UAE",
+          "Department of Mechanical Engineering University of Delaware  Newark Delaware USA"
+        ]
+      }
+    ],
+    "corresponding_authors": [],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "year": 2026,
+    "venue": "Advanced Functional Materials",
+    "doi": "10.1002/adfm.79935",
+    "url": "https://doi.org/10.1002/adfm.79935",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Advanced Functional Materials",
+    "crossref_target_issn": "1616-301X",
+    "issn": [
+      "1616-301X",
+      "1616-3028"
+    ],
+    "issn_l": "",
+    "publisher": "Wiley",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S135204980",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S135204980",
+      "issn_l": "1616-301X",
+      "issn": [
+        "1616-301X",
+        "1616-3028"
+      ],
+      "type": "journal",
+      "host_organization_name": "Wiley",
+      "works_count": 42483,
+      "cited_by_count": 2508008,
+      "two_year_mean_citedness": 14.256403502995983,
+      "h_index": 476,
+      "i10_index": 26898,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "High-impact general journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 14.256403502995983,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": true,
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "categories": [
+      "Multi-material AM"
+    ],
+    "tags": [
+      "Metamaterials"
+    ],
+    "relevance_score": 5,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Kinematics-Guided Design of 4D-Printed Metamaterials With Shape-Preserving Scaling is a 2026 paper from Advanced Functional Materials about Metamaterials.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Metamaterials.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Metamaterials; current relevance score is 5/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Metamaterials; score: 5/10.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-11",
+    "last_updated": "2026-12-11",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-11",
+    "openalex_venue_rank": "Rank 1",
+    "openalex_venue_rank_number": 1,
+    "openalex_venue_rank_score": 14.256403502995983,
+    "openalex_venue_rank_percentile": 0.9672,
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
   },
   {
@@ -121025,9 +121294,29 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Alice Berardo",
+        "openalex_author_id": "https://openalex.org/A5017522875",
+        "orcid": "https://orcid.org/0000-0002-2346-0507",
+        "position": "first",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "University of Padua",
+            "ror": "https://ror.org/00240q980",
+            "country_code": "IT",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Centre for Mechanics of Biological Materials University of Padova Padova Italy",
+          "Department of Industrial Engineering University of Padova  Padova Italy"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Advanced Functional Materials",
     "doi": "10.1002/adfm.77047",
@@ -121047,7 +121336,7 @@
     "issn_l": "",
     "publisher": "Wiley",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W7172296282",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S135204980",
@@ -134426,10 +134715,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-07-06",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-11",
     "is_weekly_new": false,
-    "not_seen_in_latest_crossref_run": true,
-    "last_seen_in_crossref_run": "2026-12-02",
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-11",
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 4.5789508110936685,
@@ -140085,6 +140374,136 @@
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-11",
     "not_seen_in_latest_crossref_run": false,
+    "openalex_venue_rank": "Rank 2",
+    "openalex_venue_rank_number": 2,
+    "openalex_venue_rank_score": 5.543417366946779,
+    "openalex_venue_rank_percentile": 0.733,
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+  },
+  {
+    "id": "10.1016/j.matdes.2026.117728",
+    "title": "Additive manufacturing of Kresling origami-inspired mechanical metamaterials for flexural wave manipulation",
+    "authors": [
+      "Hongyu Wu",
+      "Lide Zeng",
+      "Huimin Wu",
+      "Xiang Fang"
+    ],
+    "author_details": [
+      {
+        "name": "Hongyu Wu",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Lide Zeng",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Huimin Wu",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Xiang Fang",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_authors": [],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "year": 2026,
+    "venue": "Materials & Design",
+    "doi": "10.1016/j.matdes.2026.117728",
+    "url": "https://doi.org/10.1016/j.matdes.2026.117728",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "0264-1275"
+    ],
+    "issn_l": "",
+    "publisher": "Elsevier BV",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "https://openalex.org/W7250249129",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S8792693",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S8792693",
+      "issn_l": "0264-1275",
+      "issn": [
+        "0264-1275",
+        "1873-4197"
+      ],
+      "type": "journal",
+      "host_organization_name": "Elsevier BV",
+      "works_count": 14476,
+      "cited_by_count": 516286,
+      "two_year_mean_citedness": 5.543417366946779,
+      "h_index": 222,
+      "i10_index": 8917,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 5.543417366946779,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 2",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": false,
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "categories": [
+      "Multi-material AM"
+    ],
+    "tags": [
+      "Metamaterials"
+    ],
+    "relevance_score": 5,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Additive manufacturing of Kresling origami-inspired mechanical metamaterials for flexural wave manipulation is a 2026 paper from Materials & Design about Metamaterials.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Metamaterials.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Metamaterials; current relevance score is 5/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Metamaterials; score: 5/10.",
+    "abstract_used_for_summary": false,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-11",
+    "last_updated": "2026-12-11",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-11",
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 5.543417366946779,
@@ -156953,9 +157372,28 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Danchen Zhang",
+        "openalex_author_id": "https://openalex.org/A5102694944",
+        "orcid": "https://orcid.org/0009-0008-0451-7070",
+        "position": "first",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "RWTH Aachen University",
+            "ror": "https://ror.org/04xfq0f34",
+            "country_code": "DE",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Chair of Textile Technology in Mechanical Engineering, RWTH Aachen University Faculty of Mechanical Engineering, Aachen, Germany"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "4D Printing",
     "doi": "10.1108/4dp-02-2025-0004",
@@ -156974,7 +157412,7 @@
     "issn_l": "",
     "publisher": "Emerald",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W7127274416",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S5407047337",
@@ -180434,7 +180872,9 @@
         "position": "first",
         "is_corresponding": true,
         "institutions": [],
-        "raw_affiliation_strings": []
+        "raw_affiliation_strings": [
+          "BCF"
+        ]
       }
     ],
     "corresponding_author_available": true,
@@ -184506,9 +184946,28 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Alexander M. Richter",
+        "openalex_author_id": "https://openalex.org/A5076249166",
+        "orcid": "https://orcid.org/0000-0003-1253-1071",
+        "position": "first",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Pennsylvania State University",
+            "ror": "https://ror.org/04p491231",
+            "country_code": "US",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Materials Science and Engineering, The Pennsylvania State University, State College, PA, United States of America"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2025,
     "venue": "Journal of Physics: Materials",
     "doi": "10.1088/2515-7639/ade73e",
@@ -184527,7 +184986,7 @@
     "issn_l": "",
     "publisher": "IOP Publishing",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W4411544940",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S4210204056",
@@ -210134,6 +210593,12 @@
             "type": "education"
           },
           {
+            "name": "Greenslopes Private Hospital",
+            "ror": "https://ror.org/05csdwp88",
+            "country_code": "AU",
+            "type": "healthcare"
+          },
+          {
             "name": "Princess Alexandra Hospital",
             "ror": "https://ror.org/04mqb0968",
             "country_code": "AU",
@@ -210226,10 +210691,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-24",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-11",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-08",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-11",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
     "openalex_venue_rank_score": 0.6416666666666667,
@@ -242483,7 +242948,7 @@
     "last_updated": "2026-12-11",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-11",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 6.531800046937339,
@@ -261155,7 +261620,7 @@
     "publisher": "Knowledge Futures",
     "openalex_checked": true,
     "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "https://openalex.org/W7092361069",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4417409443",
     "openalex_work_id": "",
     "openalex_source_id": "",
     "venue_metrics": {},
@@ -298293,9 +298758,59 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Maxime Manzano",
+        "openalex_author_id": "https://openalex.org/A5107387431",
+        "orcid": "https://orcid.org/0009-0001-7535-2663",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Centre National de la Recherche Scientifique",
+            "ror": "https://ror.org/02feahw73",
+            "country_code": "FR",
+            "type": "government"
+          },
+          {
+            "name": "Institut national de recherche en sciences et technologies du numérique",
+            "ror": "https://ror.org/02kvxyf05",
+            "country_code": "FR",
+            "type": "government"
+          },
+          {
+            "name": "Institut de Recherche en Informatique et Systèmes Aléatoires",
+            "ror": "https://ror.org/00myn0z94",
+            "country_code": "FR",
+            "type": "facility"
+          },
+          {
+            "name": "Institut National des Sciences Appliquées de Rennes",
+            "ror": "https://ror.org/04xaa4j22",
+            "country_code": "FR",
+            "type": "education"
+          },
+          {
+            "name": "RAINBOW: robotique interactive et référencée capteurs",
+            "ror": "https://ror.org/00q8gze35",
+            "country_code": "FR",
+            "type": "facility"
+          },
+          {
+            "name": "Université de Rennes",
+            "ror": "https://ror.org/015m7wh34",
+            "country_code": "FR",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Université Rennes, INSA Rennes, Inria, CNRS, IRISA—UMR 6074, Rennes, France",
+          "RAINBOW - Sensor-based and interactive robotics (Campus de Beaulieu\r\n35042 Rennes cedex - France)"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2024,
     "venue": "IEEE Sensors Letters",
     "doi": "10.1109/lsens.2024.3440195",
@@ -298314,7 +298829,7 @@
     "issn_l": "",
     "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
     "openalex_checked": true,
-    "openalex_used_for": null,
+    "openalex_used_for": "corresponding_author_completion",
     "openalex_crosscheck_work_id": "https://openalex.org/W4401387019",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S4210220808",
@@ -342996,7 +343511,7 @@
         ]
       },
       {
-        "name": "Christopher  J. Tuck",
+        "name": "Christopher J. Tuck",
         "openalex_author_id": "https://openalex.org/A5020868131",
         "orcid": "https://orcid.org/0000-0003-0146-3851",
         "position": "last",
