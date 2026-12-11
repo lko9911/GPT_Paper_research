@@ -4,17 +4,17 @@ This file is written by GitHub Actions so the latest paper-update state can be c
 
 ## Latest Workflow Check
 
-- Checked at: `2026-12-11T10:39:56+09:00` KST
+- Checked at: `2026-12-12T01:24:24+09:00` KST
 - Workflow: `Update papers`
 - Event: `schedule`
-- Run: [48678249097](https://github.com/lko9911/GPT_Paper_research/actions/runs/48678249097)
-- Job status: `success`
-- Update step: `success`
-- Commit step: `success`
-- Deploy step: `success`
-- Update phase: `success`
+- Run: [48823966508](https://github.com/lko9911/GPT_Paper_research/actions/runs/48823966508)
+- Job status: `in_progress`
+- Update step: `running`
+- Commit step: `pending`
+- Deploy step: `pending`
+- Update phase: `in_progress`
 - Ref: `main`
-- Commit SHA: `074c72afe1dfdee8695f4a6f1db7617d8490c191`
+- Commit SHA: `259d9a3f2f5a1e2cfa9109a70a51e53b15d94683`
 
 ## Last Successful Collection
 
