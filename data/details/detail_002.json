@@ -1,4 +1,129 @@
 {
+  "10.1016/j.amf.2026.200353": {
+    "author_details": [
+      {
+        "name": "Xinhui Wang",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Antony Seng Kai Kho",
+        "orcid": "https://orcid.org/0000-0002-2106-6493",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Jinghang Liu",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Yinhao Li",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Xing Peng",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Linmao Qian",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Michael D. Gilchrist",
+        "orcid": "https://orcid.org/0000-0003-1765-429X",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Nan Zhang",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "2950-4317"
+    ],
+    "issn_l": "",
+    "publisher": "Elsevier BV",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7162457442",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S5407037061",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S5407037061",
+      "issn_l": "2950-4317",
+      "issn": [
+        "2950-4317"
+      ],
+      "type": "journal",
+      "host_organization_name": null,
+      "works_count": 217,
+      "cited_by_count": 1307,
+      "two_year_mean_citedness": 6.023041474654378,
+      "h_index": 20,
+      "i10_index": 42,
+      "is_core": false,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 6.023041474654378,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "ai_summary_en": "1. Topic - The study focuses on mitigating warpage in large-area Vat photopolymerization (VPP) printing.\n2. Problem - Severe warpage occurs due to photopolymerization shrinkage and uneven thermal accumulation, affecting dimensional accuracy.\n3. Method - A multiphysics framework was developed to analyze curing, heat transfer, and stress, leading to a co-optimization strategy combining structural design and exposure control.\n4. Key Result - The proposed strategy significantly reduced warpage by over 60% and improved low-deformation regions to 91.5% in simulations and experiments.\n5. Takeaway - This research presents a scalable approach for enhancing dimensional fidelity in VPP printing through integrated modeling and process optimization.",
+    "relevance_note_en": "The summary captures the core findings and methodologies of the study, emphasizing the innovative approach to warpage suppression.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-13",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1016/j.amf.2026.200353"
+  },
   "10.1016/j.addma.2026.105363": {
     "author_details": [
       {
@@ -12303,7 +12428,7 @@
       "official_quartile": null,
       "openalex_two_year_mean_citedness": 3.456932773109244,
       "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 3",
+      "openalex_venue_rank": "Rank 2",
       "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
     },
     "venue_trust_reason": "journal article with named venue and no low-trust marker",
@@ -19157,7 +19282,7 @@
       "official_quartile": null,
       "openalex_two_year_mean_citedness": 5.670454545454546,
       "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 2",
+      "openalex_venue_rank": "Rank 1",
       "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
     },
     "venue_trust_reason": "journal article with named venue and no low-trust marker",
@@ -35912,206 +36037,5 @@
     "last_seen_in_crossref_run": "2026-12-13",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/advs.202524116"
-  },
-  "10.1002/adfm.76881": {
-    "author_details": [
-      {
-        "name": "Huan Gao",
-        "orcid": "https://orcid.org/0009-0003-4517-4477",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-        ]
-      },
-      {
-        "name": "Yuxu Huangfu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-        ]
-      },
-      {
-        "name": "Yugang Chen",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-        ]
-      },
-      {
-        "name": "Yaning Xie",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-        ]
-      },
-      {
-        "name": "Mengyu Cao",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-        ]
-      },
-      {
-        "name": "Shasha Wang",
-        "orcid": "https://orcid.org/0000-0002-8724-4627",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-        ]
-      },
-      {
-        "name": "Haifeng Ling",
-        "orcid": "https://orcid.org/0000-0001-8555-0391",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-        ]
-      },
-      {
-        "name": "Linhai Xie",
-        "orcid": "https://orcid.org/0000-0001-6294-5833",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          },
-          {
-            "name": "School of Flexible Electronics (SoFE) and Henan Institute of Flexible Electronics (HIFE) Henan University  Zhengzhou China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China",
-          "School of Flexible Electronics (SoFE) and Henan Institute of Flexible Electronics (HIFE) Henan University  Zhengzhou China"
-        ]
-      },
-      {
-        "name": "Wei Huang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China"
-          },
-          {
-            "name": "School of Flexible Electronics (SoFE) and Henan Institute of Flexible Electronics (HIFE) Henan University  Zhengzhou China"
-          },
-          {
-            "name": "Frontiers Science Center for Flexible Electronics (FSCFE) MIIT Key Laboratory of Flexible Electronics (KLoFE) Northwestern Polytechnical University  Xi'an China"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Centre for Molecular Systems and Organic Devices (CMSOD) Jiangsu Key Laboratory of Neuromorphic Electronic (LoNE) State Key Laboratory of Flexible Electronics (LoFE) &amp; Institute of Advanced Materials (IAM) Nanjing University of Posts and Telecommunications  Nanjing China",
-          "School of Flexible Electronics (SoFE) and Henan Institute of Flexible Electronics (HIFE) Henan University  Zhengzhou China",
-          "Frontiers Science Center for Flexible Electronics (FSCFE) MIIT Key Laboratory of Flexible Electronics (KLoFE) Northwestern Polytechnical University  Xi'an China"
-        ]
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Advanced Functional Materials",
-    "crossref_target_issn": "1616-301X",
-    "issn": [
-      "1616-301X",
-      "1616-3028"
-    ],
-    "issn_l": "",
-    "publisher": "Wiley",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W7171085342",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S135204980",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S135204980",
-      "issn_l": "1616-301X",
-      "issn": [
-        "1616-301X",
-        "1616-3028"
-      ],
-      "type": "journal",
-      "host_organization_name": "Wiley",
-      "works_count": 42483,
-      "cited_by_count": 2508008,
-      "two_year_mean_citedness": 14.256403502995983,
-      "h_index": 476,
-      "i10_index": 26898,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "High-impact general journal",
-      "basis": "manual_core_venue",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 14.256403502995983,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 1",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "core",
-    "venue_scope": "core",
-    "core_source": "manual_core_venue",
-    "ai_summary_en": "1. Topic - A Flexible Integration of Photo-Thermal Driven Monolithic Soft Intelligent Gripper Directed by Tactile Perception as Cross-talk-free Control Feedback is a 2026 paper from Advanced Functional Materials about Soft robotics.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Soft robotics.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Soft robotics; current relevance score is 5/10.",
-    "relevance_note_en": "Relevant to the tracker through Soft robotics; score: 5/10.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "not_seen_in_latest_crossref_run": false,
-    "last_seen_in_crossref_run": "2026-12-13",
-    "id": "10.1002/adfm.76881"
   }
 }
