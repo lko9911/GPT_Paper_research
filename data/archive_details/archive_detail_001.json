@@ -1,4 +1,70 @@
 {
+  "10.21203/rs.3.rs-7973952/v1": {
+    "author_details": [
+      {
+        "name": "Giacomo S. Melaragno",
+        "orcid": "https://orcid.org/0000-0001-7788-3970",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "The Ohio State University College of Engineering"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "The Ohio State University College of Engineering"
+        ]
+      },
+      {
+        "name": "Boian T. Alexandrov",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "The Ohio State University College of Engineering"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "The Ohio State University College of Engineering"
+        ]
+      }
+    ],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "metadata_source": "crossref",
+    "crossref_type": "posted-content",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [],
+    "issn_l": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "https://openalex.org/W4416194799",
+    "openalex_work_id": "",
+    "openalex_source_id": "",
+    "venue_metrics": {},
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": null,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile."
+    },
+    "venue_trust_reason": "missing venue metadata",
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "ai_summary_en": "1. Topic - The study focuses on evaluating the weldability of functionally graded materials (FGMs) designed for harsh environments.\n2. Problem - There is a need to assess how different alloy compositions affect the weldability and performance of FGMs in challenging conditions.\n3. Method - The authors employ a combination of experimental techniques and computational modeling to analyze the weldability of various alloy designs in wire arc additive manufacturing.\n4. Key Result - Findings indicate that specific alloy compositions significantly enhance the weldability and overall performance of FGMs under extreme service conditions.\n5. Takeaway - Optimizing alloy design is crucial for improving the fabrication and durability of functionally graded materials used in demanding applications.",
+    "relevance_note_en": "The summary captures the essence of the study's focus on weldability and alloy design for FGMs in harsh environments.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "id": "10.21203/rs.3.rs-7973952/v1"
+  },
   "10.31224/4363": {
     "author_details": [
       {
@@ -19529,85 +19595,5 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "id": "10.1201/9781032630748-4"
-  },
-  "10.1115/imece2024-146882": {
-    "author_details": [
-      {
-        "name": "Malik Marks",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Georgia Southern University , , ,"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Georgia Southern University , , ,"
-        ]
-      },
-      {
-        "name": "Poojith Chowdary Chigurupati",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Georgia Southern University , , ,"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Georgia Southern University , , ,"
-        ]
-      },
-      {
-        "name": "Hossein Taheri",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Georgia Southern University , , ,"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Georgia Southern University , , ,"
-        ]
-      }
-    ],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
-    "metadata_source": "crossref",
-    "crossref_type": "proceedings-article",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
-    "issn": [],
-    "issn_l": "",
-    "publisher": "American Society of Mechanical Engineers",
-    "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "https://openalex.org/W4406763407",
-    "openalex_work_id": "",
-    "openalex_source_id": "",
-    "venue_metrics": {},
-    "journal_quality": {
-      "label": "Not classified",
-      "basis": "insufficient_open_metric",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": null,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile."
-    },
-    "venue_trust_reason": "conference/proceedings not in trusted allowlist",
-    "core_status": "non-core",
-    "venue_scope": "non-core",
-    "core_source": "schema_placeholder_crossref_rebuild",
-    "ai_summary_en": "1. Topic - The study focuses on the application of digital twin technology in assessing properties of metal additive manufacturing.\n2. Problem - Quality and reliability of additive manufacturing parts are challenged by material property variations and complex geometries.\n3. Method - A digital twin model is developed by integrating experimental data with Finite Element Modeling to simulate and optimize AM processes.\n4. Key Result - The approach enables cost-effective analysis of material properties and enhances process control in additive manufacturing.\n5. Takeaway - Utilizing digital twin technology can significantly improve productivity and reliability in the additive manufacturing sector.",
-    "relevance_note_en": "The summary accurately reflects the core findings and methodologies of the paper.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "id": "10.1115/imece2024-146882"
   }
 }
