@@ -1613,7 +1613,7 @@
     "id": "10.1016/j.jmapro.2026.09.046",
     "is_core_venue": true,
     "is_weekly_new": false,
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "openai_summary_applied": false,
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR.",
@@ -6465,7 +6465,7 @@
     "id": "10.1155/joro/6401146",
     "is_core_venue": false,
     "is_weekly_new": false,
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-17",
     "openai_summary_applied": true,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR.",
@@ -23965,6 +23965,16 @@
     "categories": [
       "Multi-material AM"
     ],
+    "corresponding_authors": [
+      {
+        "name": "Terence Yan King Ho",
+        "is_corresponding": true
+      },
+      {
+        "name": "Daryl W. Yee",
+        "is_corresponding": true
+      }
+    ],
     "curation_priority": false,
     "doi": "10.1002/advs.79336",
     "first_added": "2026-12-16",
@@ -26592,6 +26602,49 @@
     "title": "Reinforced scan: a reinforcement learning enabled optimal laser scan path planning in laser powder bed fusion additive manufacturing",
     "url": "https://doi.org/10.1007/s00170-025-17144-9",
     "venue": "The International Journal of Advanced Manufacturing Technology",
+    "venue_trust": "trusted",
+    "year": 2026,
+    "status": "active"
+  },
+  {
+    "authors": [
+      "Adriana Peña Malavé",
+      "Aitor Cazón-Martín",
+      "Maria Isabel Rodriguez-Ferradas",
+      "Paz Morer-Camo",
+      "Unai Etxaniz-Sein",
+      "Juan Carlos Manchado",
+      "Luis Matey-Muñoz"
+    ],
+    "categories": [
+      "Reviews and Surveys"
+    ],
+    "curation_priority": false,
+    "doi": "10.1108/rpj-02-2026-0074",
+    "first_added": "2026-12-17",
+    "id": "10.1108/rpj-02-2026-0074",
+    "is_core_venue": true,
+    "is_weekly_new": true,
+    "last_updated": "2026-12-17",
+    "openai_summary_applied": false,
+    "openalex_venue_rank": "Rank 3",
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR.",
+    "openalex_venue_rank_number": 3,
+    "openalex_venue_rank_percentile": 0.4369,
+    "openalex_venue_rank_score": 3.0,
+    "publication_type": "journal_article",
+    "relevance_score": 5,
+    "source": [
+      "Crossref"
+    ],
+    "summary_provider": "fallback",
+    "tags": [
+      "Vat photopolymerization",
+      "FDM/Material extrusion"
+    ],
+    "title": "Redefining thermoforming tooling with additive manufacturing: a comprehensive exploration for mold production",
+    "url": "https://doi.org/10.1108/rpj-02-2026-0074",
+    "venue": "Rapid Prototyping Journal",
     "venue_trust": "trusted",
     "year": 2026,
     "status": "active"

@@ -6201,10 +6201,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-10-01",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "is_weekly_new": false,
-    "not_seen_in_latest_crossref_run": true,
-    "last_seen_in_crossref_run": "2026-12-16",
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-17",
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 8.200902151283831,
@@ -23044,10 +23044,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-24",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-17",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-11",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-17",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 1.7471264367816093,
@@ -61283,7 +61283,7 @@
         "name": "Luise Blank",
         "orcid": "",
         "position": "first",
-        "is_corresponding": false,
+        "is_corresponding": true,
         "institutions": [],
         "raw_affiliation_strings": []
       },
@@ -61299,25 +61299,15 @@
     "corresponding_authors": [
       {
         "name": "Luise Blank",
-        "openalex_author_id": "https://openalex.org/A5026459552",
-        "orcid": null,
+        "orcid": "",
         "position": "first",
         "is_corresponding": true,
-        "institutions": [
-          {
-            "name": "University of Regensburg",
-            "ror": "https://ror.org/01eezs655",
-            "country_code": "DE",
-            "type": "education"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Fakultät für Mathematik, Universität Regensburg, 93040, Regensburg, Germany"
-        ]
+        "institutions": [],
+        "raw_affiliation_strings": []
       }
     ],
     "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
+    "corresponding_author_source": "crossref",
     "year": 2026,
     "venue": "Optimization and Engineering",
     "doi": "10.1007/s11081-026-10098-1",
@@ -61336,9 +61326,9 @@
     ],
     "issn_l": "",
     "publisher": "Springer Science and Business Media LLC",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4417102526",
+    "openalex_checked": false,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S26994821",
     "venue_metrics": {
@@ -89163,9 +89153,60 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Terence Yan King Ho",
+        "openalex_author_id": "https://openalex.org/A5074763225",
+        "orcid": "https://orcid.org/0000-0001-6056-0382",
+        "position": "first",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Nanyang Technological University",
+            "ror": "https://ror.org/02e7b5302",
+            "country_code": "SG",
+            "type": "education"
+          },
+          {
+            "name": "Temasek Laboratories",
+            "ror": "https://ror.org/03tg9kr68",
+            "country_code": "SG",
+            "type": "facility"
+          },
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "https://ror.org/02s376052",
+            "country_code": "CH",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Institute of Electrical and Micro Engineering EPFL  Neuchâtel Switzerland",
+          "School of Materials Science & Engineering Nanyang Technological University Singapore Singapore",
+          "Temasek Laboratories Nanyang Technological University  Singapore Singapore"
+        ]
+      },
+      {
+        "name": "Daryl W. Yee",
+        "openalex_author_id": "https://openalex.org/A5010727660",
+        "orcid": "https://orcid.org/0000-0002-4114-6167",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "École Polytechnique Fédérale de Lausanne",
+            "ror": "https://ror.org/02s376052",
+            "country_code": "CH",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Institute of Electrical and Micro Engineering EPFL  Neuchâtel Switzerland"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Advanced Science",
     "doi": "10.1002/advs.79336",
@@ -89185,8 +89226,8 @@
     "issn_l": "",
     "publisher": "Wiley",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7148288845",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2737737698",
     "venue_metrics": {
@@ -99912,6 +99953,207 @@
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.7044257112750265,
     "openalex_venue_rank_percentile": 0.5467,
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+  },
+  {
+    "id": "10.1108/rpj-02-2026-0074",
+    "title": "Redefining thermoforming tooling with additive manufacturing: a comprehensive exploration for mold production",
+    "authors": [
+      "Adriana Peña Malavé",
+      "Aitor Cazón-Martín",
+      "Maria Isabel Rodriguez-Ferradas",
+      "Paz Morer-Camo",
+      "Unai Etxaniz-Sein",
+      "Juan Carlos Manchado",
+      "Luis Matey-Muñoz"
+    ],
+    "author_details": [
+      {
+        "name": "Adriana Peña Malavé",
+        "orcid": "https://orcid.org/0009-0003-5547-6030",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+        ]
+      },
+      {
+        "name": "Aitor Cazón-Martín",
+        "orcid": "https://orcid.org/0000-0002-9561-5029",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+        ]
+      },
+      {
+        "name": "Maria Isabel Rodriguez-Ferradas",
+        "orcid": "https://orcid.org/0000-0001-8650-6800",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+        ]
+      },
+      {
+        "name": "Paz Morer-Camo",
+        "orcid": "https://orcid.org/0000-0002-8430-9501",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "University of Navarra – Tecnun Department of Mechanical Engineering and Materials, , San Sebastian,"
+        ]
+      },
+      {
+        "name": "Unai Etxaniz-Sein",
+        "orcid": "https://orcid.org/0009-0002-1178-814X",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Connect Group Technology Centre Department of R&D, , San Sebastian,"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Connect Group Technology Centre Department of R&D, , San Sebastian,"
+        ]
+      },
+      {
+        "name": "Juan Carlos Manchado",
+        "orcid": "https://orcid.org/0000-0002-7076-6058",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "GAIKER Technology Centre Department of Functional and Sustainable Polymers, , Zamudio,"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "GAIKER Technology Centre Department of Functional and Sustainable Polymers, , Zamudio,"
+        ]
+      },
+      {
+        "name": "Luis Matey-Muñoz",
+        "orcid": "https://orcid.org/0000-0002-7294-1825",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "CEIT-Basque Research and Technology Alliance (BRTA) Department of Materials and Manufacturing, , San Sebastian, , and Department of Mechanical Engineering and Materials, University of Navarra – Tecnun, San Sebastian, Spain"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "CEIT-Basque Research and Technology Alliance (BRTA) Department of Materials and Manufacturing, , San Sebastian, , and Department of Mechanical Engineering and Materials, University of Navarra – Tecnun, San Sebastian, Spain"
+        ]
+      }
+    ],
+    "corresponding_authors": [],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "year": 2026,
+    "venue": "Rapid Prototyping Journal",
+    "doi": "10.1108/rpj-02-2026-0074",
+    "url": "https://doi.org/10.1108/rpj-02-2026-0074",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Rapid Prototyping Journal",
+    "crossref_target_issn": "1355-2546",
+    "issn": [
+      "1355-2546",
+      "1758-7670"
+    ],
+    "issn_l": "",
+    "publisher": "Emerald",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S173500210",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S173500210",
+      "issn_l": "1355-2546",
+      "issn": [
+        "1355-2546",
+        "1758-7670"
+      ],
+      "type": "journal",
+      "host_organization_name": "Emerald Publishing Limited",
+      "works_count": 2524,
+      "cited_by_count": 98147,
+      "two_year_mean_citedness": 3.0,
+      "h_index": 139,
+      "i10_index": 1507,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "Core manufacturing journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 3.0,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 3",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": true,
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "categories": [
+      "Reviews and Surveys"
+    ],
+    "tags": [
+      "Vat photopolymerization",
+      "FDM/Material extrusion"
+    ],
+    "relevance_score": 5,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Redefining thermoforming tooling with additive manufacturing: a comprehensive exploration for mold production is a 2026 paper from Rapid Prototyping Journal about Vat photopolymerization and FDM/Material extrusion.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Vat photopolymerization and FDM/Material extrusion.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Vat photopolymerization and FDM/Material extrusion; current relevance score is 5/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Vat photopolymerization and FDM/Material extrusion; score: 5/10.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-17",
+    "last_updated": "2026-12-17",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-17",
+    "openalex_venue_rank": "Rank 3",
+    "openalex_venue_rank_number": 3,
+    "openalex_venue_rank_score": 3.0,
+    "openalex_venue_rank_percentile": 0.4369,
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
   },
   {
@@ -272958,7 +273200,7 @@
     "last_updated": "2026-12-17",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-17",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 17.87786259541985,
@@ -357420,7 +357662,7 @@
     "last_updated": "2026-12-17",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-17",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 1.7416666666666667,

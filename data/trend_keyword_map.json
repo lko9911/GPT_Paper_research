@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:00:11+00:00",
+  "updated_at": "2026-12-17T16:05:25+00:00",
   "source": "derived from titles, tags, AI Q5 summaries, relevance notes, and public metadata; abstract text is not published",
   "recent_basis": "publication year 2026, plus records explicitly marked weekly-new",
   "node_count": 30,
@@ -11,7 +11,7 @@
       "group": "AM",
       "count": 1264,
       "recent_count": 535,
-      "trend_score": 0.9958,
+      "trend_score": 0.9956,
       "x": 310.0,
       "y": 148.0,
       "radius": 22.9
@@ -20,9 +20,9 @@
       "id": "additive-manufacturing",
       "label": "Additive Manufacturing",
       "group": "AM",
-      "count": 1282,
-      "recent_count": 502,
-      "trend_score": 0.9568,
+      "count": 1283,
+      "recent_count": 503,
+      "trend_score": 0.9581,
       "x": 369.8,
       "y": 170.5,
       "radius": 23.0
@@ -33,7 +33,7 @@
       "group": "AM",
       "count": 667,
       "recent_count": 217,
-      "trend_score": 0.44,
+      "trend_score": 0.4399,
       "x": 359.4,
       "y": 233.5,
       "radius": 18.5
@@ -44,7 +44,7 @@
       "group": "AI",
       "count": 400,
       "recent_count": 203,
-      "trend_score": 0.3592,
+      "trend_score": 0.3591,
       "x": 620.0,
       "y": 68.0,
       "radius": 15.9
@@ -55,7 +55,7 @@
       "group": "AI",
       "count": 400,
       "recent_count": 190,
-      "trend_score": 0.3422,
+      "trend_score": 0.3421,
       "x": 684.0,
       "y": 120.0,
       "radius": 15.9
@@ -66,7 +66,7 @@
       "group": "Automation",
       "count": 322,
       "recent_count": 134,
-      "trend_score": 0.2507,
+      "trend_score": 0.2506,
       "x": 525.0,
       "y": 158.0,
       "radius": 15.0
@@ -99,7 +99,7 @@
       "group": "Materials",
       "count": 214,
       "recent_count": 105,
-      "trend_score": 0.1875,
+      "trend_score": 0.1874,
       "x": 249.0,
       "y": 170.0,
       "radius": 13.5
@@ -110,7 +110,7 @@
       "group": "Robotics",
       "count": 227,
       "recent_count": 101,
-      "trend_score": 0.1853,
+      "trend_score": 0.1852,
       "x": 540.0,
       "y": 318.0,
       "radius": 13.7
@@ -119,9 +119,9 @@
       "id": "vat-photopolymerization",
       "label": "Vat Photopolymerization",
       "group": "AM",
-      "count": 248,
-      "recent_count": 91,
-      "trend_score": 0.1771,
+      "count": 249,
+      "recent_count": 92,
+      "trend_score": 0.1786,
       "x": 310.0,
       "y": 274.0,
       "radius": 14.0
@@ -143,7 +143,7 @@
       "group": "Materials",
       "count": 172,
       "recent_count": 75,
-      "trend_score": 0.1384,
+      "trend_score": 0.1383,
       "x": 185.0,
       "y": 222.0,
       "radius": 12.9
@@ -152,9 +152,9 @@
       "id": "fdm-material-extrusion",
       "label": "FDM / Material Extrusion",
       "group": "AM",
-      "count": 163,
-      "recent_count": 73,
-      "trend_score": 0.1337,
+      "count": 164,
+      "recent_count": 74,
+      "trend_score": 0.1352,
       "x": 260.6,
       "y": 233.5,
       "radius": 12.7
@@ -176,7 +176,7 @@
       "group": "Application",
       "count": 137,
       "recent_count": 47,
-      "trend_score": 0.0936,
+      "trend_score": 0.0935,
       "x": 160.0,
       "y": 285.5,
       "radius": 12.2
@@ -187,7 +187,7 @@
       "group": "4D",
       "count": 135,
       "recent_count": 44,
-      "trend_score": 0.0892,
+      "trend_score": 0.0891,
       "x": 285.0,
       "y": 402.0,
       "radius": 12.2
@@ -406,8 +406,8 @@
     {
       "source": "additive-manufacturing",
       "target": "vat-photopolymerization",
-      "count": 225,
-      "recent_count": 74
+      "count": 226,
+      "recent_count": 75
     },
     {
       "source": "additive-manufacturing",
@@ -472,8 +472,8 @@
     {
       "source": "additive-manufacturing",
       "target": "fdm-material-extrusion",
-      "count": 138,
-      "recent_count": 53
+      "count": 139,
+      "recent_count": 54
     },
     {
       "source": "additive-manufacturing",
