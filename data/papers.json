@@ -81889,7 +81889,7 @@
     "last_updated": "2026-12-18",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-18",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.464337003350886,
@@ -110078,6 +110078,288 @@
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
   },
   {
+    "id": "10.1126/sciadv.aeh3391",
+    "title": "Nearly distortion-free fabrication of 3D inorganic microstructures via suspended pyrolysis",
+    "authors": [
+      "Huace Hu",
+      "Mingduo Zhang",
+      "Daqian Li",
+      "Fayu Chen",
+      "Hui Gao",
+      "Xuhao Fan",
+      "Chunsan Deng",
+      "Songyan Xue",
+      "Zexu Zhang",
+      "Yuncheng Liu",
+      "Minjing Li",
+      "Wei Xiong"
+    ],
+    "author_details": [
+      {
+        "name": "Huace Hu",
+        "orcid": "https://orcid.org/0009-0006-6008-9133",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Mingduo Zhang",
+        "orcid": "https://orcid.org/0009-0007-9956-6010",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Daqian Li",
+        "orcid": "https://orcid.org/0009-0008-1842-2865",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Fayu Chen",
+        "orcid": "https://orcid.org/0000-0003-3323-7939",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Hui Gao",
+        "orcid": "https://orcid.org/0000-0002-2155-4681",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          },
+          {
+            "name": "Optics Valley Laboratory, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China.",
+          "Optics Valley Laboratory, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Xuhao Fan",
+        "orcid": "https://orcid.org/0000-0002-6148-0883",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Chunsan Deng",
+        "orcid": "https://orcid.org/0000-0003-2301-474X",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Songyan Xue",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Zexu Zhang",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Yuncheng Liu",
+        "orcid": "https://orcid.org/0000-0002-6872-0747",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Minjing Li",
+        "orcid": "https://orcid.org/0009-0009-2127-8849",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+        ]
+      },
+      {
+        "name": "Wei Xiong",
+        "orcid": "https://orcid.org/0000-0002-2532-2503",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China."
+          },
+          {
+            "name": "Optics Valley Laboratory, Wuhan 430074, China."
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Wuhan National Laboratory for Optoelectronics, School of Optical and Electronic Information, Huazhong University of Science and Technology, Wuhan 430074, China.",
+          "Optics Valley Laboratory, Wuhan 430074, China."
+        ]
+      }
+    ],
+    "corresponding_authors": [],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "year": 2026,
+    "venue": "Science Advances",
+    "doi": "10.1126/sciadv.aeh3391",
+    "url": "https://doi.org/10.1126/sciadv.aeh3391",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Science Advances",
+    "crossref_target_issn": "2375-2548",
+    "issn": [
+      "2375-2548"
+    ],
+    "issn_l": "",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S2737427234",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S2737427234",
+      "issn_l": "2375-2548",
+      "issn": [
+        "2375-2548"
+      ],
+      "type": "journal",
+      "host_organization_name": "American Association for the Advancement of Science",
+      "works_count": 19454,
+      "cited_by_count": 1254678,
+      "two_year_mean_citedness": 12.005587372538065,
+      "h_index": 374,
+      "i10_index": 14182,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "High-impact general journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 12.005587372538065,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": true,
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "categories": [
+      "Multi-material AM"
+    ],
+    "tags": [
+      "Metamaterials",
+      "Manufacturing automation"
+    ],
+    "relevance_score": 5,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Nearly distortion-free fabrication of 3D inorganic microstructures via suspended pyrolysis is a 2026 paper from Science Advances about Metamaterials and Manufacturing automation.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Metamaterials and Manufacturing automation.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Metamaterials and Manufacturing automation; current relevance score is 5/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Metamaterials and Manufacturing automation; score: 5/10.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-18",
+    "openalex_venue_rank": "Rank 1",
+    "openalex_venue_rank_number": 1,
+    "openalex_venue_rank_score": 12.005587372538065,
+    "openalex_venue_rank_percentile": 0.9394,
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+  },
+  {
     "id": "10.1002/adma.202519790",
     "title": "Navigating Ternary Doping in Li-ion Cathodes With Closed-Loop Multi-Objective Bayesian Optimization",
     "authors": [
@@ -125012,6 +125294,197 @@
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.9661971830985916,
     "openalex_venue_rank_percentile": 0.5851,
+    "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+  },
+  {
+    "id": "10.1038/s41467-026-80920-y",
+    "title": "Energy-transfer-driven photopolymerization with transient-persistent radical pairs for high-precision 3D printing",
+    "authors": [
+      "Yanbing Wang",
+      "Haozheng Sun",
+      "Liuyan Wu",
+      "Ruobing Li",
+      "Yuyang Tang",
+      "Yinuo Song",
+      "Chengming Li",
+      "Jingsong You",
+      "Guangying Tan"
+    ],
+    "author_details": [
+      {
+        "name": "Yanbing Wang",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Haozheng Sun",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Liuyan Wu",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Ruobing Li",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Yuyang Tang",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Yinuo Song",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Chengming Li",
+        "orcid": "https://orcid.org/0000-0001-8906-2256",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Jingsong You",
+        "orcid": "https://orcid.org/0000-0002-0493-2388",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Guangying Tan",
+        "orcid": "https://orcid.org/0000-0003-3648-8039",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_authors": [
+      {
+        "name": "Jingsong You",
+        "orcid": "https://orcid.org/0000-0002-0493-2388",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Guangying Tan",
+        "orcid": "https://orcid.org/0000-0003-3648-8039",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "crossref",
+    "year": 2026,
+    "venue": "Nature Communications",
+    "doi": "10.1038/s41467-026-80920-y",
+    "url": "https://doi.org/10.1038/s41467-026-80920-y",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Nature Communications",
+    "crossref_target_issn": "2041-1723",
+    "issn": [
+      "2041-1723"
+    ],
+    "issn_l": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "openalex_checked": false,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S64187185",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S64187185",
+      "issn_l": "2041-1723",
+      "issn": [
+        "2041-1723"
+      ],
+      "type": "journal",
+      "host_organization_name": "Nature Portfolio",
+      "works_count": 90441,
+      "cited_by_count": 7551319,
+      "two_year_mean_citedness": 16.130086313193587,
+      "h_index": 743,
+      "i10_index": 68559,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "High-impact general journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 16.130086313193587,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": true,
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "categories": [
+      "Multi-material AM"
+    ],
+    "tags": [
+      "Additive manufacturing"
+    ],
+    "relevance_score": 5,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Energy-transfer-driven photopolymerization with transient-persistent radical pairs for high-precision 3D printing is a 2026 paper from Nature Communications about Additive manufacturing.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Additive manufacturing.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Additive manufacturing; current relevance score is 5/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Additive manufacturing; score: 5/10.",
+    "abstract_used_for_summary": false,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-18",
+    "last_updated": "2026-12-18",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-18",
+    "openalex_venue_rank": "Rank 1",
+    "openalex_venue_rank_number": 1,
+    "openalex_venue_rank_score": 16.130086313193587,
+    "openalex_venue_rank_percentile": 0.9767,
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
   },
   {
@@ -258167,7 +258640,7 @@
     "last_updated": "2026-12-18",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-18",
-    "not_seen_in_latest_crossref_run": true,
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 6.711989982260253,
@@ -331583,9 +332056,9 @@
     ],
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Rapid Prototyping Journal",
+    "crossref_target_issn": "1355-2546",
     "issn": [
       "1355-2546",
       "1355-2546"
