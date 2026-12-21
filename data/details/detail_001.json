@@ -23817,6 +23817,101 @@
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.matdes.2026.116257"
   },
+  "10.1007/s40964-026-02146-0": {
+    "author_details": [
+      {
+        "name": "Tianhao Cheng",
+        "orcid": "https://orcid.org/0009-0004-3024-5882",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Xufeng Tang",
+        "orcid": "https://orcid.org/0009-0006-0052-5466",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Lida Zhu",
+        "orcid": "https://orcid.org/0000-0003-2777-202X",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Zhongpeng Zheng",
+        "orcid": "https://orcid.org/0000-0002-8364-5386",
+        "position": "additional",
+        "is_corresponding": true,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "crossref",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Progress in Additive Manufacturing",
+    "crossref_target_issn": "2363-9512",
+    "issn": [
+      "2363-9512",
+      "2363-9520"
+    ],
+    "issn_l": "",
+    "publisher": "Springer Science and Business Media LLC",
+    "openalex_checked": false,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S4210206835",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S4210206835",
+      "issn_l": "2363-9512",
+      "issn": [
+        "2363-9512",
+        "2363-9520"
+      ],
+      "type": "journal",
+      "host_organization_name": "Springer Science+Business Media",
+      "works_count": 1809,
+      "cited_by_count": 21422,
+      "two_year_mean_citedness": 4.039043824701195,
+      "h_index": 63,
+      "i10_index": 494,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "Core manufacturing journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 4.039043824701195,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 2",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "ai_summary_en": "1. Topic - Configuration-adaptive five-axis slicing and experimental validation for multi-material fused deposition modeling is a 2026 paper from Progress in Additive Manufacturing about FDM/Material extrusion.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to FDM/Material extrusion.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for FDM/Material extrusion; current relevance score is 6/10.",
+    "relevance_note_en": "Relevant to the tracker through FDM/Material extrusion; score: 6/10.",
+    "abstract_used_for_summary": false,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-21",
+    "id": "10.1007/s40964-026-02146-0"
+  },
   "10.1080/17452759.2026.2638103": {
     "author_details": [
       {
@@ -24927,7 +25022,7 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "last_seen_in_crossref_run": "2026-12-21",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "id": "10.1111/jace.70419"
   },
   "10.1002/lpor.71200": {
@@ -32205,302 +32300,5 @@
     "last_seen_in_crossref_run": "2026-12-21",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1002/admt.202501649"
-  },
-  "10.1126/sciadv.adz7415": {
-    "author_details": [
-      {
-        "name": "Jian Teng",
-        "orcid": "https://orcid.org/0000-0003-0262-5680",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-        ]
-      },
-      {
-        "name": "Samuel H. Hales",
-        "orcid": "https://orcid.org/0000-0003-1939-2625",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-        ]
-      },
-      {
-        "name": "Xin Yang",
-        "orcid": "https://orcid.org/0000-0002-1085-9340",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-        ]
-      },
-      {
-        "name": "Jared Anklam",
-        "orcid": "https://orcid.org/0009-0003-4032-5627",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA.",
-          "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-        ]
-      },
-      {
-        "name": "Saebom Lee",
-        "orcid": "https://orcid.org/0009-0004-0330-0145",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-        ]
-      },
-      {
-        "name": "Yu Liu",
-        "orcid": "https://orcid.org/0009-0003-1152-4387",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-        ]
-      },
-      {
-        "name": "Dwipak Prasad Sahu",
-        "orcid": "https://orcid.org/0000-0002-5842-6077",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-        ]
-      },
-      {
-        "name": "Leibin Li",
-        "orcid": "https://orcid.org/0009-0003-8474-5682",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-        ]
-      },
-      {
-        "name": "Cordelia Latham",
-        "orcid": "https://orcid.org/0009-0001-4451-9299",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-        ]
-      },
-      {
-        "name": "Xi Tian",
-        "orcid": "https://orcid.org/0000-0003-1633-1210",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Electrical and Computer Engineering, National University of Singapore, Singapore 117583, Singapore."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Electrical and Computer Engineering, National University of Singapore, Singapore 117583, Singapore."
-        ]
-      },
-      {
-        "name": "Derrick Wong",
-        "orcid": "https://orcid.org/0000-0002-6283-2334",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-        ]
-      },
-      {
-        "name": "Taylor E. Greenwood",
-        "orcid": "https://orcid.org/0000-0002-4323-3387",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-        ]
-      },
-      {
-        "name": "John S. Ho",
-        "orcid": "https://orcid.org/0000-0002-9458-9033",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Electrical and Computer Engineering, National University of Singapore, Singapore 117583, Singapore."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Electrical and Computer Engineering, National University of Singapore, Singapore 117583, Singapore."
-        ]
-      },
-      {
-        "name": "Yong Lin Kong",
-        "orcid": "https://orcid.org/0000-0003-0270-2068",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA."
-          },
-          {
-            "name": "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Department of Mechanical Engineering, Rice University, Houston, TX 77005, USA.",
-          "Rice Advanced Materials Institute, Rice University, Houston, TX 77005, USA.",
-          "Department of Mechanical Engineering, University of Utah, Salt Lake City, UT 84112, USA."
-        ]
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Science Advances",
-    "crossref_target_issn": "2375-2548",
-    "issn": [
-      "2375-2548"
-    ],
-    "issn_l": "",
-    "publisher": "American Association for the Advancement of Science (AAAS)",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W7128200678",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S2737427234",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S2737427234",
-      "issn_l": "2375-2548",
-      "issn": [
-        "2375-2548"
-      ],
-      "type": "journal",
-      "host_organization_name": "American Association for the Advancement of Science",
-      "works_count": 19454,
-      "cited_by_count": 1254678,
-      "two_year_mean_citedness": 12.005587372538065,
-      "h_index": 374,
-      "i10_index": 14182,
-      "is_core": true,
-      "is_oa": true,
-      "is_in_doaj": true
-    },
-    "journal_quality": {
-      "label": "High-impact general journal",
-      "basis": "manual_core_venue",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 12.005587372538065,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 1",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "core",
-    "venue_scope": "core",
-    "core_source": "manual_core_venue",
-    "ai_summary_en": "1. Topic - The study focuses on advancing 3D printing technology for nanomaterials-based electronics.\n2. Problem - Current electronic 3D printing methods struggle with selective annealing on temperature-sensitive substrates.\n3. Method - The authors employ a metamaterial-inspired near-field electromagnetic structure to achieve targeted volumetric heating during the printing process.\n4. Key Result - This approach allows for the creation of complex microstructures with programmable properties, even in opaque materials.\n5. Takeaway - The Meta-NFS technique expands the range of materials usable in 3D printing, facilitating the development of innovative electronic devices.",
-    "relevance_note_en": "The summary captures the core advancements and implications of the research.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-21",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1126/sciadv.adz7415"
   }
 }
