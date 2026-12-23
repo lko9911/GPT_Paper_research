@@ -1,4 +1,82 @@
 {
+  "10.1016/j.rcim.2025.103063": {
+    "author_details": [
+      {
+        "name": "Jan-Felix Klein",
+        "orcid": "https://orcid.org/0000-0002-3704-9567",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Kai Furmans",
+        "orcid": "https://orcid.org/0000-0001-6009-5564",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "issn_venue_query",
+    "crossref_target_venue": "Robotics and Computer-Integrated Manufacturing",
+    "crossref_target_issn": "0736-5845",
+    "issn": [
+      "0736-5845"
+    ],
+    "issn_l": "",
+    "publisher": "Elsevier BV",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4411050369",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S118216261",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S118216261",
+      "issn_l": "0736-5845",
+      "issn": [
+        "0736-5845",
+        "1879-2537"
+      ],
+      "type": "journal",
+      "host_organization_name": "Elsevier BV",
+      "works_count": 3891,
+      "cited_by_count": 147298,
+      "two_year_mean_citedness": 10.130597014925373,
+      "h_index": 157,
+      "i10_index": 2463,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "Core manufacturing journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 10.130597014925373,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "ai_summary_en": "1. Topic - The study focuses on using digital twins to enhance object transfer in remanufacturing.\n2. Problem - Remanufacturing faces challenges due to uncertainty in the condition of returned cores, complicating automation.\n3. Method - A digital twin-driven system was developed, utilizing virtual models to predict pre-transfer states of objects in a simulated environment.\n4. Key Result - Experimental validation demonstrated the digital twins' predictive capabilities, though limitations in accuracy were identified.\n5. Takeaway - The findings suggest that while digital twins can improve process predictions, further modeling refinements are necessary to address inherent inaccuracies.",
+    "relevance_note_en": "The study directly addresses the application of digital twins in remanufacturing, aligning with current industry challenges.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1016/j.rcim.2025.103063"
+  },
   "10.1007/s10845-026-02886-4": {
     "author_details": [
       {
@@ -25021,8 +25099,8 @@
     "abstract_used_for_summary": true,
     "raw_abstract_displayed": false,
     "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-22",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
     "id": "10.1111/jace.70419"
   },
   "10.1002/lpor.71200": {
@@ -32112,193 +32190,5 @@
     "not_seen_in_latest_crossref_run": false,
     "last_seen_in_crossref_run": "2026-12-23",
     "id": "10.1109/lawp.2026.3748384"
-  },
-  "10.1002/admt.202501649": {
-    "author_details": [
-      {
-        "name": "Martin de Beer",
-        "orcid": "https://orcid.org/0000-0002-7839-4375",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Hazel Rose Galvan",
-        "orcid": "https://orcid.org/0000-0002-8361-5339",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Daniel Mittelberger",
-        "orcid": "https://orcid.org/0000-0002-5200-7752",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Aftab Bhanvadia",
-        "orcid": "https://orcid.org/0000-0003-0974-990X",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Jordan Lum",
-        "orcid": "https://orcid.org/0000-0002-7549-2762",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Sydney Gothenquist",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Xiaoxing Xia",
-        "orcid": "https://orcid.org/0000-0003-1255-3289",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Dominique Porcincula",
-        "orcid": "https://orcid.org/0000-0002-2116-6494",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      },
-      {
-        "name": "Beck Walton",
-        "orcid": "https://orcid.org/0000-0001-7095-4692",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [
-          {
-            "name": "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-          }
-        ],
-        "raw_affiliation_strings": [
-          "Lawrence Livermore National Laboratory Materials Engineering Division 7000 East Ave Livermore California 94550 USA"
-        ]
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
-    "issn": [
-      "2365-709X",
-      "2365-709X"
-    ],
-    "issn_l": "",
-    "publisher": "Wiley",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4416278346",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S2765038284",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S2765038284",
-      "issn_l": "2365-709X",
-      "issn": [
-        "2365-709X"
-      ],
-      "type": "journal",
-      "host_organization_name": "Wiley",
-      "works_count": 6302,
-      "cited_by_count": 132117,
-      "two_year_mean_citedness": 4.245998315080033,
-      "h_index": 131,
-      "i10_index": 2825,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "Not classified",
-      "basis": "insufficient_open_metric",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 4.245998315080033,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 2",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "non-core",
-    "venue_scope": "non-core",
-    "core_source": "schema_placeholder_crossref_rebuild",
-    "ai_summary_en": "1. Topic - The study focuses on tomographic volumetric additive manufacturing (tVAM) for creating silica glass components.\n2. Problem - There is a need for efficient fabrication methods for complex, large-scale silica glass parts with desirable properties.\n3. Method - The research optimizes tVAM processes, including in situ error calculation and projection tiling, to enhance the manufacturing of glass parts.\n4. Key Result - The approach successfully produces fully-dense silica glass structures with significant cross-sectional areas, demonstrating improved optical properties and larger fabrication capabilities.\n5. Takeaway - This work highlights the potential of tVAM in advancing the production of functional glass components for various applications.",
-    "relevance_note_en": "The summary captures the core aspects of the research, including its focus on tVAM and the advancements made in silica glass manufacturing.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-23",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1002/admt.202501649"
   }
 }

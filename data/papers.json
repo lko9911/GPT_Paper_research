@@ -8084,7 +8084,7 @@
       {
         "name": "CD Yang",
         "openalex_author_id": "https://openalex.org/A5091776260",
-        "orcid": "https://orcid.org/0000-0001-6947-1706",
+        "orcid": null,
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -12913,9 +12913,9 @@
         ]
       },
       {
-        "name": "Yongcheng Lin",
-        "openalex_author_id": null,
-        "orcid": null,
+        "name": "Y.C. Lin",
+        "openalex_author_id": "https://openalex.org/A5030039214",
+        "orcid": "https://orcid.org/0000-0001-9033-1564",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -14923,7 +14923,7 @@
     "corresponding_authors": [
       {
         "name": "Yaoyao Fiona Zhao",
-        "openalex_author_id": null,
+        "openalex_author_id": "https://openalex.org/A5070626046",
         "orcid": "https://orcid.org/0000-0003-4927-0514",
         "position": "last",
         "is_corresponding": true,
@@ -18521,9 +18521,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Zhen Chang",
-        "openalex_author_id": "https://openalex.org/A5103050560",
-        "orcid": "https://orcid.org/0009-0006-6123-817X",
+        "name": "Zhengqi Chang",
+        "openalex_author_id": "https://openalex.org/A5013525608",
+        "orcid": "https://orcid.org/0000-0001-6490-2239",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [],
@@ -19265,8 +19265,8 @@
     "corresponding_authors": [
       {
         "name": "Sang Won Lee",
-        "openalex_author_id": "https://openalex.org/A5157391527",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5100444709",
+        "orcid": "https://orcid.org/0000-0002-6352-5635",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -23395,9 +23395,9 @@
         ]
       },
       {
-        "name": "Hao Zhu",
-        "openalex_author_id": "https://openalex.org/A5058268359",
-        "orcid": "https://orcid.org/0000-0003-4411-0933",
+        "name": "Haihua Zhu",
+        "openalex_author_id": "https://openalex.org/A5090351750",
+        "orcid": "https://orcid.org/0000-0001-5967-8914",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -29243,9 +29243,31 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Vijay Dilip Kolate",
+        "openalex_author_id": "https://openalex.org/A5043532372",
+        "orcid": "https://orcid.org/0000-0001-9479-7513",
+        "position": "first",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Savitribai Phule Pune University",
+            "ror": "https://ror.org/044g6d731",
+            "country_code": "IN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "G H Raisoni College of Engineering and Management, Pune, India",
+          "Savitribai Phule Pune University, Pune, India",
+          "Trinity Academy of Engineering, Pune",
+          "Trinity Academy of Engineering, Pune and Savitribai Phule Pune University, Pune, India"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Materials and Manufacturing Processes",
     "doi": "10.1080/10426914.2025.2586498",
@@ -29265,8 +29287,8 @@
     "issn_l": "",
     "publisher": "Informa UK Limited",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4416090790",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S166620827",
     "venue_metrics": {
@@ -30600,7 +30622,7 @@
     "corresponding_authors": [
       {
         "name": "Yu Zheng",
-        "openalex_author_id": "https://openalex.org/A5125441611",
+        "openalex_author_id": "https://openalex.org/A5033085089",
         "orcid": "https://orcid.org/0000-0002-1803-8678",
         "position": "last",
         "is_corresponding": true,
@@ -31166,8 +31188,8 @@
       },
       {
         "name": "Lei Hou",
-        "openalex_author_id": "https://openalex.org/A5069042007",
-        "orcid": "https://orcid.org/0000-0001-6578-1707",
+        "openalex_author_id": "https://openalex.org/A5030428066",
+        "orcid": "https://orcid.org/0000-0003-0271-7323",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -36228,6 +36250,73 @@
     "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
   },
   {
+    "id": "10.65039/mmpt.2026.010104",
+    "title": "Construction of Digital Twin Manufacturing System Based on Machine Learning and Sensor Technology",
+    "authors": [],
+    "author_details": [],
+    "corresponding_authors": [],
+    "corresponding_author_available": false,
+    "corresponding_author_source": null,
+    "year": 2026,
+    "venue": "Manufacturing Morphology and Process Tuning",
+    "doi": "10.65039/mmpt.2026.010104",
+    "url": "https://doi.org/10.65039/mmpt.2026.010104",
+    "source": [
+      "Crossref"
+    ],
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "3157-3754"
+    ],
+    "issn_l": "",
+    "publisher": "Germanic Insights Press GmbH",
+    "openalex_checked": true,
+    "openalex_used_for": null,
+    "openalex_crosscheck_work_id": "",
+    "openalex_work_id": "",
+    "openalex_source_id": "",
+    "venue_metrics": {},
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": null,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile."
+    },
+    "publication_type": "journal_article",
+    "venue_trust": "trusted",
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "is_core_venue": false,
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "categories": [
+      "AI and Machine Learning for AM"
+    ],
+    "tags": [
+      "Digital Twins"
+    ],
+    "relevance_score": 7,
+    "curation_priority": false,
+    "ai_summary_en": "1. Topic - Construction of Digital Twin Manufacturing System Based on Machine Learning and Sensor Technology is a 2026 paper from Manufacturing Morphology and Process Tuning about Digital Twins.\n2. Problem - It is tracked because it addresses a design, process, material, or automation issue connected to Digital Twins.\n3. Method - The fallback summary is generated from title, venue, metadata, topic tags, and any transient abstract signal without reproducing abstract text.\n4. Key Result - The detailed finding should be verified in the DOI source; this tracker records the paper's topic-level contribution and relevance.\n5. Takeaway - It is useful for this tracker as comparison or background literature for Digital Twins; current relevance score is 7/10.",
+    "summary_provider": "fallback",
+    "openai_summary_applied": false,
+    "relevance_note_en": "Relevant to the tracker through Digital Twins; score: 7/10.",
+    "abstract_used_for_summary": false,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "first_added": "2026-12-23",
+    "last_updated": "2026-12-23",
+    "is_weekly_new": true,
+    "not_seen_in_latest_crossref_run": false,
+    "last_seen_in_crossref_run": "2026-12-23"
+  },
+  {
     "id": "10.1002/advs.78026",
     "title": "Computational and Data-Driven Strategies for Lignocellulosic Biomass Valorization: From Multiscale Modeling to Digitalized Biorefinery Design",
     "authors": [
@@ -37421,9 +37510,9 @@
         ]
       },
       {
-        "name": "Zheng Pai",
-        "openalex_author_id": "https://openalex.org/A5101141870",
-        "orcid": null,
+        "name": "Pai Zheng",
+        "openalex_author_id": "https://openalex.org/A5079101040",
+        "orcid": "https://orcid.org/0000-0002-2329-8634",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -38729,8 +38818,8 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Yongai ZHANG",
-        "openalex_author_id": "https://openalex.org/A5048676155",
+        "name": "Yongai Zhang",
+        "openalex_author_id": "https://openalex.org/A5102000087",
         "orcid": "https://orcid.org/0000-0002-3829-0707",
         "position": "middle",
         "is_corresponding": true,
@@ -44531,8 +44620,8 @@
       },
       {
         "name": "Yimin Zhang",
-        "openalex_author_id": "https://openalex.org/A5148162713",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5100391595",
+        "orcid": "https://orcid.org/0000-0002-4476-7444",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -45180,8 +45269,8 @@
     "corresponding_authors": [
       {
         "name": "Yuan Yao",
-        "openalex_author_id": "https://openalex.org/A5136583493",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5020423887",
+        "orcid": "https://orcid.org/0000-0003-3302-4909",
         "position": "first",
         "is_corresponding": true,
         "institutions": [
@@ -46533,8 +46622,8 @@
     ],
     "corresponding_authors": [
       {
-        "name": "James E. Rein",
-        "openalex_author_id": "https://openalex.org/A5110119609",
+        "name": "Justus Rein",
+        "openalex_author_id": "https://openalex.org/A5120353009",
         "orcid": "https://orcid.org/0009-0005-1896-3387",
         "position": "first",
         "is_corresponding": true,
@@ -47024,7 +47113,7 @@
     "corresponding_authors": [
       {
         "name": "Ting Qu",
-        "openalex_author_id": "https://openalex.org/A5133751531",
+        "openalex_author_id": "https://openalex.org/A5021504878",
         "orcid": "https://orcid.org/0000-0003-1012-2856",
         "position": "middle",
         "is_corresponding": true,
@@ -47711,8 +47800,8 @@
     "corresponding_authors": [
       {
         "name": "Yu Zheng",
-        "openalex_author_id": "https://openalex.org/A5122510338",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5033085089",
+        "orcid": "https://orcid.org/0000-0002-1803-8678",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -55745,8 +55834,8 @@
       },
       {
         "name": "Hongyao Shen",
-        "openalex_author_id": "https://openalex.org/A5159362465",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5028546359",
+        "orcid": "https://orcid.org/0000-0002-4391-1950",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -64310,7 +64399,7 @@
       },
       {
         "name": "Ankur Gupta",
-        "openalex_author_id": "https://openalex.org/A5130581153",
+        "openalex_author_id": "https://openalex.org/A5088449735",
         "orcid": "https://orcid.org/0000-0001-7855-2145",
         "position": "last",
         "is_corresponding": true,
@@ -67670,8 +67759,8 @@
       },
       {
         "name": "Zhibin Gao",
-        "openalex_author_id": "https://openalex.org/A5122217536",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5004752062",
+        "orcid": "https://orcid.org/0000-0002-6843-381X",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -73347,7 +73436,7 @@
     "corresponding_authors": [
       {
         "name": "Rajeev Nair",
-        "openalex_author_id": "https://openalex.org/A5123259943",
+        "openalex_author_id": "https://openalex.org/A5044980002",
         "orcid": "https://orcid.org/0000-0001-5588-1798",
         "position": "last",
         "is_corresponding": true,
@@ -75427,7 +75516,7 @@
     "corresponding_authors": [
       {
         "name": "Seog-Young Yoon",
-        "openalex_author_id": "https://openalex.org/A5123255023",
+        "openalex_author_id": "https://openalex.org/A5073015850",
         "orcid": "https://orcid.org/0000-0002-7882-3547",
         "position": "middle",
         "is_corresponding": true,
@@ -75444,8 +75533,8 @@
         ]
       },
       {
-        "name": "Hui Suk Yun",
-        "openalex_author_id": "https://openalex.org/A5111980912",
+        "name": "Hui‐suk Yun",
+        "openalex_author_id": "https://openalex.org/A5022801682",
         "orcid": "https://orcid.org/0000-0001-5710-8950",
         "position": "last",
         "is_corresponding": true,
@@ -76889,9 +76978,9 @@
         ]
       },
       {
-        "name": "Sophie C. Cox",
-        "openalex_author_id": "https://openalex.org/A5135756429",
-        "orcid": null,
+        "name": "Sophie Constance Cox",
+        "openalex_author_id": "https://openalex.org/A5085336965",
+        "orcid": "https://orcid.org/0000-0003-4746-0322",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -79418,9 +79507,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Jing Huang",
-        "openalex_author_id": "https://openalex.org/A5135085334",
-        "orcid": "https://orcid.org/0000-0003-2258-1056",
+        "name": "Jigang Huang",
+        "openalex_author_id": "https://openalex.org/A5056872294",
+        "orcid": "https://orcid.org/0000-0002-8756-2262",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -82185,10 +82274,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-12",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-22",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.464337003350886,
@@ -86558,8 +86647,8 @@
       },
       {
         "name": "Jihong Zhu",
-        "openalex_author_id": "https://openalex.org/A5027473203",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5051073741",
+        "orcid": "https://orcid.org/0000-0001-8884-0298",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -86576,8 +86665,8 @@
       },
       {
         "name": "Weihong Zhang",
-        "openalex_author_id": "https://openalex.org/A5023790243",
-        "orcid": "https://orcid.org/0000-0003-2681-5817",
+        "openalex_author_id": "https://openalex.org/A5100633915",
+        "orcid": "https://orcid.org/0000-0002-7164-3033",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -91006,8 +91095,8 @@
     "corresponding_authors": [
       {
         "name": "Wei Chen",
-        "openalex_author_id": "https://openalex.org/A5134545433",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5100344439",
+        "orcid": "https://orcid.org/0000-0002-4653-7124",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -92112,7 +92201,7 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Falk Tauber",
+        "name": "Falk J. Tauber",
         "openalex_author_id": "https://openalex.org/A5015462031",
         "orcid": "https://orcid.org/0000-0001-7225-1472",
         "position": "last",
@@ -92285,8 +92374,8 @@
     "corresponding_authors": [
       {
         "name": "Zhaoyang Yan",
-        "openalex_author_id": "https://openalex.org/A5103246053",
-        "orcid": "https://orcid.org/0000-0003-3208-8716",
+        "openalex_author_id": "https://openalex.org/A5085651729",
+        "orcid": "https://orcid.org/0000-0001-7392-2493",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -100377,7 +100466,7 @@
       {
         "name": "Dong Wang",
         "openalex_author_id": "https://openalex.org/A5132588693",
-        "orcid": null,
+        "orcid": "https://orcid.org/0000-0002-4941-6862",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -102486,8 +102575,8 @@
     "corresponding_authors": [
       {
         "name": "Shiwei Zhao",
-        "openalex_author_id": "https://openalex.org/A5161389957",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5103046202",
+        "orcid": "https://orcid.org/0000-0002-9797-1334",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -104745,8 +104834,8 @@
     "corresponding_authors": [
       {
         "name": "Ji Li",
-        "openalex_author_id": "https://openalex.org/A5168519022",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5100645531",
+        "orcid": "https://orcid.org/0000-0003-1166-9204",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -114351,7 +114440,7 @@
       {
         "name": "Yao Zhang",
         "openalex_author_id": "https://openalex.org/A5100446952",
-        "orcid": "https://orcid.org/0000-0001-9314-5820",
+        "orcid": null,
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -118842,8 +118931,8 @@
     "corresponding_authors": [
       {
         "name": "Feng Chen",
-        "openalex_author_id": "https://openalex.org/A5133240082",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5032644144",
+        "orcid": "https://orcid.org/0000-0003-0630-6812",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -120390,8 +120479,8 @@
       },
       {
         "name": "Wei Feng",
-        "openalex_author_id": "https://openalex.org/A5159983908",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5017307148",
+        "orcid": "https://orcid.org/0000-0002-5816-7343",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -121971,7 +122060,7 @@
     "corresponding_authors": [
       {
         "name": "Xiaoyong Tian",
-        "openalex_author_id": "https://openalex.org/A5104345416",
+        "openalex_author_id": "https://openalex.org/A5112499037",
         "orcid": null,
         "position": "middle",
         "is_corresponding": true,
@@ -129274,8 +129363,8 @@
     "corresponding_authors": [
       {
         "name": "Narendra Kumar",
-        "openalex_author_id": "https://openalex.org/A5101455431",
-        "orcid": "https://orcid.org/0000-0002-5121-4039",
+        "openalex_author_id": "https://openalex.org/A5072105961",
+        "orcid": "https://orcid.org/0000-0003-3372-9378",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -135123,7 +135212,7 @@
     "corresponding_authors": [
       {
         "name": "Jun Liu",
-        "openalex_author_id": "https://openalex.org/A5136135609",
+        "openalex_author_id": "https://openalex.org/A5091291785",
         "orcid": "https://orcid.org/0000-0003-0048-0115",
         "position": "last",
         "is_corresponding": true,
@@ -136003,9 +136092,9 @@
     ],
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Rapid Prototyping Journal",
-    "crossref_target_issn": "1355-2546",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
     "issn": [
       "1355-2546",
       "1758-7670"
@@ -137406,7 +137495,7 @@
     "last_updated": "2026-12-23",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-23",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 1",
     "openalex_venue_rank_number": 1,
     "openalex_venue_rank_score": 6.531800046937339,
@@ -138894,8 +138983,8 @@
       },
       {
         "name": "Lu Zhang",
-        "openalex_author_id": "https://openalex.org/A5125547782",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5100388699",
+        "orcid": "https://orcid.org/0000-0003-1841-2938",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [],
@@ -143082,8 +143171,8 @@
       },
       {
         "name": "Mingxian Liu",
-        "openalex_author_id": "https://openalex.org/A5136843158",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5038667152",
+        "orcid": "https://orcid.org/0000-0002-5466-3024",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -145122,9 +145211,35 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Hassan Nosrati",
+        "openalex_author_id": "https://openalex.org/A5044419797",
+        "orcid": "https://orcid.org/0000-0003-1509-9819",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Tarbiat Modares University",
+            "ror": "https://ror.org/03mwgfy56",
+            "country_code": "IR",
+            "type": "education"
+          },
+          {
+            "name": "Aarhus University",
+            "ror": "https://ror.org/01aj84f44",
+            "country_code": "DK",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Clinical Medicine, Aarhus University, Aarhus, Denmark",
+          "Department of Materials Engineering, Tarbiat Modares University, Tehran, Iran"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Materials & Design",
     "doi": "10.1016/j.matdes.2026.116885",
@@ -145143,8 +145258,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7204183253",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S8792693",
     "venue_metrics": {
@@ -146225,8 +146340,8 @@
       },
       {
         "name": "Yu Guo",
-        "openalex_author_id": "https://openalex.org/A5147197132",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5071489649",
+        "orcid": "https://orcid.org/0000-0002-0012-4498",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -148737,7 +148852,7 @@
       {
         "name": "Haiyan Zhang",
         "openalex_author_id": "https://openalex.org/A5100325505",
-        "orcid": "https://orcid.org/0000-0003-1908-2408",
+        "orcid": null,
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -151983,9 +152098,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Y W Liu",
-        "openalex_author_id": "https://openalex.org/A5000977028",
-        "orcid": "https://orcid.org/0000-0002-1187-6388",
+        "name": "Yanju Liu",
+        "openalex_author_id": "https://openalex.org/A5100773263",
+        "orcid": "https://orcid.org/0000-0001-8269-1594",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -155023,9 +155138,46 @@
         ]
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Davood Rahmatabadi",
+        "openalex_author_id": "https://openalex.org/A5084332266",
+        "orcid": "https://orcid.org/0000-0002-6898-3061",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "University of Tehran",
+            "ror": "https://ror.org/05vf56z40",
+            "country_code": "IR",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "University of Tehran, Tehran, Iran"
+        ]
+      },
+      {
+        "name": "Mostafa Baghani",
+        "openalex_author_id": "https://openalex.org/A5077063736",
+        "orcid": "https://orcid.org/0000-0001-6695-3128",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "University of Tehran",
+            "ror": "https://ror.org/05vf56z40",
+            "country_code": "IR",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "University of Tehran, Tehran, Iran"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2026,
     "venue": "Virtual and Physical Prototyping",
     "doi": "10.1080/17452759.2026.2752620",
@@ -155045,8 +155197,8 @@
     "issn_l": "",
     "publisher": "Informa UK Limited",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W7224079267",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S152936027",
     "venue_metrics": {
@@ -160499,8 +160651,8 @@
     "corresponding_authors": [
       {
         "name": "Wentao Yan",
-        "openalex_author_id": "https://openalex.org/A5022570337",
-        "orcid": "https://orcid.org/0009-0001-6033-6249",
+        "openalex_author_id": "https://openalex.org/A5002549219",
+        "orcid": "https://orcid.org/0000-0001-8480-6375",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -167817,9 +167969,29 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Austin R. J. Downey",
+        "openalex_author_id": "https://openalex.org/A5014210633",
+        "orcid": "https://orcid.org/0000-0002-5524-2416",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "University of South Carolina",
+            "ror": "https://ror.org/02b6qw903",
+            "country_code": "US",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Department of Civil and Environmental Engineering, University of South Carolina, Columbia, SC 29208, United States",
+          "Department of Mechanical Engineering, University of South Carolina, Columbia, SC 29208, United States"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2025,
     "venue": "Additive Manufacturing",
     "doi": "10.1016/j.addma.2024.104631",
@@ -167838,8 +168010,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4406140470",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2764842179",
     "venue_metrics": {
@@ -172755,8 +172927,8 @@
     "corresponding_authors": [
       {
         "name": "Yingfeng Zhang",
-        "openalex_author_id": "https://openalex.org/A5057124150",
-        "orcid": "https://orcid.org/0000-0002-3351-4177",
+        "openalex_author_id": "https://openalex.org/A5033963132",
+        "orcid": "https://orcid.org/0000-0001-9547-381X",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -174254,8 +174426,8 @@
     "corresponding_authors": [
       {
         "name": "Kunpeng Zhu",
-        "openalex_author_id": null,
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5076151134",
+        "orcid": "https://orcid.org/0000-0003-0702-0162",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -175392,7 +175564,7 @@
     "corresponding_authors": [
       {
         "name": "Imran Khan",
-        "openalex_author_id": "https://openalex.org/A5090114712",
+        "openalex_author_id": "https://openalex.org/A5122250500",
         "orcid": "https://orcid.org/0000-0002-6661-4182",
         "position": "first",
         "is_corresponding": true,
@@ -181605,8 +181777,8 @@
     "corresponding_authors": [
       {
         "name": "Sang Won Lee",
-        "openalex_author_id": "https://openalex.org/A5100444701",
-        "orcid": "https://orcid.org/0000-0002-1026-315X",
+        "openalex_author_id": "https://openalex.org/A5100444709",
+        "orcid": "https://orcid.org/0000-0002-6352-5635",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -188360,7 +188532,7 @@
       {
         "name": "Siyuan Chen",
         "openalex_author_id": "https://openalex.org/A5100429229",
-        "orcid": "https://orcid.org/0000-0001-9399-3790",
+        "orcid": null,
         "position": "first",
         "is_corresponding": true,
         "institutions": [
@@ -194894,9 +195066,9 @@
         ]
       },
       {
-        "name": "Jin Tian Huang",
-        "openalex_author_id": "https://openalex.org/A5067612906",
-        "orcid": "https://orcid.org/0000-0003-0648-2525",
+        "name": "Jin Huang",
+        "openalex_author_id": "https://openalex.org/A5100708592",
+        "orcid": "https://orcid.org/0000-0001-5747-8898",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -194912,9 +195084,9 @@
         ]
       },
       {
-        "name": "F. Meng",
-        "openalex_author_id": "https://openalex.org/A5107951803",
-        "orcid": "https://orcid.org/0000-0003-0443-5071",
+        "name": "Fanbo Meng",
+        "openalex_author_id": "https://openalex.org/A5025129303",
+        "orcid": "https://orcid.org/0000-0002-4718-7576",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -201604,8 +201776,8 @@
     "corresponding_authors": [
       {
         "name": "Xiewen Wen",
-        "openalex_author_id": null,
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5025272432",
+        "orcid": "https://orcid.org/0000-0002-4177-8607",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -201623,8 +201795,8 @@
       },
       {
         "name": "Jiaming Bai",
-        "openalex_author_id": "https://openalex.org/A5060022875",
-        "orcid": "https://orcid.org/0000-0003-0293-3237",
+        "openalex_author_id": "https://openalex.org/A5014315173",
+        "orcid": "https://orcid.org/0000-0001-6995-2462",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -202153,8 +202325,8 @@
         ]
       },
       {
-        "name": "Fuzhen Xuan",
-        "openalex_author_id": "https://openalex.org/A5125265084",
+        "name": "Fu‐Zhen Xuan",
+        "openalex_author_id": "https://openalex.org/A5024222812",
         "orcid": "https://orcid.org/0000-0002-7404-2671",
         "position": "last",
         "is_corresponding": true,
@@ -204464,8 +204636,8 @@
     "corresponding_authors": [
       {
         "name": "Zhongde Shan",
-        "openalex_author_id": "https://openalex.org/A5081933701",
-        "orcid": "https://orcid.org/0000-0001-7416-0099",
+        "openalex_author_id": "https://openalex.org/A5103222422",
+        "orcid": "https://orcid.org/0009-0000-3119-554X",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -213945,7 +214117,7 @@
     "last_updated": "2026-12-23",
     "is_weekly_new": false,
     "last_seen_in_crossref_run": "2026-12-23",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "openalex_venue_rank": "Rank 4",
     "openalex_venue_rank_number": 4,
     "openalex_venue_rank_score": 0.6416666666666667,
@@ -231329,8 +231501,8 @@
     "corresponding_authors": [
       {
         "name": "Xiewen Wen",
-        "openalex_author_id": null,
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5025272432",
+        "orcid": "https://orcid.org/0000-0002-4177-8607",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -232284,10 +232456,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-22",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-22",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 3",
     "openalex_venue_rank_number": 3,
     "openalex_venue_rank_score": 1.7054817841334695,
@@ -234057,7 +234229,7 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Santosha K. Dwivedy",
+        "name": "Santosha Kumar Dwivedy",
         "openalex_author_id": "https://openalex.org/A5063410145",
         "orcid": "https://orcid.org/0000-0001-6534-8989",
         "position": "middle",
@@ -238971,10 +239143,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-24",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-22",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.7044257112750265,
@@ -244777,9 +244949,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Yue Wang",
-        "openalex_author_id": "https://openalex.org/A5100633632",
-        "orcid": "https://orcid.org/0000-0003-0098-5359",
+        "name": "Yifan Wang",
+        "openalex_author_id": "https://openalex.org/A5042320938",
+        "orcid": "https://orcid.org/0000-0003-2284-520X",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -246502,7 +246674,7 @@
       {
         "name": "Hyesung Cho",
         "openalex_author_id": "https://openalex.org/A5122088312",
-        "orcid": null,
+        "orcid": "https://orcid.org/0009-0003-7934-0461",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -257500,8 +257672,8 @@
     "corresponding_authors": [
       {
         "name": "Bo Song",
-        "openalex_author_id": "https://openalex.org/A5100761747",
-        "orcid": "https://orcid.org/0000-0002-7546-9482",
+        "openalex_author_id": "https://openalex.org/A5091849941",
+        "orcid": "https://orcid.org/0000-0002-6730-3917",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -258638,8 +258810,8 @@
     "corresponding_authors": [
       {
         "name": "Lanyue Zhang",
-        "openalex_author_id": null,
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5028889826",
+        "orcid": "https://orcid.org/0000-0002-5153-5473",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -263960,9 +264132,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "J. Ciurana",
-        "openalex_author_id": null,
-        "orcid": null,
+        "name": "Joaquim Ciurana",
+        "openalex_author_id": "https://openalex.org/A5007048067",
+        "orcid": "https://orcid.org/0000-0002-6574-5551",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -265852,9 +266024,90 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Qingwei Liao",
+        "openalex_author_id": "https://openalex.org/A5063488291",
+        "orcid": "https://orcid.org/0000-0003-3928-6504",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Beijing Information Science & Technology University",
+            "ror": "https://ror.org/04xnqep60",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Key Laboratory of Modern Measurement & Control Technology, Ministry of Education, Beijing Information Science & Technology University, Beijing, 100192, China",
+          "Key Laboratory of Sensors, Beijing Information Science and Technology University, Beijing, 100192, China"
+        ]
+      },
+      {
+        "name": "Xiangcheng Chu",
+        "openalex_author_id": "https://openalex.org/A5100994950",
+        "orcid": "https://orcid.org/0000-0002-6865-9632",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "State Key Laboratory of New Ceramics and Fine Processing",
+            "ror": "https://ror.org/01t8xrx60",
+            "country_code": "CN",
+            "type": "facility"
+          },
+          {
+            "name": "Tsinghua University",
+            "ror": "https://ror.org/03cve4549",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "State Key Laboratory of New Ceramics and Fine Processing, School of Material Science and Engineering, Tsinghua University, Beijing, 100084, China"
+        ]
+      },
+      {
+        "name": "Songmei Yuan",
+        "openalex_author_id": "https://openalex.org/A5100649603",
+        "orcid": "https://orcid.org/0000-0001-9100-8267",
+        "position": "middle",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Beihang University",
+            "ror": "https://ror.org/00wk2mp56",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "School of Mechanical Engineering and Automation, Beihang University, Beijing, 100191, China"
+        ]
+      },
+      {
+        "name": "Lei Qin",
+        "openalex_author_id": "https://openalex.org/A5101621924",
+        "orcid": "https://orcid.org/0000-0003-3975-243X",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Beijing Information Science & Technology University",
+            "ror": "https://ror.org/04xnqep60",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Key Laboratory of Modern Measurement & Control Technology, Ministry of Education, Beijing Information Science & Technology University, Beijing, 100192, China",
+          "Key Laboratory of Sensors, Beijing Information Science and Technology University, Beijing, 100192, China"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2025,
     "venue": "Additive Manufacturing Frontiers",
     "doi": "10.1016/j.amf.2024.200186",
@@ -265873,8 +266126,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4405774976",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S5407037061",
     "venue_metrics": {
@@ -272981,8 +273234,8 @@
       },
       {
         "name": "Chao Jiang",
-        "openalex_author_id": "https://openalex.org/A5101903122",
-        "orcid": "https://orcid.org/0000-0001-5693-6463",
+        "openalex_author_id": "https://openalex.org/A5089216253",
+        "orcid": "https://orcid.org/0000-0001-5421-9671",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -274483,9 +274736,28 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Guiwei Li",
+        "openalex_author_id": "https://openalex.org/A5078305789",
+        "orcid": "https://orcid.org/0000-0001-8418-0018",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Jilin University",
+            "ror": "https://ror.org/00js3aw79",
+            "country_code": "CN",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "School of Mechanical and Aerospace Engineering, Jilin University, Changchun, Jilin 130025, China"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2025,
     "venue": "Materials Science and Engineering: R: Reports",
     "doi": "10.1016/j.mser.2025.101071",
@@ -274504,8 +274776,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4412608661",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S1018252914",
     "venue_metrics": {
@@ -275822,8 +276094,8 @@
       },
       {
         "name": "Guangming Zhang",
-        "openalex_author_id": "https://openalex.org/A5100334991",
-        "orcid": "https://orcid.org/0000-0002-9566-7865",
+        "openalex_author_id": "https://openalex.org/A5100334996",
+        "orcid": "https://orcid.org/0000-0003-4551-6417",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -276747,8 +277019,8 @@
     "corresponding_authors": [
       {
         "name": "Yifan Wang",
-        "openalex_author_id": "https://openalex.org/A5100398543",
-        "orcid": "https://orcid.org/0000-0001-9966-682X",
+        "openalex_author_id": "https://openalex.org/A5042320938",
+        "orcid": "https://orcid.org/0000-0003-2284-520X",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -278179,9 +278451,28 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Panagiotis G. Stavropoulos",
+        "openalex_author_id": "https://openalex.org/A5077789920",
+        "orcid": "https://orcid.org/0000-0003-0724-7957",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "University of Patras",
+            "ror": "https://ror.org/017wvtq80",
+            "country_code": "GR",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Laboratory for Manufacturing Systems and Automation (LMS), Mech. Eng. & Aeronatics Dept., Univ. of Patras, Patras 26504, Greece"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2024,
     "venue": "Procedia CIRP",
     "doi": "10.1016/j.procir.2023.09.231",
@@ -278200,8 +278491,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4391425641",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2898565713",
     "venue_metrics": {
@@ -278361,8 +278652,8 @@
     "corresponding_authors": [
       {
         "name": "Wei Chen",
-        "openalex_author_id": "https://openalex.org/A5140651447",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5100344439",
+        "orcid": "https://orcid.org/0000-0002-4653-7124",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -279661,8 +279952,8 @@
     ],
     "corresponding_authors": [
       {
-        "name": "M. G. Shaikh",
-        "openalex_author_id": "https://openalex.org/A5074121319",
+        "name": "Mustafiz Shaikh",
+        "openalex_author_id": null,
         "orcid": "https://orcid.org/0009-0008-5724-0861",
         "position": "first",
         "is_corresponding": true,
@@ -284753,9 +285044,28 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_authors": [],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_authors": [
+      {
+        "name": "Konstantinos Mykoniatis",
+        "openalex_author_id": "https://openalex.org/A5030701067",
+        "orcid": "https://orcid.org/0000-0003-2269-9628",
+        "position": "last",
+        "is_corresponding": true,
+        "institutions": [
+          {
+            "name": "Auburn University",
+            "ror": "https://ror.org/02v80fc35",
+            "country_code": "US",
+            "type": "education"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "Auburn University, 357-359 W Magnolia Ave, Auburn, 36832, AL, United States"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "year": 2024,
     "venue": "Journal of Manufacturing Systems",
     "doi": "10.1016/j.jmsy.2024.05.012",
@@ -284774,8 +285084,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4399041337",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S201698446",
     "venue_metrics": {
@@ -291405,8 +291715,8 @@
       },
       {
         "name": "T. Mayavan",
-        "openalex_author_id": "https://openalex.org/A5156038711",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5036441774",
+        "orcid": "https://orcid.org/0000-0001-5879-8965",
         "position": "middle",
         "is_corresponding": false,
         "institutions": [],
@@ -291416,8 +291726,8 @@
       },
       {
         "name": "Nagaraj Ashok",
-        "openalex_author_id": "https://openalex.org/A5155150103",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5138913280",
+        "orcid": "https://orcid.org/0009-0007-9090-0609",
         "position": "middle",
         "is_corresponding": false,
         "institutions": [
@@ -304640,9 +304950,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Jin Tian Huang",
-        "openalex_author_id": "https://openalex.org/A5067612906",
-        "orcid": "https://orcid.org/0000-0003-0648-2525",
+        "name": "Jin Huang",
+        "openalex_author_id": "https://openalex.org/A5100708592",
+        "orcid": "https://orcid.org/0000-0001-5747-8898",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -304676,9 +304986,9 @@
         ]
       },
       {
-        "name": "F. Meng",
-        "openalex_author_id": "https://openalex.org/A5107951803",
-        "orcid": "https://orcid.org/0000-0003-0443-5071",
+        "name": "Fanbo Meng",
+        "openalex_author_id": "https://openalex.org/A5025129303",
+        "orcid": "https://orcid.org/0000-0002-4718-7576",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -319810,9 +320120,9 @@
     ],
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Virtual and Physical Prototyping",
-    "crossref_target_issn": "1745-2759",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
     "issn": [
       "1745-2759",
       "1745-2767"
@@ -324400,7 +324710,7 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Santosha K. Dwivedy",
+        "name": "Santosha Kumar Dwivedy",
         "openalex_author_id": "https://openalex.org/A5063410145",
         "orcid": "https://orcid.org/0000-0001-6534-8989",
         "position": "middle",
@@ -332817,9 +333127,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Girish Chandra Verma",
-        "openalex_author_id": "https://openalex.org/A5039693705",
-        "orcid": null,
+        "name": "Girish Verma",
+        "openalex_author_id": "https://openalex.org/A5026731045",
+        "orcid": "https://orcid.org/0000-0002-5350-0653",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -336451,7 +336761,7 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Idágene A. Cestari",
+        "name": "Idágene Aparecida Cestari",
         "openalex_author_id": "https://openalex.org/A5023842970",
         "orcid": "https://orcid.org/0000-0002-4788-8946",
         "position": "last",
@@ -352984,9 +353294,9 @@
     ],
     "corresponding_authors": [
       {
-        "name": "Gong Cheng",
-        "openalex_author_id": "https://openalex.org/A5103000767",
-        "orcid": "https://orcid.org/0000-0002-1206-1762",
+        "name": "Cheng Gong",
+        "openalex_author_id": "https://openalex.org/A5046821680",
+        "orcid": "https://orcid.org/0000-0002-7282-7707",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [
@@ -354696,7 +355006,7 @@
     "publisher": "Wiley",
     "openalex_checked": true,
     "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4402097955",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S4393919739",
     "venue_metrics": {
@@ -355627,8 +355937,8 @@
     "corresponding_authors": [
       {
         "name": "Jiaming Bai",
-        "openalex_author_id": "https://openalex.org/A5060022875",
-        "orcid": "https://orcid.org/0000-0003-0293-3237",
+        "openalex_author_id": "https://openalex.org/A5014315173",
+        "orcid": "https://orcid.org/0000-0001-6995-2462",
         "position": "last",
         "is_corresponding": true,
         "institutions": [
@@ -356838,10 +357148,10 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "first_added": "2026-06-22",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "is_weekly_new": false,
-    "last_seen_in_crossref_run": "2026-12-22",
-    "not_seen_in_latest_crossref_run": true,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
     "openalex_venue_rank": "Rank 2",
     "openalex_venue_rank_number": 2,
     "openalex_venue_rank_score": 3.7066666666666666,
@@ -362088,7 +362398,7 @@
         ]
       },
       {
-        "name": "Falk Tauber",
+        "name": "Falk J. Tauber",
         "openalex_author_id": "https://openalex.org/A5015462031",
         "orcid": "https://orcid.org/0000-0001-7225-1472",
         "position": "last",
@@ -363395,8 +363705,8 @@
     "corresponding_authors": [
       {
         "name": "Rui Xiao",
-        "openalex_author_id": null,
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5008970553",
+        "orcid": "https://orcid.org/0000-0002-4380-9542",
         "position": "middle",
         "is_corresponding": true,
         "institutions": [

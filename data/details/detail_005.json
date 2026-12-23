@@ -1,4 +1,167 @@
 {
+  "10.1080/17452759.2025.2507099": {
+    "author_details": [
+      {
+        "name": "Yi-Hung Chiu",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "National Taiwan University"
+          },
+          {
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "National Taiwan University",
+          "Carnegie Mellon University"
+        ]
+      },
+      {
+        "name": "Yu-Ting Huang",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "National Taiwan University"
+          },
+          {
+            "name": "Northwestern University"
+          },
+          {
+            "name": "Northwestern University"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "National Taiwan University",
+          "Northwestern University",
+          "Northwestern University"
+        ]
+      },
+      {
+        "name": "Mao-Chuan Chen",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "National Taiwan University"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "National Taiwan University"
+        ]
+      },
+      {
+        "name": "Yi-Xian Xu",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "National Taiwan University"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "National Taiwan University"
+        ]
+      },
+      {
+        "name": "Yu-Chen Yen",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "National Taiwan University"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "National Taiwan University"
+        ]
+      },
+      {
+        "name": "Jia-Yang Juang",
+        "orcid": "https://orcid.org/0000-0001-6801-3244",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "National Taiwan University"
+          },
+          {
+            "name": "National Taiwan University"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "National Taiwan University",
+          "National Taiwan University"
+        ]
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "1745-2759",
+      "1745-2767"
+    ],
+    "issn_l": "",
+    "publisher": "Informa UK Limited",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4411121637",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S152936027",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S152936027",
+      "issn_l": "1745-2759",
+      "issn": [
+        "1745-2759",
+        "1745-2767"
+      ],
+      "type": "journal",
+      "host_organization_name": "Taylor & Francis",
+      "works_count": 1288,
+      "cited_by_count": 39605,
+      "two_year_mean_citedness": 10.10738255033557,
+      "h_index": 92,
+      "i10_index": 718,
+      "is_core": true,
+      "is_oa": true,
+      "is_in_doaj": true
+    },
+    "journal_quality": {
+      "label": "Core manufacturing journal",
+      "basis": "manual_core_venue",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 10.10738255033557,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 1",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "core",
+    "venue_scope": "core",
+    "core_source": "manual_core_venue",
+    "ai_summary_en": "1. Topic - The study focuses on the inverse design of 3D surfaces resembling human faces using bi-material 4D printing.\n2. Problem - Traditional methods for creating complex 3D shapes are often expensive and require specialized tools.\n3. Method - A low-cost 4D printing technique is employed, utilizing a Fully Convolutional Network trained on simulated face designs to predict 2D grid layouts from 3D images.\n4. Key Result - The approach achieved over 90% accuracy in predicting configurations and successfully fabricated face-like structures, including traditional Japanese masks.\n5. Takeaway - This research enhances 4D printing capabilities by providing a data-driven method for designing morphing structures efficiently.",
+    "relevance_note_en": "The summary captures the core aspects of the research, including its innovative approach and significant findings.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1080/17452759.2025.2507099"
+  },
   "10.3390/polym17101354": {
     "author_details": [
       {
@@ -13255,8 +13418,8 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
     "crossref_collection_route": "keyword_query",
@@ -13268,8 +13431,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4405774976",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S5407037061",
     "venue_metrics": {
@@ -18759,8 +18922,8 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
     "crossref_collection_route": "keyword_query",
@@ -18772,8 +18935,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4412608661",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S1018252914",
     "venue_metrics": {
@@ -21172,8 +21335,8 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
     "crossref_collection_route": "keyword_query",
@@ -21185,8 +21348,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4391425641",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S2898565713",
     "venue_metrics": {
@@ -25396,8 +25559,8 @@
         "raw_affiliation_strings": []
       }
     ],
-    "corresponding_author_available": false,
-    "corresponding_author_source": null,
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
     "metadata_source": "crossref",
     "crossref_type": "journal-article",
     "crossref_collection_route": "keyword_query",
@@ -25409,8 +25572,8 @@
     "issn_l": "",
     "publisher": "Elsevier BV",
     "openalex_checked": true,
-    "openalex_used_for": null,
-    "openalex_crosscheck_work_id": "",
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4399041337",
     "openalex_work_id": "",
     "openalex_source_id": "https://openalex.org/S201698446",
     "venue_metrics": {
@@ -29607,8 +29770,8 @@
       },
       {
         "name": "T. Mayavan",
-        "openalex_author_id": "https://openalex.org/A5156038711",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5036441774",
+        "orcid": "https://orcid.org/0000-0001-5879-8965",
         "position": "middle",
         "is_corresponding": false,
         "institutions": [],
@@ -29618,8 +29781,8 @@
       },
       {
         "name": "Nagaraj Ashok",
-        "openalex_author_id": "https://openalex.org/A5155150103",
-        "orcid": null,
+        "openalex_author_id": "https://openalex.org/A5138913280",
+        "orcid": "https://orcid.org/0009-0007-9090-0609",
         "position": "middle",
         "is_corresponding": false,
         "institutions": [
@@ -31682,140 +31845,5 @@
     "last_seen_in_crossref_run": "2026-12-23",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1016/j.compind.2024.104113"
-  },
-  "10.1108/rpj-10-2023-0360": {
-    "author_details": [
-      {
-        "name": "Diana Irinel Baila",
-        "orcid": "",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Filippo Sanfilippo",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Tom Savu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Filip Górski",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Ionut Cristian Radu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Catalin Zaharia",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Constantina Anca Parau",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Martin Zelenay",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Pacurar Razvan",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "issn_venue_query",
-    "crossref_target_venue": "Rapid Prototyping Journal",
-    "crossref_target_issn": "1355-2546",
-    "issn": [
-      "1355-2546",
-      "1355-2546"
-    ],
-    "issn_l": "",
-    "publisher": "Emerald",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4392897209",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S173500210",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S173500210",
-      "issn_l": "1355-2546",
-      "issn": [
-        "1355-2546",
-        "1758-7670"
-      ],
-      "type": "journal",
-      "host_organization_name": "Emerald Publishing Limited",
-      "works_count": 2524,
-      "cited_by_count": 98147,
-      "two_year_mean_citedness": 3.0,
-      "h_index": 139,
-      "i10_index": 1507,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "Core manufacturing journal",
-      "basis": "manual_core_venue",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 3.0,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 3",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "core",
-    "venue_scope": "core",
-    "core_source": "manual_core_venue",
-    "ai_summary_en": "1. Topic - The study focuses on the 3D printing of personalized stents using advanced photopolymerizable resins and Ti-6Al-4V alloy.\n2. Problem - There is a need for improved materials and methods in the manufacturing of customized stents for biomedical applications.\n3. Method - The research employs computed tomography and magnetic resonance techniques for 3D modeling, alongside SLA and SLM technologies for stent production.\n4. Key Result - The findings demonstrate the effectiveness of new photopolymerizable resins and Ti-6Al-4V alloy in producing accurate and structurally sound stents.\n5. Takeaway - This study highlights the potential of integrating advanced materials and AI in the design and manufacturing processes of personalized stents.",
-    "relevance_note_en": "The paper presents significant advancements in stent manufacturing using innovative materials and methods, aligning closely with current trends in biomedical engineering.",
-    "abstract_used_for_summary": true,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-23",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1108/rpj-10-2023-0360"
   }
 }

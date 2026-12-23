@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:52:27+00:00",
+  "updated_at": "2026-12-23T17:08:49+00:00",
   "source": "derived from titles, tags, AI Q5 summaries, relevance notes, and public metadata; abstract text is not published",
   "recent_basis": "publication year 2026, plus records explicitly marked weekly-new",
   "node_count": 30,
@@ -42,9 +42,9 @@
       "id": "machine-learning",
       "label": "Machine Learning",
       "group": "AI",
-      "count": 403,
-      "recent_count": 206,
-      "trend_score": 0.3586,
+      "count": 404,
+      "recent_count": 207,
+      "trend_score": 0.3601,
       "x": 620.0,
       "y": 68.0,
       "radius": 15.9
@@ -53,9 +53,9 @@
       "id": "digital-twin",
       "label": "Digital Twin",
       "group": "AI",
-      "count": 400,
-      "recent_count": 190,
-      "trend_score": 0.3373,
+      "count": 401,
+      "recent_count": 191,
+      "trend_score": 0.3388,
       "x": 684.0,
       "y": 120.0,
       "radius": 15.9
@@ -130,9 +130,9 @@
       "id": "monitoring",
       "label": "In-situ Monitoring",
       "group": "Automation",
-      "count": 217,
-      "recent_count": 88,
-      "trend_score": 0.1636,
+      "count": 218,
+      "recent_count": 89,
+      "trend_score": 0.1651,
       "x": 589.0,
       "y": 210.0,
       "radius": 13.6
@@ -358,8 +358,8 @@
     {
       "source": "digital-twin",
       "target": "machine-learning",
-      "count": 242,
-      "recent_count": 113
+      "count": 243,
+      "recent_count": 114
     },
     {
       "source": "4d-printing",
@@ -548,15 +548,15 @@
       "recent_count": 36
     },
     {
+      "source": "machine-learning",
+      "target": "monitoring",
+      "count": 72,
+      "recent_count": 36
+    },
+    {
       "source": "functionally-graded-am",
       "target": "soft-robotics",
       "count": 109,
-      "recent_count": 35
-    },
-    {
-      "source": "machine-learning",
-      "target": "monitoring",
-      "count": 71,
       "recent_count": 35
     },
     {
@@ -596,15 +596,15 @@
       "recent_count": 31
     },
     {
+      "source": "digital-twin",
+      "target": "monitoring",
+      "count": 73,
+      "recent_count": 30
+    },
+    {
       "source": "functionally-graded-am",
       "target": "monitoring",
       "count": 85,
-      "recent_count": 29
-    },
-    {
-      "source": "digital-twin",
-      "target": "monitoring",
-      "count": 72,
       "recent_count": 29
     },
     {
