@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:25:42+00:00",
+  "updated_at": "2026-12-24T10:04:08+00:00",
   "source": "derived from titles, tags, AI Q5 summaries, relevance notes, and public metadata; abstract text is not published",
   "recent_basis": "publication year 2026, plus records explicitly marked weekly-new",
   "node_count": 30,
@@ -21,8 +21,8 @@
       "label": "Additive Manufacturing",
       "group": "AM",
       "count": 1293,
-      "recent_count": 513,
-      "trend_score": 0.9589,
+      "recent_count": 512,
+      "trend_score": 0.9576,
       "x": 369.8,
       "y": 170.5,
       "radius": 23.0
@@ -43,8 +43,8 @@
       "label": "Machine Learning",
       "group": "AI",
       "count": 404,
-      "recent_count": 207,
-      "trend_score": 0.3596,
+      "recent_count": 206,
+      "trend_score": 0.3583,
       "x": 620.0,
       "y": 68.0,
       "radius": 15.9
@@ -65,8 +65,8 @@
       "label": "Process Optimization",
       "group": "Automation",
       "count": 323,
-      "recent_count": 135,
-      "trend_score": 0.2483,
+      "recent_count": 134,
+      "trend_score": 0.2471,
       "x": 525.0,
       "y": 158.0,
       "radius": 15.0
@@ -153,8 +153,8 @@
       "label": "Metals / Alloys",
       "group": "Materials",
       "count": 173,
-      "recent_count": 76,
-      "trend_score": 0.1378,
+      "recent_count": 75,
+      "trend_score": 0.1365,
       "x": 185.0,
       "y": 222.0,
       "radius": 12.9
@@ -226,17 +226,6 @@
       "radius": 10.8
     },
     {
-      "id": "self-driving-lab",
-      "label": "Self-driving Lab",
-      "group": "AML",
-      "count": 42,
-      "recent_count": 36,
-      "trend_score": 0.056,
-      "x": 710.0,
-      "y": 248.0,
-      "radius": 9.9
-    },
-    {
       "id": "hydrogels",
       "label": "Hydrogels",
       "group": "Materials",
@@ -246,6 +235,17 @@
       "x": 121.0,
       "y": 170.0,
       "radius": 11.0
+    },
+    {
+      "id": "self-driving-lab",
+      "label": "Self-driving Lab",
+      "group": "AML",
+      "count": 42,
+      "recent_count": 35,
+      "trend_score": 0.0547,
+      "x": 710.0,
+      "y": 248.0,
+      "radius": 9.9
     },
     {
       "id": "inverse-design",
@@ -296,8 +296,8 @@
       "label": "Active Learning",
       "group": "AML",
       "count": 33,
-      "recent_count": 14,
-      "trend_score": 0.0256,
+      "recent_count": 13,
+      "trend_score": 0.0244,
       "x": 710.0,
       "y": 352.0,
       "radius": 9.6
@@ -307,8 +307,8 @@
       "label": "Surrogate Modeling",
       "group": "AI",
       "count": 15,
-      "recent_count": 9,
-      "trend_score": 0.015,
+      "recent_count": 8,
+      "trend_score": 0.0138,
       "x": 556.0,
       "y": 120.0,
       "radius": 8.7
@@ -374,16 +374,16 @@
       "recent_count": 95
     },
     {
-      "source": "additive-manufacturing",
-      "target": "process-optimization",
-      "count": 230,
-      "recent_count": 84
-    },
-    {
       "source": "metamaterials",
       "target": "multi-material-am",
       "count": 171,
       "recent_count": 84
+    },
+    {
+      "source": "additive-manufacturing",
+      "target": "process-optimization",
+      "count": 230,
+      "recent_count": 83
     },
     {
       "source": "multi-material-am",
@@ -416,21 +416,21 @@
       "recent_count": 74
     },
     {
+      "source": "4d-printing",
+      "target": "additive-manufacturing",
+      "count": 190,
+      "recent_count": 68
+    },
+    {
       "source": "additive-manufacturing",
       "target": "alloys-metals",
       "count": 156,
-      "recent_count": 69
+      "recent_count": 68
     },
     {
       "source": "additive-manufacturing",
       "target": "machine-learning",
       "count": 153,
-      "recent_count": 69
-    },
-    {
-      "source": "4d-printing",
-      "target": "additive-manufacturing",
-      "count": 190,
       "recent_count": 68
     },
     {
@@ -476,12 +476,6 @@
       "recent_count": 56
     },
     {
-      "source": "machine-learning",
-      "target": "process-optimization",
-      "count": 105,
-      "recent_count": 53
-    },
-    {
       "source": "additive-manufacturing",
       "target": "monitoring",
       "count": 142,
@@ -491,6 +485,12 @@
       "source": "multi-material-am",
       "target": "process-optimization",
       "count": 128,
+      "recent_count": 52
+    },
+    {
+      "source": "machine-learning",
+      "target": "process-optimization",
+      "count": 105,
       "recent_count": 52
     },
     {
@@ -590,15 +590,15 @@
       "recent_count": 31
     },
     {
-      "source": "machine-learning",
-      "target": "self-driving-lab",
-      "count": 36,
-      "recent_count": 31
-    },
-    {
       "source": "digital-twin",
       "target": "monitoring",
       "count": 73,
+      "recent_count": 30
+    },
+    {
+      "source": "machine-learning",
+      "target": "self-driving-lab",
+      "count": 36,
       "recent_count": 30
     },
     {
@@ -830,12 +830,6 @@
       "recent_count": 14
     },
     {
-      "source": "active-learning",
-      "target": "process-optimization",
-      "count": 29,
-      "recent_count": 14
-    },
-    {
       "source": "alloys-metals",
       "target": "composites",
       "count": 28,
@@ -866,9 +860,9 @@
       "recent_count": 13
     },
     {
-      "source": "alloys-metals",
+      "source": "active-learning",
       "target": "process-optimization",
-      "count": 27,
+      "count": 29,
       "recent_count": 13
     },
     {
@@ -908,9 +902,9 @@
       "recent_count": 12
     },
     {
-      "source": "active-learning",
-      "target": "machine-learning",
-      "count": 28,
+      "source": "alloys-metals",
+      "target": "process-optimization",
+      "count": 27,
       "recent_count": 12
     },
     {
@@ -932,12 +926,6 @@
       "recent_count": 12
     },
     {
-      "source": "process-optimization",
-      "target": "self-driving-lab",
-      "count": 13,
-      "recent_count": 12
-    },
-    {
       "source": "shape-morphing",
       "target": "stimuli-responsive",
       "count": 47,
@@ -947,6 +935,12 @@
       "source": "soft-robotics",
       "target": "stimuli-responsive",
       "count": 37,
+      "recent_count": 11
+    },
+    {
+      "source": "active-learning",
+      "target": "machine-learning",
+      "count": 28,
       "recent_count": 11
     },
     {
@@ -962,10 +956,10 @@
       "recent_count": 11
     },
     {
-      "source": "alloys-metals",
-      "target": "machine-learning",
-      "count": 24,
-      "recent_count": 10
+      "source": "process-optimization",
+      "target": "self-driving-lab",
+      "count": 13,
+      "recent_count": 11
     },
     {
       "source": "metamaterials",
@@ -1055,6 +1049,12 @@
       "source": "biomedical",
       "target": "hydrogels",
       "count": 25,
+      "recent_count": 9
+    },
+    {
+      "source": "alloys-metals",
+      "target": "machine-learning",
+      "count": 24,
       "recent_count": 9
     },
     {
