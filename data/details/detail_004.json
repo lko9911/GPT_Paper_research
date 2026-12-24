@@ -1,4 +1,113 @@
 {
+  "10.1097/mao.0000000000004546": {
+    "author_details": [
+      {
+        "name": "Stéphanie Rançon",
+        "orcid": "",
+        "position": "first",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Juliette Prebot",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [
+          {
+            "name": "PRIM 3D–3D Design and Printing Platform of Assistance Publique–Hôpitaux de Paris"
+          }
+        ],
+        "raw_affiliation_strings": [
+          "PRIM 3D–3D Design and Printing Platform of Assistance Publique–Hôpitaux de Paris"
+        ]
+      },
+      {
+        "name": "Françoise Denoyelle",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "Roman Hossein Khonsari",
+        "orcid": "",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      },
+      {
+        "name": "François Simon",
+        "orcid": "https://orcid.org/0000-0003-0082-538X",
+        "position": "additional",
+        "is_corresponding": false,
+        "institutions": [],
+        "raw_affiliation_strings": []
+      }
+    ],
+    "corresponding_author_available": true,
+    "corresponding_author_source": "openalex_cross_check",
+    "metadata_source": "crossref",
+    "crossref_type": "journal-article",
+    "crossref_collection_route": "keyword_query",
+    "crossref_target_venue": "",
+    "crossref_target_issn": "",
+    "issn": [
+      "1537-4505",
+      "1531-7129"
+    ],
+    "issn_l": "",
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "openalex_checked": true,
+    "openalex_used_for": "corresponding_author_completion",
+    "openalex_crosscheck_work_id": "https://openalex.org/W4411016158",
+    "openalex_work_id": "",
+    "openalex_source_id": "https://openalex.org/S19176856",
+    "venue_metrics": {
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S19176856",
+      "issn_l": "1531-7129",
+      "issn": [
+        "1531-7129",
+        "1537-4505"
+      ],
+      "type": "journal",
+      "host_organization_name": "Lippincott Williams & Wilkins",
+      "works_count": 8730,
+      "cited_by_count": 199358,
+      "two_year_mean_citedness": 1.3927392739273927,
+      "h_index": 141,
+      "i10_index": 4512,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false
+    },
+    "journal_quality": {
+      "label": "Not classified",
+      "basis": "insufficient_open_metric",
+      "official_jif": null,
+      "official_quartile": null,
+      "openalex_two_year_mean_citedness": 1.3927392739273927,
+      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
+      "openalex_venue_rank": "Rank 4",
+      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "venue_trust_reason": "journal article with named venue and no low-trust marker",
+    "core_status": "non-core",
+    "venue_scope": "non-core",
+    "core_source": "schema_placeholder_crossref_rebuild",
+    "ai_summary_en": "1. Topic - The study focuses on a 3D-printed multimaterial simulator for tympanoplasty in endoscopic ear surgery.\n2. Problem - Traditional training methods for total endoscopic ear surgery have limitations that this simulator aims to address.\n3. Method - The simulator was developed using Polyjet technology, with validation assessed through performance evaluations by residents and experts.\n4. Key Result - The simulator achieved high validity scores and was deemed beneficial for surgical training and competency evaluation.\n5. Takeaway - This innovative simulator represents a significant advancement in otology training, particularly for transcanal procedures.",
+    "relevance_note_en": "The summary captures the core findings and implications of the study without directly paraphrasing the abstract.",
+    "abstract_used_for_summary": true,
+    "raw_abstract_displayed": false,
+    "pdf_stored": false,
+    "last_seen_in_crossref_run": "2026-12-23",
+    "not_seen_in_latest_crossref_run": false,
+    "id": "10.1097/mao.0000000000004546"
+  },
   "10.1038/s41467-024-53513-w": {
     "author_details": [
       {
@@ -12793,7 +12902,7 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "last_seen_in_crossref_run": "2026-12-23",
-    "not_seen_in_latest_crossref_run": true,
+    "not_seen_in_latest_crossref_run": false,
     "id": "10.21037/ajo-24-59"
   },
   "10.34133/cbsystems.0406": {
@@ -29303,7 +29412,7 @@
     "raw_abstract_displayed": false,
     "pdf_stored": false,
     "last_seen_in_crossref_run": "2026-12-23",
-    "not_seen_in_latest_crossref_run": false,
+    "not_seen_in_latest_crossref_run": true,
     "id": "10.1007/s00170-025-16110-9"
   },
   "10.1016/j.matdes.2025.114118": {
@@ -33355,173 +33464,5 @@
     "last_seen_in_crossref_run": "2026-12-23",
     "not_seen_in_latest_crossref_run": false,
     "id": "10.1007/s40964-024-00625-w"
-  },
-  "10.1007/s10118-025-3288-8": {
-    "author_details": [
-      {
-        "name": "Chun Zhang",
-        "orcid": "",
-        "position": "first",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Reyihanguli Muhetaer",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Tong-Zhi Zang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Shuang Fu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Jun-Peng Cheng",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Li Yang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Jian Wang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Kun Yang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Guo-Xia Fei",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Qing-Yuan Wang",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Xi-Li Lu",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "He-Sheng Xia",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      },
-      {
-        "name": "Yue Zhao",
-        "orcid": "",
-        "position": "additional",
-        "is_corresponding": false,
-        "institutions": [],
-        "raw_affiliation_strings": []
-      }
-    ],
-    "corresponding_author_available": true,
-    "corresponding_author_source": "openalex_cross_check",
-    "metadata_source": "crossref",
-    "crossref_type": "journal-article",
-    "crossref_collection_route": "keyword_query",
-    "crossref_target_venue": "",
-    "crossref_target_issn": "",
-    "issn": [
-      "0256-7679",
-      "1439-6203"
-    ],
-    "issn_l": "",
-    "publisher": "Springer Science and Business Media LLC",
-    "openalex_checked": true,
-    "openalex_used_for": "corresponding_author_completion",
-    "openalex_crosscheck_work_id": "https://openalex.org/W4408082107",
-    "openalex_work_id": "",
-    "openalex_source_id": "https://openalex.org/S11406725",
-    "venue_metrics": {
-      "source": "OpenAlex",
-      "source_id": "https://openalex.org/S11406725",
-      "issn_l": "0256-7679",
-      "issn": [
-        "0256-7679",
-        "1439-6203",
-        "1793-7043"
-      ],
-      "type": "journal",
-      "host_organization_name": "Springer Nature",
-      "works_count": 3526,
-      "cited_by_count": 41769,
-      "two_year_mean_citedness": 3.377388535031847,
-      "h_index": 60,
-      "i10_index": 1449,
-      "is_core": true,
-      "is_oa": false,
-      "is_in_doaj": false
-    },
-    "journal_quality": {
-      "label": "Not classified",
-      "basis": "insufficient_open_metric",
-      "official_jif": null,
-      "official_quartile": null,
-      "openalex_two_year_mean_citedness": 3.377388535031847,
-      "note": "Official JIF/quartile is not inferred. Add licensed JCR/Scopus data to populate official_jif or official_quartile.",
-      "openalex_venue_rank": "Rank 3",
-      "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
-    },
-    "venue_trust_reason": "journal article with named venue and no low-trust marker",
-    "core_status": "non-core",
-    "venue_scope": "non-core",
-    "core_source": "schema_placeholder_crossref_rebuild",
-    "ai_summary_en": "1. Topic - This study explores how printing parameters affect the helical deformation of 4D-printed fiber actuators made from liquid crystal elastomers.\n2. Problem - Understanding the relationship between printing conditions and the performance of fiber actuators is crucial for optimizing their functionality.\n3. Method - The researchers systematically varied printing parameters and analyzed their impact on the deformation behavior of the actuators.\n4. Key Result - The findings reveal significant correlations between specific printing parameters and the resulting helical deformation characteristics of the actuators.\n5. Takeaway - Optimizing printing parameters is essential for enhancing the performance of 4D-printed liquid crystal elastomer actuators.",
-    "relevance_note_en": "The summary captures the core focus and findings of the research on 4D-printed actuators.",
-    "abstract_used_for_summary": false,
-    "raw_abstract_displayed": false,
-    "pdf_stored": false,
-    "last_seen_in_crossref_run": "2026-12-23",
-    "not_seen_in_latest_crossref_run": false,
-    "id": "10.1007/s10118-025-3288-8"
   }
 }
