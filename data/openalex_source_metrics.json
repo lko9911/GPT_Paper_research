@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:47:49Z",
+  "updated_at": "2027-01-01T09:24:11Z",
   "rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR.",
   "venues": {
     "1st international conference on industrial manufacturing and process engineering icimp 2024": {
@@ -14186,8 +14186,78 @@
       "openalex_venue_rank_percentile": 0.1439,
       "openalex_venue_rank_score": 0.57,
       "openalex_venue_rank_basis": "Internal OpenAlex 2yr mean citedness percentile among tracked venues; not JCR."
+    },
+    "additive manufacturing of polymer composites": {
+      "matched": false,
+      "venue": "Additive Manufacturing of Polymer Composites",
+      "fetched_at": "2027-01-01T09:24:05Z"
+    },
+    "additively manufactured engineering and structural materials with high mechanical performance": {
+      "matched": false,
+      "venue": "Additively Manufactured Engineering and Structural Materials with High Mechanical Performance",
+      "fetched_at": "2027-01-01T09:24:06Z"
+    },
+    "cellulose in 3d and 4d printing": {
+      "matched": false,
+      "venue": "Cellulose in 3D and 4D Printing",
+      "fetched_at": "2027-01-01T09:24:07Z"
+    },
+    "digital light processing and stereolithography additive manufacturing": {
+      "matched": false,
+      "venue": "Digital Light Processing and Stereolithography Additive Manufacturing",
+      "fetched_at": "2027-01-01T09:24:08Z"
+    },
+    "energy environment and sustainability": {
+      "matched": true,
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S4210216889",
+      "display_name": "Energy, Environment, and Sustainability",
+      "abbreviated_title": null,
+      "issn": [
+        "2522-8366",
+        "2522-8374"
+      ],
+      "issn_l": "2522-8366",
+      "type": "book series",
+      "host_organization_name": "Springer Nature",
+      "homepage_url": null,
+      "works_count": 1521,
+      "cited_by_count": 13821,
+      "two_year_mean_citedness": 2.06,
+      "h_index": 44,
+      "i10_index": 434,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "updated_date": "2027-01-01T02:12:36",
+      "fetched_at": "2027-01-01T09:24:09Z"
+    },
+    "rilem bookseries": {
+      "matched": true,
+      "source": "OpenAlex",
+      "source_id": "https://openalex.org/S4210188677",
+      "display_name": "Rilem bookseries",
+      "abbreviated_title": null,
+      "issn": [
+        "2211-0844",
+        "2211-0852"
+      ],
+      "issn_l": "2211-0844",
+      "type": "book series",
+      "host_organization_name": "Springer Nature (Netherlands)",
+      "homepage_url": "http://www.springerlink.com/content/978-90-481-9663-0#section=751259&page=1&locus=0",
+      "works_count": 5580,
+      "cited_by_count": 22926,
+      "two_year_mean_citedness": 0.8,
+      "h_index": 48,
+      "i10_index": 616,
+      "is_core": true,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "updated_date": "2027-01-01T02:12:36",
+      "fetched_at": "2027-01-01T09:24:10Z"
     }
   },
-  "venue_count": 645,
-  "matched_venue_count": 449
+  "venue_count": 651,
+  "matched_venue_count": 451
 }
