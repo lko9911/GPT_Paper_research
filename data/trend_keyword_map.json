@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:24:13+00:00",
+  "updated_at": "2027-01-01T22:03:08+00:00",
   "source": "derived from titles, tags, AI Q5 summaries, relevance notes, and public metadata; abstract text is not published",
   "recent_basis": "publication year 2027, plus records explicitly marked weekly-new",
   "node_count": 30,
@@ -11,7 +11,7 @@
       "group": "AM",
       "count": 1291,
       "recent_count": 26,
-      "trend_score": 0.9972,
+      "trend_score": 0.997,
       "x": 310.0,
       "y": 148.0,
       "radius": 22.9
@@ -20,9 +20,9 @@
       "id": "additive-manufacturing",
       "label": "Additive Manufacturing",
       "group": "AM",
-      "count": 1303,
-      "recent_count": 23,
-      "trend_score": 0.9192,
+      "count": 1304,
+      "recent_count": 24,
+      "trend_score": 0.9462,
       "x": 369.8,
       "y": 170.5,
       "radius": 23.0
@@ -33,10 +33,21 @@
       "group": "AI",
       "count": 413,
       "recent_count": 13,
-      "trend_score": 0.4451,
+      "trend_score": 0.445,
       "x": 620.0,
       "y": 68.0,
       "radius": 16.0
+    },
+    {
+      "id": "functionally-graded-am",
+      "label": "Functionally Graded AM",
+      "group": "AM",
+      "count": 670,
+      "recent_count": 5,
+      "trend_score": 0.2888,
+      "x": 359.4,
+      "y": 233.5,
+      "radius": 18.5
     },
     {
       "id": "vat-photopolymerization",
@@ -44,21 +55,10 @@
       "group": "AM",
       "count": 257,
       "recent_count": 8,
-      "trend_score": 0.2746,
+      "trend_score": 0.2745,
       "x": 310.0,
       "y": 274.0,
       "radius": 14.1
-    },
-    {
-      "id": "functionally-graded-am",
-      "label": "Functionally Graded AM",
-      "group": "AM",
-      "count": 669,
-      "recent_count": 4,
-      "trend_score": 0.2617,
-      "x": 359.4,
-      "y": 233.5,
-      "radius": 18.5
     },
     {
       "id": "machine-learning",
@@ -66,7 +66,7 @@
       "group": "AI",
       "count": 406,
       "recent_count": 4,
-      "trend_score": 0.2012,
+      "trend_score": 0.2011,
       "x": 684.0,
       "y": 120.0,
       "radius": 15.9
@@ -77,7 +77,7 @@
       "group": "Robotics",
       "count": 234,
       "recent_count": 5,
-      "trend_score": 0.1885,
+      "trend_score": 0.1884,
       "x": 540.0,
       "y": 318.0,
       "radius": 13.8
@@ -88,7 +88,7 @@
       "group": "Materials",
       "count": 238,
       "recent_count": 4,
-      "trend_score": 0.1625,
+      "trend_score": 0.1624,
       "x": 185.0,
       "y": 118.0,
       "radius": 13.8
@@ -110,7 +110,7 @@
       "group": "Automation",
       "count": 325,
       "recent_count": 3,
-      "trend_score": 0.1556,
+      "trend_score": 0.1555,
       "x": 525.0,
       "y": 158.0,
       "radius": 15.0
@@ -121,7 +121,7 @@
       "group": "4D",
       "count": 289,
       "recent_count": 2,
-      "trend_score": 0.1204,
+      "trend_score": 0.1203,
       "x": 285.0,
       "y": 298.0,
       "radius": 14.5
@@ -171,6 +171,17 @@
       "radius": 12.9
     },
     {
+      "id": "alloys-metals",
+      "label": "Metals / Alloys",
+      "group": "Materials",
+      "count": 174,
+      "recent_count": 2,
+      "trend_score": 0.0939,
+      "x": 185.0,
+      "y": 222.0,
+      "radius": 12.8
+    },
+    {
       "id": "inverse-design",
       "label": "Inverse Design",
       "group": "AI",
@@ -180,17 +191,6 @@
       "x": 620.0,
       "y": 172.0,
       "radius": 10.3
-    },
-    {
-      "id": "alloys-metals",
-      "label": "Metals / Alloys",
-      "group": "Materials",
-      "count": 173,
-      "recent_count": 1,
-      "trend_score": 0.0668,
-      "x": 185.0,
-      "y": 222.0,
-      "radius": 12.8
     },
     {
       "id": "fdm-material-extrusion",
@@ -267,7 +267,7 @@
       "trend_score": 0.0311,
       "x": 285.0,
       "y": 402.0,
-      "radius": 12.2
+      "radius": 12.1
     },
     {
       "id": "sustainability",
@@ -364,8 +364,8 @@
     {
       "source": "additive-manufacturing",
       "target": "functionally-graded-am",
-      "count": 581,
-      "recent_count": 4
+      "count": 582,
+      "recent_count": 5
     },
     {
       "source": "multi-material-am",
@@ -431,6 +431,12 @@
       "source": "metamaterials",
       "target": "multi-material-am",
       "count": 171,
+      "recent_count": 2
+    },
+    {
+      "source": "additive-manufacturing",
+      "target": "alloys-metals",
+      "count": 157,
       "recent_count": 2
     },
     {
@@ -518,12 +524,6 @@
       "recent_count": 1
     },
     {
-      "source": "additive-manufacturing",
-      "target": "alloys-metals",
-      "count": 156,
-      "recent_count": 1
-    },
-    {
       "source": "fdm-material-extrusion",
       "target": "multi-material-am",
       "count": 146,
@@ -539,6 +539,12 @@
       "source": "functionally-graded-am",
       "target": "vat-photopolymerization",
       "count": 114,
+      "recent_count": 1
+    },
+    {
+      "source": "alloys-metals",
+      "target": "functionally-graded-am",
+      "count": 110,
       "recent_count": 1
     },
     {
@@ -863,12 +869,6 @@
       "source": "additive-manufacturing",
       "target": "biomedical",
       "count": 113,
-      "recent_count": 0
-    },
-    {
-      "source": "alloys-metals",
-      "target": "functionally-graded-am",
-      "count": 109,
       "recent_count": 0
     },
     {
